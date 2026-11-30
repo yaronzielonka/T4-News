@@ -339,6 +339,7 @@ body { line-height: 1.55; }
 
 .ph{margin:10px 0 12px;position:relative}
 .ph img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:2px;background:#EADFD0}
+.ph.img2:not(.hero) img{aspect-ratio:2/1}
 .ph figcaption{font:400 11px/1.4 Heebo,Arial,sans-serif;color:#8A7F72;margin-top:4px}
 .ph figcaption a{color:inherit}
 #heroPh{display:none}
@@ -785,12 +786,18 @@ body { line-height: 1.55; }
     const au = p.authorUrl ? `<a href="${esc(p.authorUrl.split("?")[0] + ref)}" target="_blank" rel="noopener">${esc(p.author || "")}</a>` : esc(p.author || "");
     return `<figure class="ph ${cls || ""}"><img src="${esc(p.url)}" alt="${esc(p.alt || "")}" loading="lazy" decoding="async"><figcaption>צילום: ${au} / <a href="https://unsplash.com/${ref}" target="_blank" rel="noopener">Unsplash</a></figcaption></figure>`;
   }
+  function imageHtml(im, cls) {
+    if (!im || typeof im !== "object" || !/^https:\/\//.test(im.url || "")) return "";
+    const lk = safeUrl(im.link);
+    const cap = im.kind === "unsplash" && im.credit ? `<figcaption>צילום: ${lk ? `<a href="${esc(lk)}" target="_blank" rel="noopener">${esc(im.credit)}</a>` : esc(im.credit)}</figcaption>` : "";
+    return `<figure class="ph img2 ${cls || ""}"><img src="${esc(im.url)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.style.display='none'">${cap}</figure>`;
+  }
   function itemHtml(ed, it, i, attr, withDate) {
     const r = R(ed, it);
     return `<article class="item">
       <div class="top2"><span class="lbl"><span class="n">${i + 1}</span><span>${esc(secName(it.section))}</span>${it.spicy ? `<span class="spicy">הפיקנטי של היום</span>` : ""}${withDate ? `<span>· ${esc(shortDate(ed.date))}</span>` : ""}${r.read ? `<span class="read">· נקרא</span>` : ""}</span>
         <button class="iconbtn${r.saved ? " on" : ""}" type="button" data-save="${i}" data-src="${attr}" aria-label="${r.saved ? "הסרה מהשמורים" : "שמירה"}" aria-pressed="${!!r.saved}">${ICON_SAVE}</button></div>
-      ${photoHtml(it.photo) || illus(it, attr + i, attr === "open" ? sceneOf(ed, it) : null)}
+      ${imageHtml(it.image) || photoHtml(it.photo) || (it.image ? "" : illus(it, attr + i, attr === "open" ? sceneOf(ed, it) : null))}
       <h3>${esc(it.title)}</h3>
       <p class="sum">${esc(it.summary)}</p>
       ${it.why ? `<div class="why"><b>למה זה חשוב</b><p>${esc(it.why)}</p></div>` : ""}
@@ -824,7 +831,7 @@ body { line-height: 1.55; }
     $("#hebDate").textContent = "";
     $("#gregDate").textContent = gregDate(ed.date);
     const styleNm = drawArt($("#artSvg"), ed, (ed.art || {}).style);
-    { const hp = ed.heroPhoto || ((itemsOf(ed)[0] || {}).photo); const box = $("#heroPh"); const h = photoHtml(hp, "hero"); box.innerHTML = h; $(".art").classList.toggle("has-ph", !!h); }
+    { const lead = itemsOf(ed)[0] || {}; const hp = ed.heroPhoto || lead.photo; const box = $("#heroPh"); const h = imageHtml(ed.image || lead.image, "hero") || photoHtml(hp, "hero"); box.innerHTML = h; $(".art").classList.toggle("has-ph", !!h); }
     $(".art").classList.toggle("story", styleNm === ART.story.name);
     $("#styleName").textContent = styleNm; $("#styleName2").textContent = styleNm;
     const no = ed.no || (state.editions.length - state.editions.findIndex(x => x.date === ed.date));
@@ -906,7 +913,7 @@ body { line-height: 1.55; }
     $("#xSave").classList.toggle("on", !!r.saved); $("#xSave").setAttribute("aria-pressed", String(!!r.saved));
     $("#xNext").disabled = i >= n - 1;
     $("#xBody").innerHTML = `
-      ${illus(it, "x" + i, state.ed && ed.date === state.ed.date ? sceneOf(ed, it) : null)}
+      ${imageHtml(it.image) || photoHtml(it.photo) || (it.image ? "" : illus(it, "x" + i, state.ed && ed.date === state.ed.date ? sceneOf(ed, it) : null))}
       <h1>${esc(it.title)}</h1>
       ${vizHtml(it, ed)}
       ${it.why ? `<div class="why"><b>למה זה חשוב</b><p>${esc(it.why)}</p></div>` : ""}
