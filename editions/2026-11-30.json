@@ -1,0 +1,1676 @@
+{
+ "art": {
+  "motif": "geo",
+  "style": "story"
+ },
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T05:10:00Z",
+ "items": [
+  {
+   "id": "spain-right",
+   "kind": "ניתוח",
+   "more": [
+    {
+     "source": "הארץ",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "type": "podcast",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "score": {
+    "att": 2,
+    "con": 3,
+    "cor": 3,
+    "fas": 2,
+    "fit": 3,
+    "ft": 0,
+    "link": 2,
+    "rel": 3,
+    "total": 21
+   },
+   "section": "geo",
+   "source": "Catalan News · PBS/AP",
+   "sources": [
+    {
+     "name": "Catalan News: תוצאות הבחירות בספרד",
+     "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026"
+    },
+    {
+     "name": "PBS NewsHour (AP): הימין מנצח, סאנצ'ס מודה בהפסד",
+     "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains"
+    },
+    {
+     "name": "Times of Israel (בלוג): אל תמהרו להמר על תיקון היחסים",
+     "url": "https://blogs.timesofisrael.com/dont-bet-on-spains-right-to-fix-ties-with-israel/"
+    }
+   ],
+   "summary": "כמעט 80% מבעלי זכות הבחירה בספרד הצביעו אתמול, השיעור השני בגובהו מאז שובה של הדמוקרטיה. הם שלחו הביתה את פדרו סאנצ'ס אחרי שמונה שנים. המפלגה העממית של אלברטו נונייס פייחו זכתה ב-132 מושבים, אבל אין לה רוב בלי וקס של סנטיאגו אבסקל, שזינקה מ-33 ל-52. יחד מחזיק גוש הימין 187 מושבים, הרבה מעל 176 הנדרשים. אם תקום קואליציה, מפלגת ימין קיצוני תשב בממשלת ספרד לראשונה מאז מות פרנקו ב-1975.",
+   "title": "סאנצ'ס הפסיד. הימין הקיצוני בדרך לממשלה בספרד לראשונה מאז פרנקו",
+   "url": "https://www.catalannews.com/politics/item/spanish-election-results-november-29-2026",
+   "viz": {
+    "caption": "מושבים בקונגרס הספרדי, אחרי ספירת 99.7% מהקולות",
+    "data": [
+     {
+      "l": "המפלגה העממית",
+      "v": 132
+     },
+     {
+      "l": "הסוציאליסטים",
+      "v": 116
+     },
+     {
+      "l": "וקס",
+      "v": 52
+     }
+    ],
+    "label": "176 מושבים לרוב",
+    "type": "bars",
+    "unit": "מושבים"
+   },
+   "why": "מדריד הובילה באירופה את הקו החריף נגד ישראל, ושר החוץ סער כבר בירך את שני המנצחים. אבל אף אחד מהם לא התחייב לבטל את אמברגו הנשק, ולכן התיקון ביחסים לא מובטח. ובאירופה כולה: עוד מדינה גדולה שבה יוקר הדיור וההגירה הכריעו, שנה לפני הבחירות בצרפת ובאיטליה.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1566232392379-afd9298e6a46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Daniel Prado / Unsplash",
+    "link": "https://unsplash.com/photos/flag-on-pole-beside-building-during-day-2COX4tG0tc0"
+   }
+  },
+  {
+   "id": "huang-congress",
+   "kind": "מאחורי הקלעים",
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    },
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "score": {
+    "att": 2,
+    "con": 3,
+    "cor": 3,
+    "fas": 3,
+    "fit": 3,
+    "ft": 0,
+    "link": 2,
+    "rel": 2,
+    "total": 21
+   },
+   "section": "tech",
+   "source": "Fortune",
+   "sources": [
+    {
+     "name": "Fortune: הואנג מול הקונגרס אחרי שטראמפ \"סגר את העסקה\"",
+     "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/"
+    },
+    {
+     "name": "NBC News: אנבידיה מחזירה את הואנג אחרי לחץ מטראמפ",
+     "url": "https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864"
+    },
+    {
+     "name": "אנבידיה: הודעת הדירקטוריון",
+     "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    }
+   ],
+   "summary": "\"אני סגרתי את העסקה\", אמר הנשיא טראמפ, והודה שפנה לדירקטוריון של אנבידיה \"במישרין ובעקיפין\". 11 יום אחרי שהתפטר, ג'נסן הואנג חזר לתפקידו, והמניה זינקה ב-31% ביום אחד. מחר הוא ייתן עדות בחדר סגור לשלוש ועדות של בית הנבחרים, וביום חמישי צפוי שימוע פומבי בוועדת הבנקאות של הסנאט. ברקע: רומן שהודה בו עם בכירה לשעבר בחברת Megaspeed, שגורמים בוושינגטון חושדים בקשריה למודיעין הסיני. ה-FBI העריך שהמודיעין אינו מראה שהיא סוכנת, ולפי הוושינגטון פוסט, אנבידיה תרמה 25 מיליון דולר לאולם הנשפים של טראמפ.",
+   "title": "טראמפ החזיר את ג'נסן הואנג לאנבידיה. מחר הקונגרס שואל למה",
+   "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
+   "viz": {
+    "caption": "מהתפטרות לשימוע בתוך שלושה שבועות",
+    "data": [
+     "הואנג מתפטר אחרי חשיפת הרומן",
+     "11 ימים של לחץ מהבית הלבן",
+     "חוזר לתפקיד, המניה +31%",
+     "1 בדצמבר: עדות סגורה בבית הנבחרים",
+     "3 בדצמבר: שימוע פומבי בסנאט"
+    ],
+    "type": "flow"
+   },
+   "why": "השאלה כבר אינה מי מנהל את אנבידיה, אלא מי מחליט על מכירת שבבים לסין: הדירקטוריון, הקונגרס או הבית הלבן. בקונגרס מקדמים הצעות חוק דו-מפלגתיות שיחייבו מעקב אחרי שבבים רגישים גם אחרי המשלוח. אם יעברו, הקשר האישי לנשיא יפסיק להיות קיצור דרך.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1701690466713-561feb129f85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Raphael Assouline / Unsplash",
+    "link": "https://unsplash.com/photos/the-ceiling-of-the-dome-of-the-capitol-building-njdSuzZNyLk"
+   }
+  },
+  {
+   "id": "law-firms-ai",
+   "kind": "כסף",
+   "more": [
+    {
+     "source": "גלובס",
+     "title": "קטע כלכלי",
+     "type": "podcast",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 2,
+    "cor": 1,
+    "fas": 3,
+    "fit": 3,
+    "ft": 2,
+    "link": 2,
+    "rel": 2,
+    "total": 18
+   },
+   "section": "mgmt",
+   "source": "Financial Times (דרך Startup Fortune)",
+   "sources": [
+    {
+     "name": "Startup Fortune, לפי הפייננשל טיימס: משרדי עורכי הדין מעכבים עסקאות עם קרנות",
+     "url": "https://startupfortune.com/us-law-firms-delay-private-equity-deals-as-ai-muddies-what-theyre-worth/"
+    }
+   ],
+   "summary": "גולדמן זאקס שאלה את עורכי הדין שלה כמה חסך להם ה-AI, וציפתה לקבל חלק מהחיסכון. אותה שאלה מעכבת עכשיו את כניסת קרנות ההון הפרטי לענף. לפי הפייננשל טיימס, משרדים אמריקאיים גדולים דוחים עסקאות, כי המשקיעים רוצים לדעת איך ייראה מודל החיוב כשעבודה של עשר שעות תיקח שעה. אף משרד גדול בארה\"ב עוד לא השלים עסקה עם קרן. בשוליים הענף רותח: הולנד אנד נייט ייעצה ל-36 עסקאות כאלה בתשעה חודשים, לעומת שבע בכל 2025.",
+   "title": "כמה שווה משרד עורכי דין כשה-AI מקצר כל שעה?",
+   "url": "https://startupfortune.com/us-law-firms-delay-private-equity-deals-as-ai-muddies-what-theyre-worth/",
+   "viz": {
+    "a": {
+     "s": "בכל 2025",
+     "t": "7"
+    },
+    "b": {
+     "s": "בתשעה חודשים של 2026",
+     "t": "36"
+    },
+    "caption": "עסקאות שבהן קרן קונה את צד העסקי של משרד עורכי דין (MSO), בייעוץ הולנד אנד נייט",
+    "op": "→",
+    "type": "contrast"
+   },
+   "why": "מי שגובה לפי שעה מפסיד מהיעילות. מי שגובה אחוז מהתוצאה, כמו משרדי הנזיקין, מרוויח ממנה, ולכן אליהם הכסף זורם קודם. זה מבחן לכל ענף שמוכר זמן, מרואי חשבון ועד יועצים.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Giammarco Boscaro / Unsplash",
+    "link": "https://unsplash.com/photos/book-lot-on-black-wooden-shelf-zeH-ljawHtg"
+   }
+  },
+  {
+   "id": "msci-crypto",
+   "kind": "זווית",
+   "more": [
+    {
+     "source": "גלובס",
+     "title": "קטע כלכלי",
+     "type": "podcast",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 2,
+    "cor": 3,
+    "fas": 3,
+    "fit": 2,
+    "ft": 2,
+    "link": 2,
+    "rel": 2,
+    "total": 19
+   },
+   "section": "economy",
+   "source": "The Block · Financial Times (דרך BigGo)",
+   "sources": [
+    {
+     "name": "The Block: Strategy ו-Metaplanet יוצאות ממדדי MSCI",
+     "url": "https://theblock.co/news/markets/2026-11-11-strategy-metaplanet-lose-msci-index-membership-november-reshuffle-438437"
+    },
+    {
+     "name": "BigGo, לפי הפייננשל טיימס: טראמפ מדיה מול דרישת פדיון של מיליארד דולר",
+     "url": "https://finance.biggo.com/news/d791b22b-ef1a-430c-9002-b30b99cad3df"
+    },
+    {
+     "name": "Stocktwits: אנתרופיק נכנסת למדדי MSCI ו-FTSE",
+     "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-msci-large-cap-and-ftse-global-indexes-after-record-ipo/cNbio70R90w"
+    },
+    {
+     "name": "FinancialMarkets: סיכום השבוע ותחזית לשבוע הבא",
+     "url": "https://www.financialmarkets.com/article/traders-quants-sunday-look-ahead-9d7b"
+    }
+   ],
+   "summary": "הערב, בסגירת המסחר, קרנות מחקות ימכרו מניה של חברה שרוב נכסיה ביטקוין. MSCI מוציאה את Strategy של מייקל סיילור ממדדיה הראשיים לפי כלל חדש נגד \"חברות שאינן תפעוליות\", ובאותו עדכון מצרפת את אנתרופיק, שהונפקה לפני 11 יום. גם לטראמפ מדיה זה יום קובע: עד היום מחזיקי אג\"ח המירות בהיקף מיליארד דולר רשאים לדרוש את כספם במזומן, ובסוף ספטמבר היו בקופה כ-395 מיליון דולר. לפי הפייננשל טיימס, המנכ\"ל הזמני מעדיף לשלם במזומן ובקו אשראי ולשמור כמה שיותר ביטקוין. ברקע, קרנות הביטקוין רשמו בנובמבר יציאות של 5.39 מיליארד דולר, שיא חודשי.",
+   "title": "MSCI זורקת את Strategy מהמדדים. באותו ערב נכנסת אנתרופיק",
+   "url": "https://theblock.co/news/markets/2026-11-11-strategy-metaplanet-lose-msci-index-membership-november-reshuffle-438437",
+   "viz": {
+    "caption": "טראמפ מדיה: הקופה מול הדרישה האפשרית",
+    "data": [
+     {
+      "l": "מזומן והשקעות קצרות, 30 בספטמבר",
+      "v": 395
+     },
+     {
+      "l": "אג\"ח שאפשר לדרוש לפדות היום",
+      "v": 1000
+     }
+    ],
+    "type": "bars",
+    "unit": "מיליון $"
+   },
+   "why": "מודל \"קופת הקריפטו הבורסאית\" נשען על כסף פסיבי שקונה את המניה אוטומטית. כשהמדדים סוגרים את הברז, נשאר רק המשקיע הפעיל, והוא מתמחר אותה לפי הביטקוין עצמו. ומי שמחזיק קרן מחקה עולמית, הכסף שלו עובר הערב מקריפטו ל-AI בלי שהחליט על כך.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "André François McKenzie / Unsplash",
+    "link": "https://unsplash.com/photos/gold-colored-bitcoin-iGYiBhdNTpE"
+   }
+  },
+  {
+   "id": "draft-deal",
+   "kind": "מאחורי הקלעים",
+   "more": [
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "score": {
+    "att": 2,
+    "con": 3,
+    "cor": 3,
+    "fas": 2,
+    "fit": 3,
+    "ft": 0,
+    "link": 2,
+    "rel": 2,
+    "total": 20
+   },
+   "section": "israel",
+   "source": "כיכר השבת · Times of Israel",
+   "sources": [
+    {
+     "name": "כיכר השבת: עקרונות מתווה הגיוס שנידון מול איזנקוט",
+     "url": "https://www.kikar.co.il/haredim-news/idf-draft-outline-eisenkot-quota-cancellation-hare"
+    },
+    {
+     "name": "Times of Israel: שיחות האחדות קרסו",
+     "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/"
+    },
+    {
+     "name": "Euronews: הפגישה הסתיימה בלי הסכם",
+     "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government"
+    }
+   ],
+   "summary": "גדי איזנקוט פיקד על צה\"ל, ועכשיו הוא דן במתווה שמבטל את מכסות הגיוס. לפי \"כיכר השבת\", במתווה שנידון בין \"ישר\" ליהדות התורה, מי שתורתו אומנותו יקבל פטור בלי סנקציות. בתמורה יוחמר הפיקוח בישיבות, כולל זיהוי ביומטרי, וגדולי התורה יקראו למי שאינו לומד להתגייס או לשירות אזרחי. שני הצדדים אומרים שלא התקבלה החלטה. אתמול הסתיימה פגישת איזנקוט ונתניהו אחרי שעתיים בלי התקדמות ובלי פגישה נוספת, ובנט דורש מסגרת גיוס לפני שיחתום.",
+   "title": "הרמטכ\"ל לשעבר דן בפטור לבני ישיבות, עם זיהוי ביומטרי",
+   "url": "https://www.kikar.co.il/haredim-news/idf-draft-outline-eisenkot-quota-cancellation-hare",
+   "viz": {
+    "a": {
+     "s": "המודל שנדון עד היום",
+     "t": "מכסות ויעדים"
+    },
+    "b": {
+     "s": "פטור למי שלומד בפועל",
+     "t": "פיקוח ביומטרי"
+    },
+    "caption": "מה משתנה לפי המתווה שנחשף",
+    "op": "→",
+    "type": "contrast"
+   },
+   "why": "עד 6 בדצמבר איזנקוט צריך להציג ממשלה, עם אפשרות ל-14 ימי הארכה. הטרייד-אוף חד: פטור מוסדר עם פיקוח אמיתי, או עוד שנים בלי חוק. ומעל הכול שאלה פתוחה: האם בג\"ץ יאשר חוק פטור בלי יעדים.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1574513828531-55c8c1324778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Laura Siegal / Unsplash",
+    "link": "https://unsplash.com/photos/man-wearing-black-coat-and-hat-xz6ovEZaeb4"
+   }
+  },
+  {
+   "id": "quebec-kippa",
+   "kind": "דת ומדינה",
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 2,
+    "cor": 3,
+    "fas": 3,
+    "fit": 3,
+    "ft": 0,
+    "link": 2,
+    "rel": 3,
+    "total": 19
+   },
+   "section": "jewish",
+   "source": "CP24 · ynet",
+   "sources": [
+    {
+     "name": "CP24: העליון בקנדה מאשר את חוק החילוניות של קוויבק",
+     "url": "https://www.cp24.com/news/canada/2026/11/27/supreme-court-of-canada-upholds-quebecs-secularism-law/"
+    },
+    {
+     "name": "ynet יהדות: לעובדי ציבור אסור לחבוש כיפה או לעטות חיג'אב",
+     "url": "https://www.ynet.co.il/judaism/article/skw00g3fjml"
+    },
+    {
+     "name": "Globe and Mail: התגובות לפסק הדין",
+     "url": "https://www.theglobeandmail.com/canada/article-bill-21-supreme-court-ruling-reaction-quebec-secularism-live-updates/"
+    }
+   ],
+   "summary": "שוטרת עם חיג'אב, מורה עם כיפה, שופט עם טורבן: במחוז שלם בקנדה הם לא יכולים לעבוד במקצוע שלהם. ביום שישי אישר בית המשפט העליון של קנדה את רוב חוק החילוניות של קוויבק מ-2019, שאוסר על עובדי ציבור בתפקידים מסוימים לענוד סמלים דתיים בעבודה. השופטים פסלו רק סעיף אחד, שאסר על חברי האספה הלאומית לכסות פנים, ושלושה שופטים כתבו דעת מיעוט. בפסק הדין נקבע שהחוק \"נטוע במחויבות הלגיטימית וההיסטורית של קוויבק לחילוניות המדינה\". ראש ממשלת קוויבק כבר מדבר על הרחבת הכללים גם לתלמידים.",
+   "title": "מורה עם כיפה לא תלמד בקוויבק. העליון בקנדה אישר",
+   "url": "https://www.cp24.com/news/canada/2026/11/27/supreme-court-of-canada-upholds-quebecs-secularism-law/",
+   "viz": {
+    "a": {
+     "s": "ההצבעה באספה הלאומית, 2019",
+     "t": "73 מול 35"
+    },
+    "b": {
+     "s": "העליון בקנדה, 27 בנובמבר 2026",
+     "t": "אושר"
+    },
+    "caption": "חוק 21 של קוויבק: מהאספה לבית המשפט העליון",
+    "op": "→",
+    "type": "contrast"
+   },
+   "why": "השאלה מי מעצב את המרחב הציבורי, הרוב או הפרט, עומדת גם בלב הוויכוח הישראלי על דת ומדינה, רק בכיוון ההפוך. ראש הממשלה מארק קרני הודיע שלא ישתמש בפסקת ההתגברות הפדרלית. ליהודים שומרי מצוות בקוויבק, מסלול קריירה שלם במגזר הציבורי נשאר סגור.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1635127459138-d066234a0402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Levi Meir Clancy / Unsplash",
+    "link": "https://unsplash.com/photos/the-back-of-a-persons-head-sitting-on-a-bus-syYV6A9Qcj4"
+   }
+  },
+  {
+   "id": "brain-watts",
+   "kind": "קריאה ארוכה",
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 2,
+    "cor": 1,
+    "fas": 3,
+    "fit": 3,
+    "ft": 0,
+    "link": 2,
+    "rel": 2,
+    "total": 16
+   },
+   "section": "ideas",
+   "source": "Aeon",
+   "sources": [
+    {
+     "name": "Aeon: The energy of thought",
+     "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something"
+    }
+   ],
+   "summary": "המוח שוקל כ-2% מהגוף, אבל שורף כ-20% מהקלוריות, בהספק של נורה חלשה. שני פילוסופים של המדע מגרמניה, דייוויד קולאסו ופיליפ האוייס, טוענים באיאון שזה לא פרט טכני. לדבריהם, רוב המודלים של התודעה רואים במוח חומרה שמריצה תוכנה, ושוכחים שמערכת חיה חייבת להשיג אנרגיה, לתחזק את עצמה ולפנות פסולת. המגבלה הזאת פוסלת מודלים של זיכרון שמוח אמיתי לא יכול להריץ, ומסבירה למה קרסה תיאוריית \"דלדול האגו\": צריכת הגלוקוז במוח כמעט לא משתנה במשימה קשה. הטיעון הנגדי, שהם עצמם מודים בו: האנרגיה רק מצמצמת את האפשרויות, ואינה מפריכה את הרעיון שאפשר להריץ חשיבה על כל מצע, גם על סיליקון.",
+   "title": "המוח רץ על 20 ואט, ורוב התיאוריות על החשיבה שוכחות את זה",
+   "url": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
+   "viz": {
+    "caption": "המוח האנושי: משקל קטן, תיאבון גדול",
+    "data": [
+     {
+      "l": "ממסת הגוף",
+      "v": 2
+     },
+     {
+      "l": "מהקלוריות",
+      "v": 20
+     }
+    ],
+    "label": "כ-20 ואט",
+    "type": "bars",
+    "unit": "%"
+   },
+   "why": "אם הם צודקים, השאלה על בינה מלאכותית איננה רק כמה כוח חישוב יש, אלא כמה אנרגיה כל מחשבה עולה. חוות השרתים שוברות שיאי צריכה, והמוח עושה את שלו ב-20 ואט. מי שיפצח את הפער הזה ישנה את כלכלת ה-AI.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1617791160536-598cf32026fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Milad Fakurian / Unsplash",
+    "link": "https://unsplash.com/photos/iridescent-brain-render-on-blue-purple-background-58Z17lnVS4U"
+   }
+  },
+  {
+   "id": "ice-age",
+   "kind": "מדע",
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 2,
+    "cor": 1,
+    "fas": 3,
+    "fit": 2,
+    "ft": 0,
+    "link": 1,
+    "rel": 3,
+    "total": 15
+   },
+   "section": "ideas",
+   "source": "ScienceDaily · Science",
+   "sources": [
+    {
+     "name": "ScienceDaily: ייתכן שעידן הקרח הבא כבר התחיל",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm"
+    }
+   ],
+   "summary": "מתחת לכיפת קרח באי באפין שבקנדה, בגודל מדינת דלאוור, שמורים צמחים בני אלפי שנים. הקרח קפוא לסלע ולא גורר את הקרקע, ולכן כשהוא נסוג, הצמחים נחשפים שלמים. חוקרים מאוניברסיטת קולומביה תיארכו אותם, ולפי המחקר שפרסמו ב-Science, הקרח החל לגדול שוב לפני כ-2,000 שנה. לטענתם זו הייתה תחילת התקופה הקרחונית הבאה, הרבה לפני מה שחזו המודלים. בשנות ה-60 ההתחממות הפכה את הכיוון, וכיפת הקרח עלולה להיעלם בתוך כמה מאות שנים.",
+   "title": "עידן הקרח הבא כבר התחיל. ההתחממות עצרה אותו",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
+   "viz": {
+    "caption": "כיפת הקרח בארנס, שארית אחרונה של מעטה הקרח הצפון-אמריקאי",
+    "data": [
+     "לפני 3,000 שנה: הקרח בשפל",
+     "לפני 2,000 שנה: מתחיל לגדול שוב",
+     "שנות ה-60: ההתחממות הופכת את הכיוון",
+     "המאות הבאות: עלול להיעלם לגמרי"
+    ],
+    "type": "flow"
+   },
+   "why": "המחקר מסבך את התמונה: האדם לא רק חימם את כדור הארץ, הוא עצר תהליך טבעי של קירור. אבל זה לא \"יתרון\" להתחממות, כי גם בלי האדם הקרח היה צריך כ-30 אלף שנה כדי לכסות שוב את צפון אמריקה. זו בעיקר הוכחה כמה חזק טלטלנו את המערכת.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1550695319-209e0e343dc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Dominik Van Opdenbosch / Unsplash",
+    "link": "https://unsplash.com/photos/snow-blocks-breaks-during-daytime-PtthxYbhYao"
+   }
+  },
+  {
+   "id": "gravity-wall",
+   "kind": "מוזר אבל רציני",
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 1,
+    "cor": 1,
+    "fas": 3,
+    "fit": 2,
+    "ft": 0,
+    "link": 1,
+    "rel": 3,
+    "total": 13
+   },
+   "section": "tech",
+   "source": "ScienceDaily · Science Advances",
+   "sources": [
+    {
+     "name": "ScienceDaily: הודעה דרך קיר לבנים בעזרת כבידה",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm"
+    }
+   ],
+   "spicy": true,
+   "summary": "משקולת של 1.8 טון במעלית ישנה באוניברסיטת קווינסלנד זזה בין שני מצבים: אחד סימן 0, השני 1. מעבר לקיר הלבנים, בתוך חדר שירותים, מד כבידה רגיש קלט את השינויים הזעירים ופענח מילה אחת: Gravity. הקצב היה ביט אחד לדקה, כך שהמילה לקחה כשעה. החוקרים בכלל פיתחו מאזני משאיות שמודדים משקל לפי משיכת הכבידה, והבינו שאותה פיזיקה יכולה לשאת מידע. לפי המחקר ב-Science Advances, חיישנים קוונטיים עשויים להגיע ל-500 מטר ו-15 ביט לדקה, בהנחות אופטימיות שעוד לא הוכחו.",
+   "title": "פיזיקאים שלחו הודעה דרך קיר לבנים, בעזרת כוח הכבידה",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+   "viz": {
+    "caption": "קצב השידור בניסוי",
+    "label": "מילה אחת לקחה כשעה",
+    "type": "stat",
+    "value": "1 ביט לדקה"
+   },
+   "why": "רדיו ו-Wi-Fi נחסמים בבטון, במים ובסלע. כבידה לא. זה רחוק מאוד משימוש מעשי, אבל ערוץ שאי אפשר למסך יעניין את מי שצריך לתקשר עם צוללות, מכרות או בונקרים.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1585750629386-33bdc1431574?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Gareth David / Unsplash",
+    "link": "https://unsplash.com/photos/brown-and-black-brick-wall-KREQ7J7nsNw"
+   }
+  },
+  {
+   "id": "nba-europe",
+   "kind": "כלכלת ספורט",
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "score": {
+    "att": 1,
+    "con": 2,
+    "cor": 1,
+    "fas": 2,
+    "fit": 3,
+    "ft": 0,
+    "link": 2,
+    "rel": 2,
+    "total": 15
+   },
+   "section": "sports",
+   "source": "Front Office Sports",
+   "sources": [
+    {
+     "name": "Front Office Sports: ה-NBA מגייס את ענקיות ההון הפרטי",
+     "url": "https://frontofficesports.com/article/nba-pulls-pe-giants-into-european-push-with-11b-infrastructure-plan/"
+    }
+   ],
+   "summary": "בלקסטון, אפולו, ארס, ג'יי.פי. מורגן: שורה של ענקיות הון פרטי מתייצבת מאחורי ליגת כדורסל שעוד לא קיימת. לפי Front Office Sports, ה-NBA מבקש לגייס לפחות 10 מיליארד אירו, כ-11 מיליארד דולר, כדי לבנות אולמות בסגנון אמריקאי ומתחמים מסחריים סביבם. ההשקה של NBA אירופה מתוכננת ל-2027. רוב בעלי המניות ביורוליג דחו בחודש שעבר את הצעת השיתוף, והליגה האירופית השיבה בתוכנית עשור לשווי של כ-9 מיליארד דולר. סגן הקומישנר מארק טייטום אמר שאין \"שום ספק\" שהליגה תושק, גם בלי הסכם.",
+   "title": "ה-NBA מגייס 11 מיליארד דולר לכבוש את אירופה, עם או בלי היורוליג",
+   "url": "https://frontofficesports.com/article/nba-pulls-pe-giants-into-european-push-with-11b-infrastructure-plan/",
+   "viz": {
+    "a": {
+     "s": "תוכנית האולמות של ה-NBA",
+     "t": "11 מיליארד $"
+    },
+    "b": {
+     "s": "יעד השווי של היורוליג בעוד עשור",
+     "t": "9 מיליארד $"
+    },
+    "caption": "שתי הליגות, שני סכומים",
+    "op": "מול",
+    "type": "contrast"
+   },
+   "why": "הכדורסל האירופי עובר מעולם של פטרונים מקומיים לעולם של נכסי תשתית בעיני וול סטריט. מי שמחזיק את האולם, מחזיק את הליגה. למועדונים שבנו את מעמדם ביורוליג, כולל הישראליים, זו בחירה יקרה בין נאמנות לכסף.",
+   "image": {
+    "url": "https://images.unsplash.com/photo-1729372543573-b7e1516f88cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Ed Wingate / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-building-sitting-on-top-of-a-lush-green-field-5M-f9Gz0l1E"
+   }
+  }
+ ],
+ "more": [
+  {
+   "source": "הארץ",
+   "title": "חוץ לארץ עם חן ליברמן",
+   "type": "podcast",
+   "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+  },
+  {
+   "source": "שולחן 4",
+   "title": "פודקאסט שולחן 4",
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  }
+ ],
+ "no": 22,
+ "polymarket": {
+  "change": -7.5,
+  "changeLabel": "ביממה",
+  "points": [
+   {
+    "l": "29.11",
+    "v": 39.5
+   },
+   {
+    "l": "30.11",
+    "v": 32
+   }
+  ],
+  "prob": 32,
+  "question": "האם תקום ממשלה חדשה בישראל עד 6 בדצמבר?",
+  "related": "draft-deal",
+  "source": "Polymarket (דרך FrenzyCap)",
+  "statement": "שתקום ממשלה חדשה בישראל עד 6 בדצמבר",
+  "url": "https://polymarket.com/event/next-israeli-government-formed-by"
+ },
+ "scores": [
+  {
+   "games": [
+    {
+     "as": 0,
+     "away": "הפועל תל אביב",
+     "home": "מכבי פתח תקוה",
+     "hs": 2
+    },
+    {
+     "as": 0,
+     "away": "מכבי חיפה",
+     "home": "בני סכנין",
+     "hs": 1
+    },
+    {
+     "as": 0,
+     "away": "עירוני קרית שמונה",
+     "home": "הפועל רמת גן",
+     "hs": 1
+    },
+    {
+     "as": 1,
+     "away": "עירוני טבריה",
+     "home": "הפועל חיפה",
+     "hs": 1
+    },
+    {
+     "as": 1,
+     "away": "הפועל פתח תקוה",
+     "home": "מכבי תל אביב",
+     "hs": 3
+    },
+    {
+     "as": 1,
+     "away": "הפועל ירושלים",
+     "home": "בית\"ר ירושלים",
+     "hs": 3
+    }
+   ],
+   "league": "ליגת העל",
+   "note": "מחזור 11 · נתניה–באר שבע הערב",
+   "url": "https://euro.walla.co.il/leagueround/25774"
+  },
+  {
+   "games": [
+    {
+     "as": 2,
+     "away": "מנצ'סטר סיטי",
+     "home": "ארסנל",
+     "hs": 2
+    },
+    {
+     "as": 1,
+     "away": "ליברפול",
+     "home": "אברטון",
+     "hs": 1
+    },
+    {
+     "as": 1,
+     "away": "ניוקאסל",
+     "home": "ברייטון",
+     "hs": 0
+    },
+    {
+     "as": 3,
+     "away": "האל סיטי",
+     "home": "קריסטל פאלאס",
+     "hs": 2
+    },
+    {
+     "as": 2,
+     "away": "בורנמות'",
+     "home": "פולהאם",
+     "hs": 1
+    },
+    {
+     "as": 2,
+     "away": "טוטנהאם",
+     "home": "סנדרלנד",
+     "hs": 0
+    }
+   ],
+   "league": "פרמייר ליג",
+   "note": "ראשון · מחזור 12"
+  },
+  {
+   "games": [
+    {
+     "as": 5,
+     "away": "ברצלונה",
+     "home": "דפורטיבו לה קורוניה",
+     "hs": 1
+    },
+    {
+     "as": 4,
+     "away": "סביליה",
+     "home": "ריאל סוסיאדד",
+     "hs": 2
+    },
+    {
+     "as": 2,
+     "away": "ויאריאל",
+     "home": "סלטה ויגו",
+     "hs": 1
+    },
+    {
+     "as": 1,
+     "away": "אוססונה",
+     "home": "ולנסיה",
+     "hs": 1
+    },
+    {
+     "as": 3,
+     "away": "רסינג סנטנדר",
+     "home": "לבאנטה",
+     "hs": 1
+    }
+   ],
+   "league": "לה ליגה",
+   "note": "שישי–ראשון · מחזור 14"
+  },
+  {
+   "games": [
+    {
+     "as": 105,
+     "away": "בוסטון",
+     "home": "סן אנטוניו",
+     "hs": 126
+    },
+    {
+     "as": 132,
+     "away": "אטלנטה",
+     "home": "ניו יורק",
+     "hs": 108
+    },
+    {
+     "as": 124,
+     "away": "מיאמי",
+     "home": "קליבלנד",
+     "hs": 119
+    },
+    {
+     "as": 103,
+     "away": "לייקרס",
+     "home": "ממפיס",
+     "hs": 95
+    },
+    {
+     "as": 108,
+     "away": "אורלנדו",
+     "home": "דטרויט",
+     "hs": 101
+    },
+    {
+     "as": 105,
+     "away": "דנבר",
+     "home": "טורונטו",
+     "hs": 118
+    },
+    {
+     "as": 103,
+     "away": "קליפרס",
+     "home": "גולדן סטייט",
+     "hs": 105
+    },
+    {
+     "as": 116,
+     "away": "מינסוטה",
+     "home": "סקרמנטו",
+     "hs": 98
+    }
+   ],
+   "league": "NBA",
+   "note": "ראשון · משחקים סופיים",
+   "url": "https://www.nba.com/schedule"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "singles": [
+  {
+   "text": "הבייסבול בדרך להשבתה: הסכם העבודה פוקע ב-1 בדצמבר, והקומישנר רוב מנפרד אומר שהבעלים לא יחתמו בלי תקרת שכר. ההצעה: תקרה של 258.2 מיליון דולר ורצפה של 180.2 מיליון מ-2028, וחמש קבוצות כבר מעל התקרה.",
+   "why": "השבתה תהיה המבחן הראשון לשאלה אם ענף בצמיחה יכול להכריח את השחקנים לוותר על נתח."
+  },
+  {
+   "text": "הפד בדרך להעלאה: מדד ה-PCE הליבה עלה ב-3.3% בשנה, הקצב המהיר בכמעט שלוש שנים, והצמיחה ברבעון השלישי תוקנה ל-4.3%. השווקים מתמחרים העלאה ב-9 בדצמבר כמעט בוודאות, ודוח התעסוקה ביום שישי צפוי להראות 90 אלף משרות בלבד.",
+   "why": "אם המשרות נחלשות והריבית עולה, המשכנתאות והאג\"ח ירגישו את זה גם כאן."
+  },
+  {
+   "text": "לפי הפייננשל טיימס, ההשקעה העסקית בבריטניה עולה לראשונה מאז משאל הברקזיט, בזכות תוכנה ובניית חוות שרתים. הכלכלנים הופתעו.",
+   "why": "אם זה מחזיק, ה-AI יהיה הדבר הראשון בעשור שהזיז את תפוקת העבודה הבריטית."
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "אחרי מחזור 11, לפי התוצאות · נתניה ובאר שבע ישחקו הערב",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "11",
+      "+23",
+      "27"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "11",
+      "+13",
+      "25"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "10",
+      "+9",
+      "22"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "11",
+      "+5",
+      "21"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "11",
+      "0",
+      "18"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי נתניה",
+     "vals": [
+      "10",
+      "+8",
+      "16"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "11",
+      "+1",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "11",
+      "-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "11",
+      "-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "11",
+      "-9",
+      "9"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "11",
+      "-13",
+      "9"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "11",
+      "-9",
+      "7"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "11",
+      "-14",
+      "6"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "11",
+      "-4",
+      "5"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי ארסנל–סיטי 2:2",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "12",
+      "9-2-1",
+      "29"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "12",
+      "7-2-3",
+      "23"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "12",
+      "7-1-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "12",
+      "6-4-2",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "12",
+      "6-3-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "12",
+      "5-5-2",
+      "20"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "לידס",
+     "vals": [
+      "12",
+      "5-5-2",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "טוטנהאם",
+     "vals": [
+      "12",
+      "5-3-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "האל סיטי",
+     "vals": [
+      "12",
+      "4-5-3",
+      "17"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אברטון",
+     "vals": [
+      "12",
+      "4-5-3",
+      "17"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "צ'לסי",
+     "vals": [
+      "12",
+      "5-1-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "ניוקאסל",
+     "vals": [
+      "12",
+      "4-4-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אסטון וילה",
+     "vals": [
+      "12",
+      "3-6-3",
+      "15"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "12",
+      "2-5-5",
+      "11"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "12",
+      "2-3-7",
+      "9"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "12",
+      "1-5-6",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "12",
+      "2-1-9",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "אחרי משחקי ראשון · אספניול–חטאפה הערב",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "14",
+      "13-0-1",
+      "39"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "14",
+      "11-1-2",
+      "34"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ריאל מדריד",
+     "vals": [
+      "14",
+      "11-0-3",
+      "33"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אלאבס",
+     "vals": [
+      "14",
+      "5-4-5",
+      "19"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ויאריאל",
+     "vals": [
+      "14",
+      "5-3-6",
+      "18"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "14",
+      "4-4-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "ולנסיה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "14",
+      "2-5-7",
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "14",
+      "0-5-9",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "10 הראשונות · לפי SportRadar",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "16",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "6"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "דטרויט",
+     "vals": [
+      "12",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מיאמי",
+     "vals": [
+      "12",
+      "7"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בוסטון",
+     "vals": [
+      "12",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "9",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "9",
+      "11"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "8",
+      "11"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "7",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "10 הראשונות · לפי SportRadar",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "17",
+      "4"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "16",
+      "4"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "15",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "6"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "7"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "7"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "10",
+      "10"
+     ]
+    }
+   ]
+  }
+ ],
+ "title": "סאנצ'ס הפסיד. הימין הקיצוני בדרך לממשלה בספרד לראשונה מאז פרנקו"
+}
