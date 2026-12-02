@@ -1,0 +1,1607 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T04:52:54Z",
+ "no": 24,
+ "title": "וורן באפט מת בגיל 96. מה יעשו עם 350 מיליארד דולר",
+ "art": {
+  "style": "story",
+  "motif": "economy"
+ },
+ "singles": [
+  {
+   "text": "טייוואן התפצלה: המפלגה השלטת עלתה מ-5 ל-10 מתוך 22 מחוזות וערים, כולל טאיצ'ונג. האופוזיציה החזיקה בטאיפיי עם יותר מ-53%.",
+   "why": "אם המגמה תימשך, בייג'ינג תתקשה להציג את הבחירות הבאות כמשאל עם על איחוד."
+  },
+  {
+   "text": "הין התקרב ל-161 לדולר, ושרת האוצר של יפן אמרה שהיא מוכנה ל\"פעולה נחרצת\". מדד הניקיי עלה בכ-2% ביום רביעי.",
+   "why": "אם טוקיו תתערב שוב בשוק, היא תמכור אג\"ח אמריקאיות ותלחץ על התשואות בוושינגטון."
+  },
+  {
+   "text": "מניית Bloom Energy זינקה בכ-18% ביום שלישי, אחרי דיווחים שקשרו אותה לפרויקט מרכז נתונים של SpaceX.",
+   "why": "אם החשמל ימשיך להיות צוואר הבקבוק של ה-AI, חברות הייצור העצמאי יתומחרו כמו חברות שבבים."
+  },
+  {
+   "text": "וול סטריט פתחה את דצמבר בעלייה: נאסד\"ק עלה ב-1.3% ו-S&P 500 ב-0.8%, אחרי נובמבר שנחשב לגרוע מאז 2008. אנבידיה עלתה אחרי התדריך של ג'נסן הואנג בקונגרס.",
+   "why": "אם הראלי יחזיק, נובמבר ייזכר כתיקון ולא כתחילת התפוצצות בועת ה-AI."
+  }
+ ],
+ "polymarket": {
+  "question": "האם התנועה במצר הורמוז תחזור לשגרה עד 31 בדצמבר?",
+  "statement": "שהתנועה במצר הורמוז תחזור לשגרה עד סוף השנה",
+  "prob": 2,
+  "change": -2.5,
+  "changeLabel": "בשבועיים",
+  "points": [
+   {
+    "l": "אמצע נוב׳",
+    "v": 4.5
+   },
+   {
+    "l": "01.12",
+    "v": 2
+   }
+  ],
+  "related": "hormuz-mines",
+  "url": "https://straits.live/when-will-the-strait-of-hormuz-reopen",
+  "source": "Polymarket (דרך straits.live)"
+ },
+ "items": [
+  {
+   "id": "buffett",
+   "section": "economy",
+   "kind": "פרידה",
+   "title": "באפט מת בגיל 96. ברקשייר נשארת עם 350 מיליארד דולר במזומן",
+   "summary": "ב-1965 קנה וורן באפט מפעל טקסטיל גוסס בניו אינגלנד. שישים שנה אחר כך זו אימפריה של ביטוח, רכבות ואנרגיה, ששוויה עולה על 1.2 טריליון דולר. ברקשייר הודיעה ביום שלישי שבאפט מת בשלווה, בגיל 96. הוא כבר לא ניהל: גרג אייבל החליף אותו במנכ\"לות בינואר, ובנו הווארד יושב בראש הדירקטוריון. המניה כמעט לא זזה. השאלה האמיתית היא מה יעשה אייבל עם קופת מזומנים של יותר מ-350 מיליארד דולר, ומי ימכור את מניות באפט, ששוויין כ-156 מיליארד דולר.",
+   "why": "באפט היה העוגן של השקעות ערך ושל סבלנות. בלעדיו, הלחץ על ברקשייר לחלק דיבידנד או לבצע רכישת ענק יגדל. מכירה הדרגתית של מניותיו לקרנות המשפחה תיצור היצע קבוע במניה במשך שנים.",
+   "source": "ABC News · Invezz · Outlook Money",
+   "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+   "sources": [
+    {
+     "name": "ABC News: באפט מת בגיל 96",
+     "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+    },
+    {
+     "name": "Invezz: מה הלאה לברקשייר",
+     "url": "https://invezz.com/ng/news/2026/12/02/warren-buffett-dies-aged-96-what-happens-next-for-berkshire-hathaway/"
+    },
+    {
+     "name": "Outlook Money: מי יורש את המניות",
+     "url": "https://www.outlookmoney.com/invest/warren-buffett-dies-96-fortune-berkshire-hathaway-shares-inheritance"
+    },
+    {
+     "name": "Morningstar: ברקשייר אחרי באפט",
+     "url": "https://www.morningstar.com/stocks/berkshire-hathaway-after-warren-buffett-an-early-read-what-investors-can-expect-2"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    },
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "תשואה שנתית ממוצעת, 1965 עד היום",
+    "unit": "%",
+    "data": [
+     {
+      "l": "ברקשייר",
+      "v": 19.7
+     },
+     {
+      "l": "S&P 500",
+      "v": 10.5
+     }
+    ],
+    "label": "לפי נתוני ברקשייר כפי שדווחו"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1739940197165-6b94282365ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Matt Wanetka / Unsplash",
+    "link": "https://unsplash.com/photos/a-view-of-a-bridge-over-a-body-of-water-JPmJvSg3SSI"
+   }
+  },
+  {
+   "id": "hormuz-mines",
+   "section": "energy",
+   "kind": "ניתוח",
+   "title": "שלוש מכליות עלו על מוקשים בהורמוז. הנפט קפץ ב-5% ביום",
+   "summary": "שלוש מכליות ניסו לצאת ממצר הורמוז בנתיב ש\"לא אושר\", ועלו על מוקשים. כך לפחות מספרים משמרות המהפכה, שהודיעו ביום שלישי על פיצוצים ושריפות מצפון לחצי האי מוסנדם. שם המכליות ודגליהן לא פורסמו. השוק לא חיכה לאימות: ברנט קפץ בכמעט 5% ונסגר סביב 94.8 דולר לחבית. זה קרה אחרי נובמבר שבו הנפט צנח בכ-19%, הירידה החדה מזה שנים. איראן אומרת שלא תפתח את המצר עד שארה\"ב תסיר את המצור על נמליה.",
+   "why": "השוק מתמחר עכשיו את הסיכון בשינוע ולא אובדן אספקה בפועל, ולכן הקפיצה עלולה להתהפך מהר. כל עוד המצר סגור, מחיר הדלק בישראל ובאירופה תלוי בהודעה הבאה של משמרות המהפכה, גם כשהיא לא מאומתת.",
+   "source": "Yahoo/AP · The National · Middle East Eye",
+   "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-113056924.html",
+   "sources": [
+    {
+     "name": "איראן: שלוש מכליות עלו על מוקשים",
+     "url": "https://www.yahoo.com/news/world/articles/iran-says-three-tankers-hit-113056924.html"
+    },
+    {
+     "name": "The National: הנפט עלה בכמעט 5%",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+    },
+    {
+     "name": "Middle East Eye: מחירי הנפט מזנקים",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "נפט ברנט: חודש של ירידות, יום אחד של פחד",
+    "a": {
+     "t": "‎-19%",
+     "s": "בכל נובמבר"
+    },
+    "op": "מול",
+    "b": {
+     "t": "‎+5%",
+     "s": "ביום שלישי לבדו"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1720761735305-025bd44521b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Giorgos Barazoglou / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-cargo-ship-in-the-middle-of-the-ocean-fthjdJetIMQ"
+   }
+  },
+  {
+   "id": "eisenkot-48",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "לאיזנקוט יש 48 מנדטים. 13 החסרים נמצאים אצל החרדים או הערבים",
+   "summary": "ארבעה ימים לפני שהמנדט פוקע, גדי איזנקוט הודיע שהסכמי הקואליציה בין כל מפלגות \"השינוי והתיקון\" נחתמו. הבעיה: הם מגיעים ל-48 מנדטים בלבד. כדי להגיע ל-61 יש שתי דרכים, ושתיהן יקרות. אחת היא להכניס את יהדות התורה או את ש\"ס. השנייה היא להישען על הרשימה המשותפת ורע\"מ, שיתמכו או יימנעו בהצבעת האמון. באותו יום טלפן אליו טראמפ לראשונה, ונתניהו הוביל הפגנה מול הכנסת.",
+   "why": "כל דרך מחייבת ויתור על הבטחה מרכזית: גיוס חרדים מול הישענות על המפלגות הערביות. מי שיכריע הוא שותף קטן שיקבל כוח גדול בהרבה מגודלו. אם המנדט יפקע ב-6 בדצמבר, תיתכן הארכה של 14 יום.",
+   "source": "Washington Post · PBS · Malay Mail",
+   "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/",
+   "sources": [
+    {
+     "name": "Washington Post: האופוזיציה קרובה להסכם",
+     "url": "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/"
+    },
+    {
+     "name": "PBS: איזנקוט קרוב להרכבה",
+     "url": "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government"
+    },
+    {
+     "name": "Malay Mail: שיחה עם טראמפ",
+     "url": "https://www.malaymail.com/news/world/2026/12/02/eisenkot-says-hes-close-to-unseating-netanyahu-after-coalition-deals-and-a-friendly-chat-with-trump/245575"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הדרך ל-61",
+    "unit": "מנדטים",
+    "data": [
+     {
+      "l": "חתומים",
+      "v": 48
+     },
+     {
+      "l": "חסרים",
+      "v": 13
+     },
+     {
+      "l": "רוב",
+      "v": 61
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1785075882941-ebb442d5d457?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Stock Birken / Unsplash",
+    "link": "https://unsplash.com/photos/a-white-bus-drives-past-the-knesset-building-in-jerusalem-8muaVywrxg4"
+   }
+  },
+  {
+   "id": "mlb-lockout",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "הבייסבול נעל את השחקנים. הוויכוח: האם לספורט צריכה להיות תקרה",
+   "summary": "דקה אחרי חצות, ב-2 בדצמבר, הבייסבול האמריקאי נעצר. הסכם העבודה פקע, והבעלים נעלו את השחקנים. מעכשיו אסור לקבוצות לדבר עם שחקני הסגל או לחתום שחקנים חופשיים. הלב של הסכסוך הוא תקרת שכר: הבעלים דורשים תקרה ורצפה, ואיגוד השחקנים מסרב. זו עצירת העבודה ה-10 בתולדות הליגה. בפעם הקודמת, ב-2022, הנעילה נמשכה 99 יום, ופתיחת העונה הבאה מתוכננת ל-24 במרץ.",
+   "why": "ה-NBA וה-NFL חיים עם תקרה, והבייסבול הוא אחרון הגדולים בלעדיה. הבעלים אומרים שתקרה שומרת על תחרות בין ערים עשירות לעניות. השחקנים אומרים שהיא מעבירה כסף מהם לבעלים. ההכרעה תשפיע על מודל הכסף בכל ליגה שמסתכלת על אמריקה.",
+   "source": "CBS Sports · NBC News",
+   "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/",
+   "sources": [
+    {
+     "name": "CBS Sports: נעילה עשירית בתולדות הליגה",
+     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
+    },
+    {
+     "name": "NBC News: עונת 2027 בסכנה",
+     "url": "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "הנעילה הקודמת, 2022",
+    "value": "99",
+    "label": "ימים בלי בייסבול"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1657950454959-bb4a0520b56b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Taylor Mortin / Unsplash",
+    "link": "https://unsplash.com/photos/a-baseball-stadium-with-a-full-crowd-uxFj2at1j2o"
+   }
+  },
+  {
+   "id": "geo-located",
+   "section": "psych",
+   "kind": "קריאה ארוכה",
+   "title": "הדור שההורים שלו יודעים תמיד איפה הוא",
+   "summary": "אמא אחת עקבה אחרי הבן שלה, סטודנט, דרך קבוצת פייסבוק. זו רק אחת הסצנות בכתבת השער של The Atlantic לדצמבר, \"The Geo-Located Generation\" של שרה ז'אנג. הטענה המרכזית: מוניטור תינוקות, אפליקציית מיקום, פורטל בית הספר וקבוצות ווטסאפ בנו מעקב רציף אחרי הילדים. המעקב הזה לא מרגיע את ההורים, הוא מגביר את החרדה שלהם. הילדים, מצדם, מפסידים את התרגול של עצמאות: ללכת לאיבוד, להחליט לבד, לטעות בלי עדים. הטענה הנגדית החזקה: אצל לא מעט משפחות האיתור הוא בדיוק מה שמאפשר לשחרר. הורה שרואה את הנקודה על המפה מרשה לילד לנסוע לבד באוטובוס.",
+   "why": "זה ויכוח על טרייד-אוף אמיתי בין ביטחון לעצמאות, וההורים הישראלים נמצאים במרכזו. ההשלכה רחבה מהבית: דור שגדל תחת מעקב עשוי לקבל מעקב גם בעבודה ומהמדינה.",
+   "source": "The Atlantic (דרך Let Grow)",
+   "url": "https://letgrow.org/childhood-independence-parental-surveillance/",
+   "sources": [
+    {
+     "name": "Let Grow על כתבת השער של The Atlantic",
+     "url": "https://letgrow.org/childhood-independence-parental-surveillance/"
+    },
+    {
+     "name": "The Atlantic: תוכן גיליון דצמבר",
+     "url": "https://intellicurious.com/2026/11/09/the-atlantic-magazine-december-2026-preview/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מעגל המעקב, לפי הכתבה",
+    "data": [
+     "מוניטור בעריסה",
+     "אפליקציית מיקום בטלפון",
+     "פורטל בית הספר",
+     "מעקב גם באוניברסיטה"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1485712207830-8a665e701494?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Daria Nepriakhina / Unsplash",
+    "link": "https://unsplash.com/photos/woman-holding-phone-_XR5rkprHQU"
+   }
+  },
+  {
+   "id": "override-ai",
+   "section": "mgmt",
+   "kind": "ניהול",
+   "title": "העובדים עוקפים את ה-AI גם כשהוא צודק. ובצדק",
+   "summary": "בנק גלובלי אישר מערכת AI שתחליט לבד על אשראי שגרתי. בפועל, הפקידים המשיכו לבדוק ולשנות את ההחלטות שלה. כך נוצרה \"מערכת צל\": ה-AI אחראי על הנייר, והאנשים מושכים בחוטים. זה המקרה שפותח את המאמר של דאס נאראיאנדס מהרווארד, בגיליון נובמבר-דצמבר של HBR. הטענה שלו: הבעיה איננה הטכנולוגיה, אלא שהארגון מעביר סמכות בלי להעביר אחריות. אם העובד עדיין משלם על הטעות, לעקוף את המכונה הוא מעשה רציונלי של הגנה עצמית.",
+   "why": "חברות שמשקיעות מיליארדים ב-AI עלולות לגלות שקיבלו יועץ יקר ולא מקבל החלטות. הפתרון יקר מהתוכנה: לשנות תפקידים, תמריצים ומי אשם כשמשהו משתבש.",
+   "source": "Harvard Business Review",
+   "url": "https://hbr.org/2026/09/why-your-employees-override-ai",
+   "sources": [
+    {
+     "name": "HBR: למה העובדים עוקפים את ה-AI",
+     "url": "https://hbr.org/2026/09/why-your-employees-override-ai"
+    },
+    {
+     "name": "HBR: תוכן גיליון נובמבר-דצמבר",
+     "url": "https://hbr.org/archive-toc/BR2606"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "איפה נתקע ה-AI בארגון",
+    "a": {
+     "t": "סמכות",
+     "s": "עוברת למכונה"
+    },
+    "op": "≠",
+    "b": {
+     "t": "אחריות",
+     "s": "נשארת אצל העובד"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Stephen Dawson / Unsplash",
+    "link": "https://unsplash.com/photos/turned-on-monitoring-screen-qwtCeJ5cLYs"
+   }
+  },
+  {
+   "id": "adler-kook",
+   "section": "jewish",
+   "kind": "ספרים",
+   "title": "עשרים שנה כתב הרב אדלר ספר אחד על הרב קוק",
+   "summary": "שאלה אחת חזרה בשיעורים שלו שוב ושוב, ולקח לו יותר מעשרים שנה לענות עליה בכתב. הרב אלי אדלר הוציא לאור את \"אור לדור: מרכזיות תורת הרב קוק לדורנו\". זה ספר דק, כ-80 עמודים בכריכה קשה. הוא עוסק במקומה של תורת הרב קוק בבתי המדרש ובהשפעתה על החיים הציבוריים בישראל. הטענה שעולה מתיאור ההוצאה: תורת הרב קוק היא לא פרק בהיסטוריה של הציונות הדתית, אלא אחריות להאיר בה את הדור הנוכחי.",
+   "why": "הספר יוצא כשהציונות הדתית מתווכחת על דרכה הפוליטית ועל המקום של הרב קוק בתוכה. למי שמחפש את המקורות הרעיוניים של המחנה, הוויכוח על \"מהו הרב קוק לדורנו\" חשוב יותר מכל סקר.",
+   "source": "ערוץ 7",
+   "url": "https://www.inn.co.il/news/711762",
+   "sources": [
+    {
+     "name": "ערוץ 7: הרב אלי אדלר הוציא ספר חדש",
+     "url": "https://www.inn.co.il/news/711762"
+    },
+    {
+     "name": "מעמק: עמוד הספר",
+     "url": "https://meemekhevron.org/product/%D7%90%D7%95%D6%B9%D7%A8-%D7%9C%D7%93%D7%95%D6%B9%D7%A8/"
+    }
+   ],
+   "score": {
+    "total": 11,
+    "rel": 1,
+    "cor": 1,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 1
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "\"אור לדור\"",
+    "value": "20+",
+    "label": "שנות כתיבה לספר של כ-80 עמודים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1677750844105-446e04b84dad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Viktor SOLOMONIK / Unsplash",
+    "link": "https://unsplash.com/photos/a-narrow-tunnel-with-steps-leading-up-to-it-hvMsIEo3CW0"
+   }
+  },
+  {
+   "id": "neuron-rent",
+   "section": "tech",
+   "kind": "מוזר אבל רציני",
+   "spicy": true,
+   "title": "תמורת 500 דולר בחודש אפשר לשכור מחשב שרץ על תאי מוח אנושיים",
+   "summary": "בתוך שבב סיליקון חיים 800 אלף נוירונים אנושיים, שגודלו מדגימות עור ודם של תורמים. זה ה-CL1 של חברת Cortical Labs, מחשב ביולוגי שנמכר כבר מסחרית. חברה שוויצרית, FinalSpark, משכירה גישה מרחוק לפלטפורמה דומה תמורת כ-500 דולר בחודש. כתב העת Nature דיווח השבוע שהחומרה המסחרית הופכת את המחקר בתחום לנגיש. היכולות עדיין צנועות: לשחק פונג ולזהות דיבור בסיסי. אבל ארון שלם של מחשבים כאלה צורך פחות מאלף ואט, לעומת עשרות קילוואט במרכז נתונים.",
+   "why": "אם מגבלת ה-AI היא חשמל, המוח האנושי הוא אב טיפוס של יעילות. מצד שני, השאלות האתיות כבר כאן: למי שייכים התאים, ומתי אוסף נוירונים הופך למשהו שאסור לכבות.",
+   "source": "Nature · Live Science · IEEE Spectrum",
+   "url": "https://www.livescience.com/technology/artificial-intelligence/these-living-computers-are-made-from-human-neurons",
+   "sources": [
+    {
+     "name": "Live Science: מחשבים חיים מנוירונים אנושיים",
+     "url": "https://www.livescience.com/technology/artificial-intelligence/these-living-computers-are-made-from-human-neurons"
+    },
+    {
+     "name": "IEEE Spectrum: מחשב ביולוגי למכירה",
+     "url": "https://spectrum.ieee.org/biological-computer-for-sale"
+    },
+    {
+     "name": "Scientific American",
+     "url": "https://scientificamerican.com/article/these-living-computers-are-made-from-human-neurons"
+    },
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "צריכת חשמל, בקירוב",
+    "unit": "קילוואט",
+    "data": [
+     {
+      "l": "ארון מחשבי נוירונים",
+      "v": 1,
+      "t": "כ-1"
+     },
+     {
+      "l": "מרכז נתונים ל-AI",
+      "v": 30,
+      "t": "עשרות"
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1631557676757-fcc7b1160be8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "National Cancer Institute / Unsplash",
+    "link": "https://unsplash.com/photos/hands-using-tweezers-with-petri-dish-OYlhHhzksuk"
+   }
+  },
+  {
+   "id": "words-human",
+   "section": "culture",
+   "kind": "שפה",
+   "title": "מילת השנה של קיימברידג׳: \"אנושי\". המתחרות: \"מקסינג\" ו\"מוגינג\"",
+   "summary": "מילה שאף אחד לא היה צריך לחפש במילון הגיעה לראש רשימת החיפושים. מילון קיימברידג' בחר ב\"human\" (אנושי) כמילת השנה של 2026. הסיבה: מילים כמו \"human-made\" נכנסו לשימוש כדי להבדיל בין עבודה של אדם לעבודה של מכונה. בין המתמודדות היו גם \"agent\" (סוכן AI) ו\"analogue\". מילונים אחרים בחרו כיוון הפוך: קולינס הכתיר את \"mogging\", להאפיל על מישהו אחר, ו-Dictionary.com את \"maxxing\", לסחוט את המקסימום מכל תחום בחיים.",
+   "why": "השפה מסמנת שני דחפים מנוגדים: להגן על מה שאנושי, ובאותה עת לייעל ולמדוד את עצמנו כמו מכונה. מי שמוכר \"נעשה בידי אדם\" כנראה יוכל לגבות על זה פרמיה.",
+   "source": "Cambridge · CNN · ITV",
+   "url": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/",
+   "sources": [
+    {
+     "name": "Cambridge Dictionary: מילת השנה",
+     "url": "https://dictionaryblog.cambridge.org/2026/11/18/word-of-the-year-2026/"
+    },
+    {
+     "name": "CNN: \"human\" נבחרה",
+     "url": "https://www.cnn.com/2026/11/17/world/human-cambridge-word-of-year-scli-intl"
+    },
+    {
+     "name": "CBS: \"maxxing\" של Dictionary.com",
+     "url": "https://www.cbsnews.com/news/maxxing-2026-word-of-the-year-dictionary/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מילות השנה של קיימברידג'",
+    "data": [
+     "2023: hallucinate",
+     "2024: manifest",
+     "2025: parasocial",
+     "2026: human"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1543165796-5426273eaab3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Waldemar Brandt / Unsplash",
+    "link": "https://unsplash.com/photos/open-dictionary-U3Ptj3jafX8"
+   }
+  },
+  {
+   "id": "pride-netflix",
+   "section": "watch",
+   "kind": "מה לראות",
+   "title": "נטפליקס מחזירה את גאווה ודעה קדומה. הנושא האמיתי: כסף",
+   "summary": "\"זוהי אמת המקובלת על הכול\", כתבה ג'יין אוסטן ב-1813, \"שרווק בעל הון זקוק לאישה\". המשפט עוסק בכסף, ולא בפעם הראשונה הוא חוזר למסך. ב-3 בדצמבר עולה בנטפליקס מיני-סדרה בת שישה פרקים, שכתבה דולי אלדרטון. אמה קורין מגלמת את אליזבת בנט, ג'ק לואודן את דארסי, ואוליביה קולמן משתתפת. אלדרטון אומרת שהרגשות בספר רלוונטיים היום כמו ב-1812. המבקרים עוד לא אמרו את דברם.",
+   "why": "מתחת לרומנטיקה, זה רומן על שוק נישואים, ירושות ונשים בלי זכות לרשת. כל עיבוד מחדש הוא גם מראה: מה כל דור בוחר להדגיש בסיפור על כסף ומעמד.",
+   "source": "Netflix Tudum · Yahoo",
+   "url": "https://www.netflix.com/tudum/articles/dolly-alderton-pride-and-prejudice-trailer-emma-corrin-jack-lowden",
+   "sources": [
+    {
+     "name": "Netflix Tudum: הטריילר",
+     "url": "https://www.netflix.com/tudum/articles/dolly-alderton-pride-and-prejudice-trailer-emma-corrin-jack-lowden"
+    },
+    {
+     "name": "Yahoo: הסדרות של דצמבר",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/best-tv-shows-stream-december-160232734.html"
+    },
+    {
+     "name": "The Scotsman: מה אנחנו רוצים מהעיבוד",
+     "url": "https://www.scotsman.com/arts-and-culture/film-and-tv/what-do-we-want-from-netflixs-new-pride-and-prejudice-adaptation-9377839"
+    }
+   ],
+   "score": {
+    "total": 10,
+    "rel": 1,
+    "cor": 2,
+    "att": 2,
+    "con": 0,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "נטפליקס, 3 בדצמבר",
+    "value": "6",
+    "label": "פרקים לרומן מ-1813"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1604256808679-93d4ee85af71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Rafik Wahba / Unsplash",
+    "link": "https://unsplash.com/photos/white-concrete-building-under-blue-sky-during-daytime-QiLlRhzaG2I"
+   }
+  }
+ ],
+ "more": [
+  {
+   "note": "הפודקאסט הכלכלי השבועי",
+   "source": "כלכליסט",
+   "title": "מנועי הכסף",
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+  },
+  {
+   "source": "שולחן 4",
+   "title": "פודקאסט שולחן 4",
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 12 · יום שלישי · וגם: מכבי ת״א ניצחה 1:3 את קרית שמונה",
+   "games": [
+    {
+     "home": "הפועל ירושלים",
+     "away": "הפועל חיפה",
+     "hs": 1,
+     "as": 2,
+     "date": "01.12"
+    },
+    {
+     "home": "מכבי פתח תקוה",
+     "away": "הפועל פתח תקוה",
+     "hs": 1,
+     "as": 1,
+     "date": "01.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "שלישי בלילה · משחקים סופיים",
+   "url": "https://www.nba.com/schedule",
+   "games": [
+    {
+     "home": "פילדלפיה",
+     "away": "ממפיס",
+     "hs": 103,
+     "as": 97,
+     "date": "02.12"
+    },
+    {
+     "home": "שיקגו",
+     "away": "ניו יורק",
+     "hs": 123,
+     "as": 117,
+     "date": "02.12"
+    },
+    {
+     "home": "קליבלנד",
+     "away": "אינדיאנה",
+     "hs": 107,
+     "as": 124,
+     "date": "02.12"
+    },
+    {
+     "home": "מיאמי",
+     "away": "אטלנטה",
+     "hs": 105,
+     "as": 100,
+     "date": "02.12"
+    },
+    {
+     "home": "פיניקס",
+     "away": "קליפרס",
+     "hs": 94,
+     "as": 104,
+     "date": "02.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "02.12 07:00",
+ "watchToday": [
+  {
+   "time": "20:30",
+   "comp": "ליגת העל",
+   "match": "מכבי חיפה – בית\"ר ירושלים",
+   "channel": "ערוץ לא אומת",
+   "why": "שתי קבוצות צמרת במרחק שלוש נקודות"
+  },
+  {
+   "time": "22:15",
+   "comp": "פרמייר ליג",
+   "match": "ניוקאסל – מנצ'סטר יונייטד",
+   "channel": "ספורט 3",
+   "why": "יונייטד אחרי 4:0 מביך מול ברנטפורד"
+  },
+  {
+   "time": "22:15",
+   "comp": "פרמייר ליג",
+   "match": "ברנטפורד – ארסנל",
+   "channel": "ספורט 4",
+   "why": "מי שפירקה את יונייטד מול המוליכה"
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "מחזור 12 בעיצומו · 3 משחקים נערכו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "12",
+      "+25",
+      "30"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "11",
+      "+13",
+      "25"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "11",
+      "+5",
+      "22"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "11",
+      "+5",
+      "21"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי נתניה",
+     "vals": [
+      "11",
+      "+12",
+      "19"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי חיפה",
+     "vals": [
+      "11",
+      "0",
+      "18"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "11",
+      "+1",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "12",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "12",
+      "-5",
+      "14"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "12",
+      "-10",
+      "9"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "11",
+      "-13",
+      "9"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "12",
+      "-11",
+      "7"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "12",
+      "-14",
+      "7"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "11",
+      "-4",
+      "5"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי ארסנל–סיטי 2:2",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "12",
+      "9-2-1",
+      "29"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "12",
+      "7-2-3",
+      "23"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "12",
+      "7-1-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "12",
+      "6-4-2",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "12",
+      "6-3-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "12",
+      "5-5-2",
+      "20"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "לידס",
+     "vals": [
+      "12",
+      "5-5-2",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "טוטנהאם",
+     "vals": [
+      "12",
+      "5-3-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "האל סיטי",
+     "vals": [
+      "12",
+      "4-5-3",
+      "17"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אברטון",
+     "vals": [
+      "12",
+      "4-5-3",
+      "17"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "צ'לסי",
+     "vals": [
+      "12",
+      "5-1-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "ניוקאסל",
+     "vals": [
+      "12",
+      "4-4-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אסטון וילה",
+     "vals": [
+      "12",
+      "3-6-3",
+      "15"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "12",
+      "2-5-5",
+      "11"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "12",
+      "2-3-7",
+      "9"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "12",
+      "1-5-6",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "12",
+      "2-1-9",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "אחרי מחזור 14",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "14",
+      "13-0-1",
+      "39"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "14",
+      "11-1-2",
+      "34"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ריאל מדריד",
+     "vals": [
+      "14",
+      "11-0-3",
+      "33"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אלאבס",
+     "vals": [
+      "14",
+      "5-4-5",
+      "19"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ויאריאל",
+     "vals": [
+      "14",
+      "5-3-6",
+      "18"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "14",
+      "4-4-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "14",
+      "4-4-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "ולנסיה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "חטאפה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "14",
+      "2-5-7",
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "14",
+      "0-5-9",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "10 הראשונות · לפי SportRadar · לפני משחקי 1.12 בערב",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "16",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "6"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "דטרויט",
+     "vals": [
+      "13",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מיאמי",
+     "vals": [
+      "12",
+      "7"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בוסטון",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "9",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "9",
+      "11"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "8",
+      "11"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "7",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "10 הראשונות · לפי SportRadar · לפני משחקי 1.12 בערב",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "16",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "16",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "6"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "8"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "8"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "11",
+      "10"
+     ]
+    }
+   ]
+  }
+ ]
+}
