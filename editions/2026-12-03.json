@@ -1,0 +1,1650 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T04:53:14Z",
+ "no": 25,
+ "title": "מעבדות ה-AI הגדולות מבקשות מהקונגרס לבלום אותן",
+ "art": {
+  "style": "story",
+  "motif": "ai"
+ },
+ "singles": [
+  {
+   "text": "גדי איזנקוט חתם על סיכומים קואליציוניים עם בנט ועם שאר מפלגות הגוש, אבל בנט מתנה את חתימתו בחוק הגיוס. המנדט פוקע ב-6 בדצמבר, והמגעים עם יהדות התורה עוד לא הבשילו.",
+   "why": "אם החרדים לא יחתמו, איזנקוט יצטרך את המפלגות הערביות או את הליכוד, ומפת הממשלה תשתנה."
+  },
+  {
+   "text": "באנגליה מתו בקיץ האחרון כ-5,258 בני אדם בגלל חום, לפי סוכנות הבריאות הבריטית. זה השיא מאז שהתחילו למדוד ב-2016, כמעט פי שניים מהשיא הקודם של 2022.",
+   "why": "אם הקיץ הזה הוא הנורמה החדשה, מדינות בצפון אירופה יצטרכו מזגנים, תקני בנייה ובתי חולים שלא תוכננו לחום."
+  },
+  {
+   "text": "זכויות השידור חוזרות לערוצים הפתוחים: TVNZ לקחה מ-Sky את הליגה האוסטרלית אחרי 22 עונות, ו-beIN לקחה מ-Canal+ בצרפת את הליגה האירופית וליגת הקונפרנס.",
+   "why": "אם הטלוויזיה בתשלום תמשיך לסגת, הליגות יקבלו פחות כסף אבל יותר צופים, וזה ישנה את כלכלת המועדונים."
+  },
+  {
+   "text": "ב-6 בדצמבר וול סטריט עוברת למסחר של 23 שעות ביממה, חמישה ימים בשבוע. משקיעים בדרום קוריאה כבר הראו עניין בסחר במניות AI אמריקאיות בשעות העבודה שלהם, לפי ה-FT.",
+   "why": "אם המסחר יימשך כל הלילה, גם המשקיע הישראלי יוכל לסחור בשעות נוחות, אבל התנודות ייצאו מתחום הפיקוח של שעות המסחר הרגילות."
+  }
+ ],
+ "polymarket": {
+  "question": "מי יהיה ראש הממשלה הבא של ישראל?",
+  "statement": "שגדי איזנקוט יהיה ראש הממשלה הבא",
+  "prob": 75,
+  "change": -16,
+  "changeLabel": "מאז סוף אוקטובר",
+  "points": [
+   {
+    "l": "סוף אוק׳",
+    "v": 91
+   },
+   {
+    "l": "02.12",
+    "v": 75
+   }
+  ],
+  "related": "rabbis-letter",
+  "url": "https://polymarket.com/event/who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+  "source": "Polymarket (דרך Benzinga)"
+ },
+ "items": [
+  {
+   "id": "ai-limits",
+   "section": "ai",
+   "kind": "מאחורי הקלעים",
+   "title": "מעבדות ה-AI הגדולות מבקשות מהקונגרס לבלום אותן",
+   "summary": "מתי בפעם האחרונה ביקשה תעשייה שלמה שירסנו אותה? ביום שלישי עשו את זה שלוש המעבדות החזקות בעולם, באותו יום. דריו אמודיי מאנתרופיק הציע לקונגרס חובת הערכת סיכונים, ביקורת חיצונית, בודקים מטעם המדינה בתוך המעבדות והשהיה של 60 עד 90 יום לפני שמודל חדש עוזר לבנות את הבא אחריו. סם אלטמן וגרג ברוקמן מ-OpenAI כתבו על תקרה משותפת ליכולות של בינה-על, ודמיס הסביס מגוגל דיפמיינד תמך במסגרת מגבלות. אנתרופיק גם דוחה את אימון הדור הבא שלה לפחות עד ינואר.",
+   "why": "כשהמתחרות מבקשות כללים משותפים, אף אחת לא נשארת לבד מאחור. זה טרייד-אוף קלאסי: רגולציה מאטה את המרוץ, אבל גם בונה חומה סביב מי שכבר בפנים. לחברות ה-AI הישראליות, שנשענות על המודלים האלה, קצב ההתקדמות עלול להיקבע מעכשיו בוושינגטון.",
+   "source": "Axios · The National Desk",
+   "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+   "sources": [
+    {
+     "name": "Axios: בוני ה-AI לא סומכים על עצמם",
+     "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+    },
+    {
+     "name": "The National Desk: אמודיי קורא להאטה מתואמת",
+     "url": "https://thenationaldesk.com/news/americas-news-now/anthropic-ceo-calls-for-limits-on-ai-development-as-congress-weighs-new-regulations"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "ההצעה של אמודיי לקונגרס",
+    "data": [
+     "הערכת סיכונים חובה",
+     "ביקורת חיצונית",
+     "בודקים בתוך המעבדה",
+     "השהיה של 60–90 יום"
+    ],
+    "label": "לפי Axios"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Louis Velazquez / Unsplash",
+    "link": "https://unsplash.com/photos/united-states-capitol-building-in-washington-XWW746i6WoM"
+   }
+  },
+  {
+   "id": "matrix-94",
+   "section": "tech",
+   "kind": "מוזר אבל רציני",
+   "spicy": true,
+   "title": "OpenAI טוענת שפתרה חידה מתמטית בת 57 שנה",
+   "summary": "כל שיחה עם צ'טבוט היא בעיקר מיליארדי הכפלות של מטריצות. מאז 1969 מתמטיקאים מנסים לגלות כמה מהר אפשר, עקרונית, לבצע אותן, והשיא האחרון עמד על מעריך של כ-2.371. עכשיו חוקרי OpenAI פרסמו טיוטה שטוענת שהתשובה המדויקת היא 9/4, כלומר 2.25: גם חסם עליון וגם חסם תחתון שנפגשים. חלק מההוכחה נבדק במחשב בשפת Lean, אבל לא כולה, ואף כתב עת עוד לא אישר אותה. ובכל זאת, צוות חוקרים עצמאי כבר פרסם הסבר לחלק מהתוצאה.",
+   "why": "אם ההוכחה תחזיק, זו אחת הפעמים הראשונות שמעבדת AI סוגרת שאלה יסודית במתמטיקה. היא לא תאיץ מחר את ספריות החישוב, אבל היא משנה את השאלה מי מייצר ידע בסיסי: אוניברסיטאות או חברות.",
+   "source": "The New Stack · arXiv",
+   "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
+   "sources": [
+    {
+     "name": "The New Stack: OpenAI טוענת שפתרה בעיה בת 57 שנה",
+     "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/"
+    },
+    {
+     "name": "arXiv: הסבר עצמאי לחסם 9/4",
+     "url": "https://arxiv.org/pdf/2611.09716"
+    },
+    {
+     "name": "ויקיפדיה: הסיבוכיות של כפל מטריצות",
+     "url": "https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מעריך כפל המטריצות: ככל שנמוך יותר, מהיר יותר",
+    "unit": "",
+    "data": [
+     {
+      "l": "השיטה הנאיבית",
+      "v": 3
+     },
+     {
+      "l": "השיא הקודם",
+      "v": 2.371
+     },
+     {
+      "l": "הטענה של OpenAI",
+      "v": 2.25
+     }
+    ],
+    "label": "טיוטה שטרם עברה ביקורת עמיתים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Artturi Jalli / Unsplash",
+    "link": "https://unsplash.com/photos/a-chalkboard-with-some-writing-on-it-gYrYa37fAKI"
+   }
+  },
+  {
+   "id": "kim-beijing",
+   "section": "geo",
+   "kind": "ניתוח",
+   "title": "קים ג'ונג און הגיע לבייג'ינג ברכבת, וקיבל שטיח אדום",
+   "summary": "קים ג'ונג און יצא מפיונגיאנג ברכבת לילה, והגיע לבייג'ינג לביקור ממלכתי ראשון של מנהיג צפון קוריאני מאז 1982. בחמש עשרה שנות שלטונו ביקר בסין כמה פעמים, אבל בייג'ינג מעולם לא העניקה לו את התואר \"ממלכתי\". הפעם קיבל אותו שי ג'ינפינג בהיכל העם הגדול, עם שיחה של שעתיים ומשתה. קים הבטיח לסין יחסים \"מיוחדים ביותר\". אנליסטים מעריכים שהוא מראה לטראמפ שיש לו גב, לקראת פסגה אפשרית.",
+   "why": "סין מאותתת שהיא מחזיקה במפתח לחצי האי הקוריאני, בדיוק כשוושינגטון שקועה באיראן. כל עסקה עתידית בין טראמפ לקים תעבור עכשיו דרך בייג'ינג, וזה קלף מיקוח בעוד מו\"מ: על סחר, על שבבים ועל טייוואן.",
+   "source": "Reuters · CNBC · Al Jazeera",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-02/takeaways-from-north-korean-leader-kims-first-state-visit-in-china",
+   "sources": [
+    {
+     "name": "Reuters (US News): מה לקחת מהביקור",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-02/takeaways-from-north-korean-leader-kims-first-state-visit-in-china"
+    },
+    {
+     "name": "CNBC: השיחות עם שי",
+     "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+    },
+    {
+     "name": "Al Jazeera: יחסים \"מיוחדים ביותר\"",
+     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "הארץ",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "type": "podcast",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "ביקור ממלכתי של מנהיג צפון קוריאני בסין",
+    "a": {
+     "t": "1982",
+     "s": "קים איל סונג"
+    },
+    "op": "→",
+    "b": {
+     "t": "2026",
+     "s": "קים ג'ונג און"
+    },
+    "label": "44 שנה בין שני הביקורים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1597250879783-e389582d6d2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "logojackmowo Yao / Unsplash",
+    "link": "https://unsplash.com/photos/people-walking-near-brown-and-white-concrete-building-during-daytime-M2C3wQhmAlA"
+   }
+  },
+  {
+   "id": "uk-chinese-masters",
+   "section": "policy",
+   "kind": "זווית",
+   "title": "שמונה תוכניות תואר שני בבריטניה, אפס סטודנטים שאינם סינים",
+   "summary": "בוגרת תואר שני ממנצ'סטר סיפרה לפייננשל טיימס שהייתה \"מאוכזבת מאוד\": כל חבריה לכיתה היו סינים, כמוה. לפי הנתונים הרשמיים של 2024–2025, בשמונה תוכניות של 25 סטודנטים לפחות כל הלומדים סינים, ובכ-20 תוכניות נוספות הם יותר מ-90%. הכיתה הגדולה ביותר, 50 סטודנטים בתיירות ב-UCL. האוניברסיטאות, במצוקה תקציבית, פתחו תארים של שנה אחת בעסקים ובמדעי הרוח עם רף קבלה נמוך, וגובות מסטודנטים זרים שכר לימוד גבוה בהרבה.",
+   "why": "האוניברסיטאות מוכרות \"חוויה בינלאומית\", אבל המודל העסקי שלהן מייצר את ההפך. הן מסרבות להגביל לאום אחד ל-60% מהכיתה, כי זה יעלה להן בהכנסות. זה גם שיעור לישראל: מוסד שתלוי בלקוח אחד מאבד את המוצר עצמו.",
+   "source": "Financial Times (דרך The Standard)",
+   "url": "https://www.thestandard.com.hk/world/article/350301/Chinese-students-make-up-100-of-eight-UK-masters-courses-amid-university-funding-crunch",
+   "sources": [
+    {
+     "name": "The Standard: לפי ה-FT, שמונה תוכניות סיניות במלואן",
+     "url": "https://www.thestandard.com.hk/world/article/350301/Chinese-students-make-up-100-of-eight-UK-masters-courses-amid-university-funding-crunch"
+    },
+    {
+     "name": "FT China ב-X: הכותרת המקורית",
+     "url": "https://x.com/ftchina/status/2128004910696239104"
+    },
+    {
+     "name": "Telegraph: ניתוח נתוני HESA",
+     "url": "https://telegraph.com/british-universities-chinese-students-international-education-crisis/"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "תוכניות תואר שני בבריטניה עם 100% סטודנטים סינים",
+    "value": "8",
+    "label": "ועוד כ-20 תוכניות מעל 90%, לפי ה-FT"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1758270705067-0d7edee57af0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Vitaly Gariev / Unsplash",
+    "link": "https://unsplash.com/photos/students-attentively-listening-in-a-lecture-hall-RDBb3JUdOnc"
+   }
+  },
+  {
+   "id": "oil-majors",
+   "section": "energy",
+   "kind": "ניתוח",
+   "title": "הנפט יקר, אבל אקסון ושברון לא ממהרות לקדוח",
+   "summary": "מלחמה שסוגרת את מצר הורמוז כבר תשעה חודשים אמורה להיות חגיגה לחברות הנפט. אבל אקסון ושברון הציגו השבוע תקציבי השקעה צנועים ל-2027: בערך 3% יותר מהשנה, לפי הפייננשל טיימס. שברון אף תקצץ ב-2 מיליארד דולר את ההשקעה בקידוחים בארה\"ב ותעביר כסף לחו\"ל, בעיקר לוונצואלה. את הרווחים העודפים הן מעדיפות להחזיר לבעלי המניות ולהקטין חוב: אקסון קנתה מניות ב-20 מיליארד דולר והורידה 11 מיליארד דולר מהחוב. התוכנית של אקסון מניחה שהמצר ייפתח לגמרי בשנה הבאה.",
+   "why": "ענקיות הנפט מהמרות שהמחיר הגבוה זמני, ולא רוצות להיתקע עם בארות יקרות כשהמלחמה תיגמר. מבחינת הצרכן זה אומר שההיצע לא יגדל מהר, ולכן הדלק יישאר רגיש לכל ידיעה מהמפרץ.",
+   "source": "Bloomberg · Financial Times (דרך World Today News)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/chevron-increases-2027-capital-spending-on-venezuela-chemicals",
+   "sources": [
+    {
+     "name": "Bloomberg: שברון מגדילה השקעות בוונצואלה",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/chevron-increases-2027-capital-spending-on-venezuela-chemicals"
+    },
+    {
+     "name": "World Today News: לפי ה-FT, ריסון למרות הרווחים",
+     "url": "https://www.world-today-news.com/exxon-and-chevron-hold-back-on-capital-spending-despite-iran-war-windfall/"
+    },
+    {
+     "name": "Quartz: התחזית של אקסון ל-2027",
+     "url": "https://qz.com/exxonmobil-oil-gas-output-2027-guidance-120226"
+    },
+    {
+     "name": "BOE Report: שברון מעבירה השקעות לחו\"ל",
+     "url": "https://boereport.com/2026/12/02/chevron-to-shift-2027-upstream-spending-outside-us-to-pursue-international-growth"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "תקציב ההשקעות ל-2027",
+    "unit": "מיליארד דולר",
+    "data": [
+     {
+      "l": "אקסון",
+      "v": 29,
+      "t": "28–30"
+     },
+     {
+      "l": "שברון",
+      "v": 19,
+      "t": "18.5–19.5"
+     }
+    ],
+    "label": "לפי הודעות החברות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1629540946404-ebe133e99f49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Maria Lupan / Unsplash",
+    "link": "https://unsplash.com/photos/west-bollsta-drilling-rig-in-harbor-hy97yy3e03A"
+   }
+  },
+  {
+   "id": "socgen-ai-debt",
+   "section": "economy",
+   "kind": "מאחורי הקלעים",
+   "title": "הבנקים מתחילים להיפטר מהלוואות לחוות שרתים",
+   "summary": "הלוואה לחוות שרתים של אורקל נחשבה עד לא מזמן לנכס הבטוח ביותר בעולם הבנקאות. עכשיו סוסייטה ז'נרל מחפשת קונים לכ-300 מיליון דולר מימון לשני פרויקטים של אורקל, בוויסקונסין ובטקסס, לפי הפייננשל טיימס. המחיר שמצוטט: קצת יותר מ-90 סנט לדולר. הבנק הצרפתי מימן השנה מרכזי נתונים ב-7.2 מיליארד אירו, לעומת 5.2 מיליארד ב-2025, ומודיע שיחמיר את התנאים ב-2027. בבנק מכנים את זה \"ניהול סיכונים\", לא חשש לאיכות ההלוואות.",
+   "why": "הבנקים הם הקנרית במכרה של בועת ה-AI. אם המלווים מקטינים חשיפה, ההון לבניית חוות שרתים יתייקר, והחברות שתלויות בחוב, ולא במזומן, ירגישו את זה ראשונות.",
+   "source": "Financial Times (דרך Benzinga)",
+   "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63749271/ai-data-center-loans",
+   "sources": [
+    {
+     "name": "Benzinga: בנק גדול נזהר מחוב של חוות שרתים",
+     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63749271/ai-data-center-loans"
+    },
+    {
+     "name": "Crypto Briefing: סוסייטה ז'נרל מחמירה את התנאים",
+     "url": "https://cryptobriefing.com/societe-generale-tightens-data-centre-lending"
+    },
+    {
+     "name": "FourWeekMBA: ING וסוסייטה ז'נרל מציעות עד 800 מיליון דולר",
+     "url": "https://fourweekmba.com/ai-ing-socgen-offer-up-to-800m-of-data-center-debt-ft-says/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מימון מרכזי נתונים בסוסייטה ז'נרל",
+    "unit": "מיליארד אירו",
+    "data": [
+     {
+      "l": "2025",
+      "v": 5.2
+     },
+     {
+      "l": "2026",
+      "v": 7.2
+     }
+    ],
+    "label": "וב-2027: תנאים מחמירים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1584169417032-d34e8d805e8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "İsmail Enes Ayhan / Unsplash",
+    "link": "https://unsplash.com/photos/server-room-aisle-with-metal-equipment-racks-lVZjvw-u9V8"
+   }
+  },
+  {
+   "id": "google-energy",
+   "section": "design",
+   "kind": "עיצוב",
+   "title": "גוגל רוצה שהתוכנה תיראה כאילו היא חושבת",
+   "summary": "איך מציירים מכונה שמקשיבה? בגוגל בחרו בתשובה אחת: אנרגיה. שפת העיצוב החדשה של החברה בנויה משכבות שקופות, צבע זוהר וגרדיאנטים שזזים ומגיבים, כדי לסמן מתי התוכנה מקשיבה, חושבת או מוכנה לעזור. ה-G הצבעוני בגרדיאנט הופיע לראשונה במאי 2025, ומאז הוא מתפשט לאט לכל המוצרים. גם הלוגו עצמו הוחלף השנה בשקט, לגרסה שמבוססת על הגופן Google Sans Flex.",
+   "why": "כשהממשק הופך לסוכן AI, כפתורים כבר לא מספיקים. העיצוב צריך לספר למשתמש מה המכונה עושה ברגע זה, וגוגל מנסה לקבוע את השפה שכל התעשייה תעתיק.",
+   "source": "9to5Google · Design Compass",
+   "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
+   "sources": [
+    {
+     "name": "9to5Google: הגרדיאנטים של גוגל ורעיון האנרגיה",
+     "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/"
+    },
+    {
+     "name": "Design Compass: הלוגו שהוחלף בשקט",
+     "url": "https://designcompass.org/en/2026/05-1tp-3tea/28/google-redesigned-wordmark/"
+    }
+   ],
+   "score": {
+    "total": 13,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "swatch",
+    "caption": "צבעי הגרדיאנט של גוגל",
+    "data": [
+     "#4285F4",
+     "#EA4335",
+     "#FBBC04",
+     "#34A853"
+    ],
+    "label": "ארבעת צבעי המותג, עכשיו זורמים זה לתוך זה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1614851099511-773084f6911d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Codioful / Unsplash",
+    "link": "https://unsplash.com/photos/purple-and-pink-light-illustration-n2XqPm7Bqhk"
+   }
+  },
+  {
+   "id": "singles-freedom",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "הרווקים המאושרים הם אלה שלא שופטים אותם",
+   "summary": "מה מבדיל רווק מאושר מרווק אומלל? ד\"ר אליקים כסלו מהאוניברסיטה העברית שאל יותר מ-5,000 רווקים בני 30 ומעלה בארה\"ב, בריטניה, יפן, מקסיקו וספרד. בכל חמש המדינות התמונה דומה: מי שרואה ברווקות חופש ועצמאות מרוצה יותר מחייו. ומי שמרגיש שהסביבה שופטת אותו על כך שהוא לבד, מרוצה פחות, גם אחרי שמנטרלים את שביעות הרצון הכללית שלו. במחקר שני, על נתונים מגרמניה, מצאו כסלו ועמיתיו שאנשים פתוחים לחוויות חדשות נוטים יותר להישאר רווקים.",
+   "why": "בחברה הישראלית, המשפחתית מאוד, הממצא מזיז את השאלה מ\"למה הוא לבד\" ל\"איך אנחנו מתייחסים אליו\". הסטיגמה, לא המצב עצמו, היא מה שפוגע.",
+   "source": "Phys.org · Cross-Cultural Research",
+   "url": "https://phys.org/news/2026-11-people-happy.html",
+   "sources": [
+    {
+     "name": "Phys.org: למה אנשים רווקים, ומה משמח אותם",
+     "url": "https://phys.org/news/2026-11-people-happy.html"
+    },
+    {
+     "name": "הידען: אישיות, חופש וסטיגמה",
+     "url": "https://hayadan.com/singlehood-happiness-personality-singlism-study"
+    },
+    {
+     "name": "Journal of Personality: אישיות ורווקות לאורך זמן",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1111/jopy.70102"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה מנבא שביעות רצון מרווקות",
+    "a": {
+     "t": "חופש",
+     "s": "מעלה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "שיפוטיות",
+     "s": "מורידה"
+    },
+    "label": "5,017 רווקים בחמש מדינות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1609127524547-33410282e4c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Beth Macdonald / Unsplash",
+    "link": "https://unsplash.com/photos/man-in-black-shirt-sitting-on-chair-kj7L3JS3IVA"
+   }
+  },
+  {
+   "id": "rabbis-letter",
+   "section": "jewish",
+   "kind": "דת ומדינה",
+   "title": "רבני הציונות הדתית הליברלית: אל תקים ממשלה בלי הימין",
+   "summary": "הם לא נמנים עם הקול הניצי של המחנה. הרב יעקב מדן מהר עציון, הרב דוד סתיו מצהר, הרב חיים נבון, הרב בני קלמנזון, הרב איתמר אלדר והרב עמיחי גורדין חתמו על מכתב חריג לגדי איזנקוט. הם מבקשים ממנו להקים ממשלת אחדות רחבה, ולא קואליציה שנשענת על חברי כנסת שהם מכנים \"אנטי-ציונים\". לדבריהם, ממשלה כזו עלולה לגרום ל\"קרע חסר תקדים\" בעם. במקביל הציע חתן פרס ישראל מנחם קלמנזון ממשלה של ישר, יחד, הליכוד והציונות הדתית.",
+   "why": "דווקא הרבנים שבנו גשרים עם הציבור החילוני מאותתים שגם להם יש קו אדום. זה הטרייד-אוף של איזנקוט: ממשלה מהירה עם תמיכה ערבית, או ממשלה רחבה שתדרוש ויתורים לימין.",
+   "source": "כיפה · סרוגים · ערוץ 7",
+   "url": "https://www.kipa.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa/1237942-0/",
+   "sources": [
+    {
+     "name": "כיפה: רבנים מזהירים את איזנקוט",
+     "url": "https://www.kipa.co.il/%d7%97%d7%93%d7%a9%d7%95%d7%aa/1237942-0/"
+    },
+    {
+     "name": "סרוגים: \"אל תעשה את זה\"",
+     "url": "https://www.srugim.co.il/101017681-%D7%94%D7%A8%D7%91%D7%A0%D7%99%D7%9D-%D7%94%D7%A1%D7%A8%D7%95%D7%92%D7%99%D7%9D-%D7%A4%D7%A0%D7%95-%D7%9C%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%90%D7%9C-%D7%AA%D7%A2%D7%A9%D7%94-%D7%90%D7%AA"
+    },
+    {
+     "name": "ערוץ 7: \"טעות הרת גורל\"",
+     "url": "https://www.inn.co.il/news/712173"
+    },
+    {
+     "name": "ערוץ 7: הצעתו של מנחם קלמנזון",
+     "url": "https://www.inn.co.il/news/711831"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 1,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "רבנים חתומים על המכתב לאיזנקוט",
+    "value": "6",
+    "label": "מדן, סתיו, נבון, קלמנזון, אלדר, גורדין"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1589625855146-9a228ffa6ca2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "joba khan / Unsplash",
+    "link": "https://unsplash.com/photos/books-on-brown-wooden-shelf-DVNeUPFCeMM"
+   }
+  },
+  {
+   "id": "chokepoint-trap",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "מלכודת צווארי הבקבוק: כשכל מדינה מחזיקה את השנייה בגרון",
+   "summary": "פעם קובעי מדיניות כמעט לא ראו את צווארי הבקבוק של הכלכלה העולמית. היום, כותבים הנרי פארל, אברהם ניומן ויילינג טאן ב-Foreign Affairs, הם לא רואים שום דבר אחר. הטענה המרכזית: ככל שמדינה אחת משתלטת על נקודת חנק, שבבים, מתכות נדירות או מצר ימי, השכנות מפחדות שתשתמש בה כנשק ומחפשות נקודת חנק משלהן. כך נוצרת ספירלה שבה החיפוש אחר ביטחון כלכלי מוביל לאסון גאופוליטי. הטיעון הנגדי החזק: התלות ההדדית קיימת ממילא, ומי שמוותר על מנופים פשוט נשאר חשוף, כפי שאירופה למדה מהגז הרוסי.",
+   "why": "מצר הורמוז הסגור, מגבלות השבבים על סין ומכסי המתכות הנדירות הם אותו סיפור. לישראל, שתלויה בנתיבי שיט ובשרשראות אספקה של אחרות, זו שאלה מעשית: לבנות עצמאות יקרה או להמר על שותפים.",
+   "source": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/issues/2026/105/6",
+   "sources": [
+    {
+     "name": "Foreign Affairs: גיליון נובמבר-דצמבר 2026",
+     "url": "https://www.foreignaffairs.com/issues/2026/105/6"
+    },
+    {
+     "name": "הנרי פארל: על המאמר",
+     "url": "https://henryfarrell.net/the-chokepoint-trap/"
+    },
+    {
+     "name": "The Gadfly Doctrine: ביקורת על הטיעון",
+     "url": "https://alkoch55.substack.com/p/the-chokepoint-trope"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    },
+    {
+     "source": "הארץ",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "type": "podcast",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "איך עובדת המלכודת",
+    "data": [
+     "מדינה שולטת בנקודת חנק",
+     "היריבות חוששות",
+     "גם הן בונות מנוף",
+     "כולן פגיעות יותר"
+    ],
+    "label": "לפי פארל, ניומן וטאן"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1585713181935-d5f622cc2415?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Venti Views / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-view-of-blue-and-white-boat-on-body-of-water-during-daytime-FPKnAO-CF6M"
+   }
+  }
+ ],
+ "more": [
+  {
+   "source": "שולחן 4",
+   "title": "פודקאסט שולחן 4",
+   "type": "podcast",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "source": "רשת עושים היסטוריה",
+   "title": "עושים טכנולוגיה",
+   "type": "podcast",
+   "url": "https://osimhistoria.com/show/osim-tech/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 12 · יום רביעי · וגם: עירוני טבריה ניצחה את הפועל רמת גן",
+   "games": [
+    {
+     "home": "מכבי חיפה",
+     "away": "בית\"ר ירושלים",
+     "hs": 2,
+     "as": 2,
+     "date": "02.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "מחזור 13 · אמצע שבוע",
+   "games": [
+    {
+     "home": "ברנטפורד",
+     "away": "ארסנל",
+     "hs": 1,
+     "as": 1,
+     "date": "02.12"
+    },
+    {
+     "home": "ניוקאסל",
+     "away": "מנצ'סטר יונייטד",
+     "hs": 2,
+     "as": 1,
+     "date": "02.12"
+    },
+    {
+     "home": "צ'לסי",
+     "away": "קריסטל פאלאס",
+     "hs": 2,
+     "as": 1,
+     "date": "02.12"
+    },
+    {
+     "home": "ליברפול",
+     "away": "סנדרלנד",
+     "hs": 2,
+     "as": 1,
+     "date": "02.12"
+    },
+    {
+     "home": "מנצ'סטר סיטי",
+     "away": "לידס",
+     "hs": 2,
+     "as": 0,
+     "date": "02.12"
+    },
+    {
+     "home": "אסטון וילה",
+     "away": "אברטון",
+     "hs": 2,
+     "as": 1,
+     "date": "02.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "רביעי בלילה · משחקים סופיים",
+   "url": "https://www.nba.com/schedule",
+   "games": [
+    {
+     "home": "פילדלפיה",
+     "away": "דנבר",
+     "hs": 119,
+     "as": 103,
+     "date": "03.12"
+    },
+    {
+     "home": "ניו אורלינס",
+     "away": "לייקרס",
+     "hs": 123,
+     "as": 129,
+     "date": "03.12"
+    },
+    {
+     "home": "מילווקי",
+     "away": "ניו יורק",
+     "hs": 114,
+     "as": 103,
+     "date": "03.12"
+    },
+    {
+     "home": "דטרויט",
+     "away": "ממפיס",
+     "hs": 97,
+     "as": 89,
+     "date": "03.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "03.12 06:30",
+ "watchToday": [
+  {
+   "time": "20:00",
+   "comp": "ליגת העל",
+   "match": "הפועל תל אביב – מכבי נתניה",
+   "channel": "ספורט 4",
+   "why": "השנייה בטבלה מול נתניה הלוחצת מלמטה"
+  },
+  {
+   "time": "22:00",
+   "comp": "פרמייר ליג",
+   "match": "טוטנהאם – פולהאם",
+   "channel": "ערוץ לא אומת",
+   "why": "דרבי לונדוני, ופולהאם נאבקת על חייה"
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "מחזור 12 בעיצומו · ללא טבריה–רמת גן, שתוצאתה לא אומתה",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "12",
+      "+25",
+      "30"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "11",
+      "+13",
+      "25"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "11",
+      "+5",
+      "22"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "12",
+      "+5",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי נתניה",
+     "vals": [
+      "11",
+      "+12",
+      "19"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי חיפה",
+     "vals": [
+      "12",
+      "0",
+      "19"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "11",
+      "+1",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "12",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "12",
+      "-5",
+      "14"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "12",
+      "-10",
+      "9"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "11",
+      "-13",
+      "9"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "12",
+      "-11",
+      "7"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "12",
+      "-14",
+      "7"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "11",
+      "-4",
+      "5"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי משחקי רביעי במחזור 13 · ללא הפרש שערים, לכן בשוויון הסדר משוער",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "13",
+      "9-3-1",
+      "30"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "13",
+      "8-2-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ליברפול",
+     "vals": [
+      "13",
+      "7-4-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ברייטון",
+     "vals": [
+      "13",
+      "7-2-4",
+      "23"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "13",
+      "6-4-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "13",
+      "5-6-2",
+      "21"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "לידס",
+     "vals": [
+      "13",
+      "5-5-3",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "צ'לסי",
+     "vals": [
+      "13",
+      "6-1-6",
+      "19"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "ניוקאסל",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "טוטנהאם",
+     "vals": [
+      "12",
+      "5-3-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אסטון וילה",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "13",
+      "4-5-4",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "13",
+      "3-4-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "12",
+      "2-5-5",
+      "11"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "13",
+      "2-3-8",
+      "9"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "13",
+      "1-5-7",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "13",
+      "2-1-10",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "אחרי מחזור 14",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "14",
+      "13-0-1",
+      "39"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "14",
+      "11-1-2",
+      "34"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ריאל מדריד",
+     "vals": [
+      "14",
+      "11-0-3",
+      "33"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אלאבס",
+     "vals": [
+      "14",
+      "5-4-5",
+      "19"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ויאריאל",
+     "vals": [
+      "14",
+      "5-3-6",
+      "18"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "14",
+      "4-4-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "14",
+      "4-4-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "ולנסיה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "חטאפה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "14",
+      "2-5-7",
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "14",
+      "0-5-9",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "NBA · מזרח 10 הראשונות · חישוב לפי התוצאות עד 03.12 בבוקר, ייתכנו פערים של משחק",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "13",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "7"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בוסטון",
+     "vals": [
+      "14",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "10",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "9",
+      "12"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "שיקגו",
+     "vals": [
+      "8",
+      "12"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "טורונטו",
+     "vals": [
+      "8",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "NBA · מערב 10 הראשונות · חישוב לפי התוצאות עד 03.12 בבוקר, ייתכנו פערים של משחק",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "11",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
