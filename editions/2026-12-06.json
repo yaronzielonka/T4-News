@@ -1,0 +1,1692 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T06:30:00Z",
+ "no": 28,
+ "title": "שני רבנים בבני ברק יכריעו הלילה איזו ממשלה תקום",
+ "art": {
+  "style": "story",
+  "motif": "israel"
+ },
+ "singles": [
+  {
+   "text": "שר החוץ האיראני עראקצ'י טען בפורום דוחה שהמלחמה דווקא חיזקה את איראן, והציג שבעה תנאים לחידוש השיחות ולפתיחת מצר הורמוז. ראש ממשלת קטאר הודה שהתיווך נתקל בקשיים רבים.",
+   "why": "כל עוד אין שיחות של ממש, מחיר הנפט תלוי בכל תקרית במצר."
+  },
+  {
+   "text": "אנבידיה דחתה את הגשת הדוח הרבעוני ודיווחה על חולשות בבקרה הפנימית, והמניה צנחה ביום שישי ב-7.8%. ההארכה פוקעת ב-9 בדצמבר, וביום חמישי ג'נסן הואנג צפוי להעיד בוועדת הבנקאות של הסנאט.",
+   "why": "בעיה בדוחות של החברה שמחזיקה את כל שרשרת ה-AI עלולה להפוך מתיקון טכני למשבר אמון."
+  },
+  {
+   "text": "האינפלציה בישראל ירדה במפתיע ל-1.1%, קרוב לגבול התחתון של היעד. בנק ישראל השאיר בנובמבר את הריבית על 3.25%, וההחלטה הבאה ב-4 בינואר.",
+   "why": "בזמן שהפד מעלה, בנק ישראל מתקרב להורדה. בעלי משכנתאות ירוויחו, השקל עלול להיחלש."
+  },
+  {
+   "text": "הרגולטור העצמאי החדש של הכדורגל האנגלי אישר את מכירת גייטסהד מהליגה החמישית לקבוצת Flacks מפלורידה, שקנתה 99.6% מהמניות. גם ווטרפורד האירית נמכרה השבוע למשקיעים מקליפורניה.",
+   "why": "ההון האמריקאי יורד בפירמידה עד הליגות הנמוכות, ועכשיו יש מי שבודק אותו בכניסה."
+  }
+ ],
+ "polymarket": {
+  "question": "מי יהיה ראש הממשלה הבא של ישראל?",
+  "statement": "שגדי איזנקוט יהיה ראש הממשלה הבא",
+  "prob": 87,
+  "change": 12,
+  "changeLabel": "בתוך כמה ימים",
+  "points": [
+   {
+    "l": "24.11",
+    "v": 60
+   },
+   {
+    "l": "תחילת דצמבר",
+    "v": 75
+   },
+   {
+    "l": "04.12",
+    "v": 87
+   }
+  ],
+  "related": "rabbis-deadline",
+  "url": "https://rg.org/news/prediction-markets/polymarket-daily-netanyahu-out-bitcoin-tesla-spacex-georgia-texas-december-4-2026",
+  "source": "Polymarket (דרך rg.org ו-Benzinga)"
+ },
+ "items": [
+  {
+   "id": "rabbis-deadline",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "שני רבנים בבני ברק יכריעו הלילה איזו ממשלה תקום",
+   "summary": "במוצאי שבת ישבו הרב דב לנדו והרב משה הלל הירש בבני ברק, ושקלו את גורל הממשלה הבאה. הם לא נבחרו לכנסת, אבל ההכרעה שלהם תקבע אם לאיזנקוט תהיה קואליציה של 55 חברי כנסת או ממשלת מיעוט של 47. על השולחן מונחת עסקה חריגה: חוק יסוד שיעגן פטור ללומדי תורה, יעד גיוס של 50% מכל שנתון חרדי ופטור רטרואקטיבי לבני 26 ומעלה. יהדות התורה תקבל את משרדי השיכון והבריאות. המנדט פוקע הלילה ב-23:59, והחסידים עדיין חוששים שבג\"ץ יפיל את החוק.",
+   "why": "הממשלה הבאה נולדת מעסקה על הגיוס, לא על הביטחון או הכלכלה. אם הרבנים יאשרו, איזנקוט יקבל יציבות וישלם בפטור שמעוגן בחוק יסוד; אם יסרבו, הוא יקים ממשלת חירום צרה. הטרייד-אוף: רוחב הקואליציה מול השוויון בנטל.",
+   "source": "Times of Israel · ג'רוזלם פוסט · הארץ · i24NEWS",
+   "url": "https://www.timesofisrael.com/liveblog_entry/meeting-of-utj-rabbis-on-eisenkots-conscription-legislation-ends-no-immediate-word-on-decision/",
+   "sources": [
+    {
+     "name": "Times of Israel: ישיבת רבני יהדות התורה הסתיימה בלי הכרעה",
+     "url": "https://www.timesofisrael.com/liveblog_entry/meeting-of-utj-rabbis-on-eisenkots-conscription-legislation-ends-no-immediate-word-on-decision/"
+    },
+    {
+     "name": "ג'רוזלם פוסט: ישר! ויהדות התורה קרובות להסכם",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916969"
+    },
+    {
+     "name": "הארץ: תוכנית הגיוס של איזנקוט, ועדה וחוק יסוד",
+     "url": "https://haaretz.com/israel-news/israel-politics/2026-12-05/ty-article/.premium/eisenkot-plan-proposes-committee-and-basic-law-to-regulate-haredi-conscription/000001a2-4302-d62c-a5b7-7fde3d9a0000"
+    },
+    {
+     "name": "i24NEWS: יעד של 50% גיוס חרדי",
+     "url": "https://www.i24news.tv/en/news/israel-election-s-2026/artc-exclusive-eisenkot-agrees-with-utj-on-torah-study-law-50-haredi-draft-target-adviser-calls-it-absurd"
+    },
+    {
+     "name": "אל-ג'זירה: היכן עומדים הדברים לפני 6 בדצמבר",
+     "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "חברי הכנסת בקואליציה של איזנקוט",
+    "a": {
+     "t": "55",
+     "s": "עם יהדות התורה"
+    },
+    "op": "או",
+    "b": {
+     "t": "47",
+     "s": "בלעדיה"
+    },
+    "label": "לרוב בכנסת נדרשים 61"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1574513828599-a4fefc82fe7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Laura Siegal / Unsplash",
+    "link": "https://unsplash.com/photos/people-near-dome-theater-EaFcpzpQuYU"
+   }
+  },
+  {
+   "id": "fed-hike-jobs",
+   "section": "economy",
+   "kind": "ניתוח",
+   "title": "המשק האמריקאי מאבד משרות, והפד עומד להעלות ריבית",
+   "summary": "שישה אלף משרות נעלמו בנובמבר מהמשק האמריקאי, ובכל זאת השווקים בטוחים כמעט לגמרי שהפד יעלה את הריבית ביום רביעי. הסיבה: אינפלציית הליבה טיפסה באוקטובר ל-3.3%, מעל התחזית. התשואה על אג\"ח ממשלתי לעשר שנים מתקרבת ל-5%. ביום שישי ירד S&P 500 ב-1.5% ונאסד\"ק ב-2.4%. ביום ההחלטה פוקעת גם ההארכה שקיבלה אנבידיה להגשת הדוח הרבעוני, וביום חמישי יתפרסם מדד המחירים לצרכן.",
+   "why": "ביום שישי זה היה סינגל, השבוע זו הכרעה. פד שמעלה ריבית לתוך שוק עבודה מתכווץ מהמר שהאינפלציה מסוכנת יותר ממיתון. בישראל האינפלציה ירדה ל-1.1%, ופער ריביות שמתרחב עלול לחזק את הדולר מול השקל.",
+   "source": "The Company Chronicle · Eastern Herald · Crypto Briefing",
+   "url": "https://thecompanychronicle.com/story/weekend-brief-fed-hike-odds-nvidia-bitcoin-hormuz-december-5-2026",
+   "sources": [
+    {
+     "name": "סיכום סוף השבוע: העלאת ריבית מתומחרת ב-96%",
+     "url": "https://thecompanychronicle.com/story/weekend-brief-fed-hike-odds-nvidia-bitcoin-hormuz-december-5-2026"
+    },
+    {
+     "name": "S&P 500 סגר שבוע שטוח ב-7,297",
+     "url": "https://easternherald.com/market/sp-500-today-december-5-2026/"
+    },
+    {
+     "name": "פולימרקט: 94% להעלאת ריבית אחרי נתוני האינפלציה",
+     "url": "https://cryptobriefing.com/polymarket-94-odds-december-fed-rate-hike/"
+    },
+    {
+     "name": "הסיכויים להעלאה בדצמבר: 96.5%",
+     "url": "https://marketintellabs.com/research/polymarket-fed-december-2026-hike-odds"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 1,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 1
+   },
+   "more": [
+    {
+     "source": "גלובס",
+     "title": "קטע כלכלי",
+     "type": "podcast",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מה השוק מתמחר להחלטה ב-9 בדצמבר",
+    "unit": "%",
+    "data": [
+     {
+      "l": "העלאה ב-0.25",
+      "v": 95.5
+     },
+     {
+      "l": "העלאה ב-0.5 ומעלה",
+      "v": 2.4
+     },
+     {
+      "l": "בלי שינוי",
+      "v": 1.9
+     }
+    ],
+    "label": "פולימרקט, 2 בדצמבר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1633059050703-0f1b50828402?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Joshua Woroniecki / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-building-with-columns-and-a-flag-on-the-corner-Skfy8ljB7X4"
+   }
+  },
+  {
+   "id": "empires-of-ai",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "חברת הודו המזרחית חוזרת, הפעם עם צ'טבוטים",
+   "summary": "במאה ה-18 שלטה חברת מסחר אחת בתת-היבשת ההודית, וניהלה משא ומתן עם ממשלות כאילו הייתה מדינה. ב-Foreign Affairs טוענים ההיסטוריון ניאל פרגוסון, מנכ\"ל גוגל לשעבר אריק שמידט והחוקרת ליסה קלאסן שמעבדות ה-AI הן הגלגול המודרני שלה. לפי המאמר, AI איננה טכנולוגיה כללית כמו חשמל אלא טכנולוגיה אימפריאלית: שתי אימפריות, ארה\"ב וסין, וכל השאר לקוחות תלויים. לאמריקאים חסרים וואטים, לסינים טרנזיסטורים, ו-TSMC בטייוואן היא צוואר הבקבוק. הטיעון הנגדי החזק: מודלים פתוחים וזולים מתפשטים מהר, ומבקרים טוענים שהמאמר נשען על אנלוגיה ולא על נתונים.",
+   "why": "אם הכותבים צודקים, ישראל תצטרך לבחור אימפריה ולשלם במחיר התלות. המאמר מסתיים בשאלת הכסף: ענקיות הטכנולוגיה האמריקאיות ישקיעו השנה יותר מ-600 מיליארד דולר, רובם בחוב. מי שיממן את המרוץ ינצח, לא בהכרח מי שיגיע ראשון לבינה כללית.",
+   "source": "Foreign Affairs · AI Weekly · The Decoder",
+   "url": "https://www.foreignaffairs.com/issues/2026/105/6",
+   "sources": [
+    {
+     "name": "Foreign Affairs: גיליון נובמבר-דצמבר 2026",
+     "url": "https://www.foreignaffairs.com/issues/2026/105/6"
+    },
+    {
+     "name": "AI Weekly: פרגוסון ושמידט מציגים את ה-AI כטכנולוגיה אימפריאלית",
+     "url": "https://aiweekly.co/alerts/ferguson-and-schmidt-cast-ai-as-an-imperial-technology"
+    },
+    {
+     "name": "The Decoder: OpenAI ו-Anthropic כחברות סחר קולוניאליות",
+     "url": "https://the-decoder.com/ex-google-ceo-eric-schmidt-calls-openai-and-anthropic-modern-colonial-trading-companies/"
+    },
+    {
+     "name": "סטנפורד: המיתוס של מרוץ ה-AI (עמדה נגדית)",
+     "url": "https://fsi.stanford.edu/node/38828"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי אימפריות ה-AI, לפי המאמר",
+    "a": {
+     "t": "ארה\"ב",
+     "s": "חסרים לה וואטים"
+    },
+    "op": "מול",
+    "b": {
+     "t": "סין",
+     "s": "חסרים לה טרנזיסטורים"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1650526087824-163941841b52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Leandro Barreto / Unsplash",
+    "link": "https://unsplash.com/photos/a-map-of-the-world-with-pins-on-it-nomAp6_KVXU"
+   }
+  },
+  {
+   "id": "ai-layoffs-oecd",
+   "section": "mgmt",
+   "kind": "מחקר",
+   "title": "רק אחד ממאה מעסיקים שאימצו AI פיטר עובדים בגללה",
+   "summary": "כמעט בכל רבעון מנכ\"לים מודיעים על פיטורים \"בגלל AI\", אבל הנתונים מספרים סיפור אחר. ה-OECD סקר יותר מ-8,000 מעסיקים ו-22 אלף עובדים ב-13 מדינות. רק כ-1.7% מהמעסיקים שאימצו AI ציינו אותה כגורם מרכזי לצמצום. 39% מהם דווקא הגדילו את מצבת העובדים, ו-11% צמצמו. סקר של Resume.org מצא שכשש מכל עשר חברות מציגות פיטורים כקשורים ל-AI גם כשהסיבה כספית.",
+   "why": "AI הפכה לתירוץ נוח: היא נשמעת למשקיעים טוב יותר מ\"נגמר הכסף\". אבל הפגיעה שכן קיימת נופלת על צעירים ועל בעלי מיומנויות נמוכות, כלומר על השלב הראשון בסולם. בעוד עשור החברות יגלו שאין להן מנהלים שלמדו את המקצוע מלמטה.",
+   "source": "OECD · People Matters",
+   "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html",
+   "sources": [
+    {
+     "name": "OECD: ההשפעה של AI על התעסוקה",
+     "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html"
+    },
+    {
+     "name": "People Matters: פיטורי AI מוגבלים, הסולם בלחץ",
+     "url": "https://sea.peoplemattersglobal.com/news/ai-and-emerging-tech/ai-led-layoffs-remain-limited-but-the-career-ladder-is-under-pressure-53699"
+    },
+    {
+     "name": "Sparknify: פיטורי ה-AI שלא היו",
+     "url": "https://www.sparknify.com/post/20261202-the-ai-layoffs-that-werent-en"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מעסיקים שאימצו AI: מה קרה למצבת העובדים",
+    "unit": "%",
+    "data": [
+     {
+      "l": "הגדילו",
+      "v": 39
+     },
+     {
+      "l": "צמצמו",
+      "v": 11
+     },
+     {
+      "l": "צמצמו בגלל AI",
+      "v": 1.7
+     }
+    ],
+    "label": "סקר ה-OECD, 13 מדינות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1718220216044-006f43e3a9b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Bernd Dittrich / Unsplash",
+    "link": "https://unsplash.com/photos/an-office-with-a-lot-of-desks-and-chairs-pYlBAu3de0w"
+   }
+  },
+  {
+   "id": "gaia-black-holes",
+   "section": "ideas",
+   "kind": "מדע",
+   "title": "מפה של שני מיליארד כוכבים חשפה 23 חורים שחורים רדומים",
+   "summary": "חור שחור שלא בולע דבר כמעט בלתי נראה. מה שמסגיר אותו הוא כוכב שמתנדנד סביב נקודה ריקה. כך איתר טלסקופ החלל גאיה של סוכנות החלל האירופית 23 חורים שחורים רדומים חדשים, ועכשיו ידועים 26. הנתונים פורסמו ב-2 בדצמבר, כמפה תלת-ממדית של כשני מיליארד כוכבים. במפה גם אלפי מועמדים לכוכבי לכת, רובם ענקי גז, אבל כוכבי לכת בגודל כדור הארץ גאיה לא רואה.",
+   "why": "עד היום הכרנו בעיקר חורים שחורים שבולעים חומר ופולטים קרינה. אם רובם בעצם שקטים, הספירה שלנו חסרה, והמודלים על מותם של כוכבים צריכים עדכון. מהדורת הנתונים האחרונה תגיע רק בסביבות 2030.",
+   "source": "UCL · National Geographic · ESA",
+   "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond",
+   "sources": [
+    {
+     "name": "UCL: גאיה חושפת מפה של שני מיליארד כוכבים",
+     "url": "https://www.ucl.ac.uk/news/2026/dec/gaia-unveils-two-billion-star-map-our-galaxy-and-beyond"
+    },
+    {
+     "name": "National Geographic: חורים שחורים מוזרים וכוכב לכת עם שתי שמשות",
+     "url": "https://www.nationalgeographic.com/science/article/gaia-esa-star-map-black-holes-exoplanets"
+    },
+    {
+     "name": "ESA: גאיה מגלה משפחה חדשה של חורים שחורים",
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_discovers_a_new_family_of_black_holes"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "חורים שחורים רדומים שגאיה זיהתה",
+    "unit": "",
+    "data": [
+     {
+      "l": "לפני המהדורה",
+      "v": 3
+     },
+     {
+      "l": "אחרי המהדורה",
+      "v": 26
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1476504825079-f50520ac761d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Nathan Anderson / Unsplash",
+    "link": "https://unsplash.com/photos/blue-and-black-skies-with-stars-1w7vRUndUxY"
+   }
+  },
+  {
+   "id": "caine-ai-detector",
+   "section": "culture",
+   "kind": "ספרות",
+   "spicy": true,
+   "title": "תוכנה קבעה שסיפור זוכה נכתב בידי AI. הסופר הוכיח שלא",
+   "summary": "חמישה ימים אחרי שזכה בפרס קיין לספרות אפריקאית, גילה סימבראשה קונדיזזה מזימבבואה שהוא חשוד ברמאות. כתבת ב-The Atlantic הריצה את סיפורו \"הלוחם הכחול\" בתוכנת הזיהוי Pangram, והתוכנה סימנה כמעט את כולו כטקסט של מכונה. הפרס, 10,000 ליש\"ט, נכנס לבדיקה. לפי דיווחים, ב-12 בנובמבר ניקתה אותו ועדת הפרס אחרי שבחנה את הטיוטות וההתכתבויות שלו. בסוף השבוע חזר NPR לפרשה, והשאלה שנשארה פתוחה: האם סופרים אפריקאים נחשדים יותר מאחרים?",
+   "why": "כשאין דרך אמינה להבחין בין אדם למכונה, נטל ההוכחה עובר לכותב: לשמור טיוטות ולתעד תהליך. מחקר על 3,009 משתתפים מצא שקוראים רואים ביצירה של AI פחות אותנטית, ולכן עצם החשד כבר מוריד מערכה של יצירה.",
+   "source": "NPR · AP · AI Weekly",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+   "sources": [
+    {
+     "name": "NPR: סופר מזימבבואה זכה בפרס, ואז הגיעו ההאשמות",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+    },
+    {
+     "name": "AP דרך ABC News: הזוכה דוחה את הטענה",
+     "url": "https://abcnews.com/International/wireStory/zimbabwes-caine-prize-winner-rejects-claim-ai-write-137269798"
+    },
+    {
+     "name": "AI Weekly: פרס קיין בודק את הסיפור",
+     "url": "https://aiweekly.co/node/18163"
+    },
+    {
+     "name": "סקירת מחקרים: קוראים מעדיפים כותב אנושי",
+     "url": "https://www.beautifulminds-newsletter.com/p/research-roundup-december-2026"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "ציר הזמן של הפרשה",
+    "data": [
+     "זכייה בפרס",
+     "כתבה ב-The Atlantic",
+     "בדיקה של ועדת הפרס",
+     "12.11: ניקוי, לפי דיווחים"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1505682634904-d7c8d95cdc50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Patrick Fore / Unsplash",
+    "link": "https://unsplash.com/photos/black-corona-typewriter-on-brown-wood-planks-0gkw_9fy0eQ"
+   }
+  },
+  {
+   "id": "erectus-rainforest",
+   "section": "ideas",
+   "kind": "מדע",
+   "title": "הומו ארקטוס שרד ביער הגשם הרבה אחרי שחשבנו",
+   "summary": "תשע שיניים משתי מערות בדרום סין משכתבות פרק בסיפור האנושי. לפי שני מאמרים ב-Nature, הומו ארקטוס חי ביערות גשם צפופים במחוז גואנגשי לפני 324 עד 184 אלף שנה. עד עכשיו השרידים הצעירים ביותר שלו בסין היו בני 400 אלף שנה. איזוטופים של פחמן בשיני בעלי חיים מעידים על יער סגור, בלי עשבים של סוואנה. אחת השיניים עשויה להיות בכלל של האדם הדניסובי.",
+   "why": "התיאוריה המקובלת קשרה את היעלמות הארקטוס באסיה להתפשטות יערות הגשם. אם הוא הסתדר דווקא שם, צריך הסבר אחר, למשל התחרות עם ההומו ספיינס. הסתגלות לבדה, מתברר, לא מבטיחה הישרדות.",
+   "source": "National Geographic · EurekAlert · Boston Globe",
+   "url": "https://www.nationalgeographic.com/history/article/homo-erectus-china-rainforest",
+   "sources": [
+    {
+     "name": "National Geographic: הומו ארקטוס שרד בסין 200 אלף שנה יותר",
+     "url": "https://www.nationalgeographic.com/history/article/homo-erectus-china-rainforest"
+    },
+    {
+     "name": "EurekAlert: הודעת החוקרים",
+     "url": "https://www.eurekalert.org/news-releases/1151969"
+    },
+    {
+     "name": "Boston Globe: ממצאים שמערערים את ההנחות על כושר ההסתגלות",
+     "url": "https://www.bostonglobe.com/2026/11/28/nation/homo-erectus-lived-rainforests-upending-ideas-about-their-adaptability/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "גיל השרידים הצעירים ביותר בסין (אלפי שנים)",
+    "unit": "",
+    "data": [
+     {
+      "l": "עד המחקר",
+      "v": 400
+     },
+     {
+      "l": "עכשיו",
+      "v": 184
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1657989673353-25c7a18ba1a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "SLNC / Unsplash",
+    "link": "https://unsplash.com/photos/a-group-of-people-standing-in-a-cave-HVWvzE4RC90"
+   }
+  },
+  {
+   "id": "ittihad-sale",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "בעלי מנצ'סטר יונייטד רוצים לקנות את אל-איתיחאד הסעודית",
+   "summary": "משפחת גלייזר, שאוהדי מנצ'סטר יונייטד מפגינים נגדה כבר עשרים שנה, מחפשת קבוצה חדשה בג'דה. קרן העושר הסעודית מוכרת 70% מאל-איתיחאד ושומרת 30%, במסגרת הפרטת ענקיות הליגה שבהן השתלטה ב-2023. שלוש קבוצות משקיעים מתחרות: הגלייזרים עם איש העסקים וואיל ג'מג'ום, הנסיך סעד בן עבדאללה עם הבעלים האמריקאי ג'וש האריס, ובני משפחת בן מחפוז עם הקרנות Sidra ו-BlueFive. לפי העיתון הסעודי אל-רייאדיה, האחרונים מובילים. המכירה עשויה להימשך עד 2027.",
+   "why": "הסעודים עוברים משלב הקנייה לשלב המכירה, ובודקים כמה הקבוצות שלהם שוות בשוק החופשי. אם משקיעים אמריקאים ייכנסו, הליגה הסעודית תהפוך מפרויקט תדמית של מדינה לנכס פיננסי רגיל.",
+   "source": "Inside World Football · Goal · Africa Soccer",
+   "url": "https://www.insideworldfootball.com/2026/11/10/manchester-united-majority-owner-eyes-bid-for-saudi-pro-league-side-al-ittihad/",
+   "sources": [
+    {
+     "name": "Inside World Football: בעלי יונייטד מכוונים לאל-איתיחאד",
+     "url": "https://www.insideworldfootball.com/2026/11/10/manchester-united-majority-owner-eyes-bid-for-saudi-pro-league-side-al-ittihad/"
+    },
+    {
+     "name": "Goal: שלוש בריתות במאבק על אל-איתיחאד",
+     "url": "https://www.goal.com/en-za/news/3-powerful-alliances-american-saudi-battle-over-ownership-of-al-ittihad/blt4ec56ef157213f0b"
+    },
+    {
+     "name": "Africa Soccer: אל-איתיחאד מתקרבת לבעלות פרטית",
+     "url": "https://africasoccer.com/saudi-arabias-al-ittihad-moves-closer-to-private-ownership/"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "המבנה המוצע לאל-איתיחאד",
+    "data": [
+     {
+      "l": "למשקיע הפרטי",
+      "v": 70
+     },
+     {
+      "l": "נשאר בקרן העושר",
+      "v": 30
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Mario Klassen / Unsplash",
+    "link": "https://unsplash.com/photos/high-angel-photography-of-football-stadium-70YxSTWa2Zw"
+   }
+  },
+  {
+   "id": "doha-bilingual",
+   "section": "design",
+   "kind": "עיצוב",
+   "title": "בדוחה עיצבו לוגו שבו לערבית ולאנגלית אותו משקל",
+   "summary": "בכל שלט דו-לשוני יש שפה למעלה ושפה למטה, וכל קורא מבין מי חשוב יותר. המעצבת סמר מקרון מסטודיו פנטגרם ניסתה לבטל את ההיררכיה הזאת בזהות החזותית של הביאנלה לעיצוב בדוחה. האותיות הערביות והלטיניות משתלבות זו בזו בקומפוזיציה אחת, ואף שפה לא יושבת מעל השנייה. אין לוגו קבוע: יש מערכת טיפוגרפית גמישה שמשתנה לפי ההקשר. את הכחול הרווי של המותג שמרו מהזהות הקודמת.",
+   "why": "בישראל, עם עברית, ערבית ואנגלית על כל שלט, ההחלטה מי עולה למעלה היא החלטה פוליטית. העבודה בדוחה מראה שאפשר לבנות שוויון בין שפות בתוך האותיות עצמן, במחיר של פחות קריאות במבט ראשון.",
+   "source": "Creative Boom · Design Week · Pentagram",
+   "url": "https://www.creativeboom.com/news/pentagrams-festival-identity-finds-a-clever-way-to-give-arabic-and-english-equal-billing/",
+   "sources": [
+    {
+     "name": "Creative Boom: ערבית ואנגלית בשורה אחת",
+     "url": "https://www.creativeboom.com/news/pentagrams-festival-identity-finds-a-clever-way-to-give-arabic-and-english-equal-billing/"
+    },
+    {
+     "name": "Design Week: זהות דו-לשונית גמישה לביאנלה בדוחה",
+     "url": "https://www.designweek.co.uk/pentagram-creates-dynamic-bilingual-identity-for-design-doha-biennial-2026/"
+    },
+    {
+     "name": "Pentagram: Design Doha Biennial",
+     "url": "https://www.pentagram.com/work/design-doha-biennial"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 3,
+    "att": 0,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי דרכים לשלט דו-לשוני",
+    "a": {
+     "t": "שלט רגיל",
+     "s": "שפה אחת מעל השנייה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "דוחה",
+     "s": "שתי השפות שזורות"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1650853649512-039107922524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "aboodi vesakaran / Unsplash",
+    "link": "https://unsplash.com/photos/a-building-with-a-design-on-it-YJ9vNlTeN1g"
+   }
+  },
+  {
+   "id": "hanukkah-maccabees",
+   "section": "jewish",
+   "kind": "הגות",
+   "title": "החשמונאים ניצחו את היוונים. ואז הפסידו לעצמם",
+   "summary": "הערב מדליקים נר שלישי, ויהודים בעולם מתווכחים מי בעצם היו המכבים. ההיסטוריון גיל טרוי כתב השבוע שחנוכה הוא חג ציוני מובהק, ותקף יהודים אנטי-ציונים שרוצים לוותר על מנהגיו. מאמר תגובה השיב שהוא מצמצם את החג ללאומיות בלבד. בג'רוזלם פוסט הזכיר רב ורופא שגם צאצאי החשמונאים שייכים לסיפור: מלחמת אחים, ולפי התלמוד שנאת חינם שהחריבה את הבית השני. והרב קלמן טופ מנה ארבע קריאות שונות לחג: השגחה, גבורה, מסירות נפש ונאמנות למסורת.",
+   "why": "השאלה איזה חנוכה חוגגים איננה אקדמית בשבוע שבו קואליציה נבנית על פשרה בין חרדים לחילונים. סיפור החשמונאים מזכיר שניצחון צבאי לא מבטיח אחדות, ושהמחלוקת מבפנים מסוכנת לא פחות מהאויב מבחוץ.",
+   "source": "Jewish Journal · ג'רוזלם פוסט",
+   "url": "https://www.jpost.com/opinion/article-916744",
+   "sources": [
+    {
+     "name": "ג'רוזלם פוסט: מה מנהיגי ישראל צריכים ללמוד מהמכבים",
+     "url": "http://www.jpost.com/opinion/article-916744"
+    },
+    {
+     "name": "Jewish Journal: האנטי-ציונים הם הגרינץ'",
+     "url": "https://jewishjournal.com/commentary/opinion/394753/the-anti-zionists-are-the-grinches-not-us/"
+    },
+    {
+     "name": "Jewish Journal: חנוכה כחג של שונות",
+     "url": "https://jewishjournal.com/judaism/394669/hanukkah-a-celebration-of-difference/"
+    },
+    {
+     "name": "Saturday Syllabus: מהדורת חנוכה (תגובה)",
+     "url": "https://hankkalet.substack.com/p/saturday-syllabus-dec-5-hanukkah"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "ארבע קריאות של חנוכה",
+    "data": [
+     "השגחה",
+     "גבורה",
+     "מסירות נפש",
+     "נאמנות למסורת"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1675219119611-40323b738563?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Gary Sankary / Unsplash",
+    "link": "https://unsplash.com/photos/a-group-of-lit-candles-in-a-dark-room-i1ho_EKbBUE"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "source": "IDI",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "type": "podcast",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 13 · שבת · מכבי תל אביב ניצחה בעשרה שחקנים",
+   "games": [
+    {
+     "home": "מכבי תל אביב",
+     "away": "עירוני טבריה",
+     "hs": 2,
+     "as": 0,
+     "date": "05.12"
+    },
+    {
+     "home": "הפועל חיפה",
+     "away": "מכבי חיפה",
+     "hs": 2,
+     "as": 0,
+     "date": "05.12"
+    },
+    {
+     "home": "הפועל רמת גן",
+     "away": "הפועל ירושלים",
+     "hs": 0,
+     "as": 0,
+     "date": "05.12"
+    },
+    {
+     "home": "הפועל פתח תקוה",
+     "away": "עירוני קרית שמונה",
+     "hs": 0,
+     "as": 0,
+     "date": "05.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "מחזור 14 · שבת · הניצחון הגדול של צ'לסי על ליברפול מאז 2000",
+   "games": [
+    {
+     "home": "צ'לסי",
+     "away": "ליברפול",
+     "hs": 3,
+     "as": 0,
+     "date": "05.12"
+    },
+    {
+     "home": "ברנטפורד",
+     "away": "מנצ'סטר סיטי",
+     "hs": 1,
+     "as": 1,
+     "date": "05.12"
+    }
+   ]
+  },
+  {
+   "league": "גביע ה-NBA",
+   "note": "רבע גמר · 40 נקודות לוומבניאמה · שאר משחקי רבע הגמר לא אומתו בזמן הסגירה",
+   "games": [
+    {
+     "home": "סן אנטוניו",
+     "away": "דאלאס",
+     "hs": 129,
+     "as": 122,
+     "date": "05.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "05.12 23:30",
+ "watchToday": [
+  {
+   "time": "16:00",
+   "comp": "פרמייר ליג",
+   "match": "אברטון – פולהאם",
+   "channel": "ספורט 2",
+   "why": "פותח את יום ראשון באנגליה"
+  },
+  {
+   "time": "20:30",
+   "comp": "ליגת העל",
+   "match": "בית\"ר ירושלים – הפועל באר שבע",
+   "channel": "ערוץ לא אומת",
+   "why": "קרב ישיר על המקום השלישי"
+  },
+  {
+   "time": "שעה לא אומתה",
+   "comp": "פרמייר ליג",
+   "match": "טוטנהאם – ארסנל",
+   "channel": "ערוץ לא אומת",
+   "why": "דרבי צפון לונדון, המוליכה בחוץ"
+  },
+  {
+   "time": "שעה לא אומתה",
+   "comp": "פרמייר ליג",
+   "match": "ניוקאסל – סנדרלנד",
+   "channel": "ערוץ לא אומת",
+   "why": "דרבי הצפון, סנדרלנד בתחתית"
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "אחרי מחזור 12 · מחזור 13 נפתח היום · *טבריה: ניכוי נקודות, חישוב לפי הטבלה הקודמת · הטבלה לא עודכנה אחרי משחקי שבת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "12",
+      "+25",
+      "30"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "12",
+      "+17",
+      "28"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "12",
+      "+5",
+      "23"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "12",
+      "+5",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי נתניה",
+     "vals": [
+      "12",
+      "+8",
+      "19"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי חיפה",
+     "vals": [
+      "12",
+      "0",
+      "19"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "12",
+      "+1",
+      "17"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "12",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "12",
+      "-5",
+      "14"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "12",
+      "-10",
+      "9"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "12",
+      "-14",
+      "9"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "12",
+      "-3",
+      "8"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "12",
+      "-11",
+      "7"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "12",
+      "-14",
+      "7"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי מחזור 13 · ללא הפרש שערים, לכן בשוויון הסדר משוער · הטבלה לא עודכנה אחרי משחקי שבת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "13",
+      "9-3-1",
+      "30"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "13",
+      "8-2-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ליברפול",
+     "vals": [
+      "13",
+      "7-4-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ברייטון",
+     "vals": [
+      "13",
+      "7-2-4",
+      "23"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "13",
+      "6-4-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "13",
+      "5-6-2",
+      "21"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "לידס",
+     "vals": [
+      "13",
+      "5-5-3",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "צ'לסי",
+     "vals": [
+      "13",
+      "6-1-6",
+      "19"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "ניוקאסל",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "טוטנהאם",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אסטון וילה",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "13",
+      "4-5-4",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "13",
+      "3-4-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "13",
+      "2-6-5",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "13",
+      "2-3-8",
+      "9"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "13",
+      "1-5-7",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "13",
+      "2-1-10",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "אחרי משחק הפתיחה של מחזור 15 (אלאבס–אספניול) · בשוויון הסדר משוער · הטבלה לא עודכנה אחרי משחקי שבת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "14",
+      "13-0-1",
+      "39"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "14",
+      "11-1-2",
+      "34"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ריאל מדריד",
+     "vals": [
+      "14",
+      "11-0-3",
+      "33"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "אלאבס",
+     "vals": [
+      "15",
+      "5-5-5",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "13",
+      "5-4-4",
+      "19"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ויאריאל",
+     "vals": [
+      "14",
+      "5-3-6",
+      "18"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אוססונה",
+     "vals": [
+      "14",
+      "4-4-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "ולנסיה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "חטאפה",
+     "vals": [
+      "14",
+      "3-4-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "14",
+      "2-5-7",
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "14",
+      "0-5-9",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "NBA · מזרח 10 הראשונות · חישוב לפי התוצאות עד 04.12 בבוקר, ייתכנו פערים של משחק · הטבלה לא עודכנה אחרי משחקי שבת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "7"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בוסטון",
+     "vals": [
+      "14",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "10",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "8",
+      "12"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "8",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "NBA · מערב 10 הראשונות · לפי התוצאות עד 04.12 בבוקר, ייתכנו פערים של משחק · הטבלה לא עודכנה אחרי משחקי שבת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "11",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
