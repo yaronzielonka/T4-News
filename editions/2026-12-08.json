@@ -1,0 +1,1708 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T06:30:00+02:00",
+ "no": 30,
+ "title": "ביטקוין נחתך בחצי בחודש, בגלל פחד מ-AI שישבור את ההצפנה",
+ "art": {
+  "style": "story",
+  "motif": "ai"
+ },
+ "singles": [
+  {
+   "text": "הפד צפוי להעלות מחר את הריבית ב-0.25%, אל מעבר לטווח של 3.75%–4%. בשוק מתמחרים זאת בכ-95%, והאינפלציה בארה\"ב עומדת על 3.8%.",
+   "why": "העלאה בזמן שהמשק מאבד משרות תחזק את הדולר ותעלה את מחיר הכסף גם בישראל."
+  },
+  {
+   "text": "טיל פגע ביום שני במכלית בדגל הודו מול פוג'יירה שבאיחוד האמירויות. הברנט קפץ עד 93.29 דולר לחבית לפני שנרגע.",
+   "why": "אם התקיפות יימשכו, פרמיית המלחמה תחזור למחיר הדלק, וממנו לאינפלציה."
+  },
+  {
+   "text": "בנובמבר נרשמו בארה\"ב 20,992 פיטורים שיוחסו ל-AI, פי 16 מאוקטובר. קליפורניה מתקנת את חוק הפיטורים שלה ותחייב לדווח על תפקיד ה-AI.",
+   "why": "כשחובת דיווח נכנסת לחוק, ה-AI הופך מתירוץ נוח לנתון שאפשר למדוד ולתבוע עליו."
+  },
+  {
+   "text": "האו\"ם מבקש 37 מיליארד דולר לסיוע הומניטרי ב-2027, 4 מיליארד יותר מאשתקד. הבקשה הגדולה ביותר, 4.6 מיליארד, היא לשטחים הפלסטיניים.",
+   "why": "פער המימון השאיר השנה 31 מיליון נזקקים בלי סיוע, והתורמות הגדולות מקצצות."
+  }
+ ],
+ "polymarket": {
+  "question": "האם נתניהו יסיים את כהונתו עד 13 בדצמבר?",
+  "statement": "שנתניהו יסיים את כהונתו עד 13 בדצמבר",
+  "prob": 65,
+  "change": 19,
+  "changeLabel": "מאז 3.12",
+  "points": [
+   {
+    "l": "03.12",
+    "v": 46
+   },
+   {
+    "l": "04.12",
+    "v": 66
+   },
+   {
+    "l": "06.12",
+    "v": 75
+   },
+   {
+    "l": "07.12",
+    "v": 65
+   }
+  ],
+  "related": "draft-deal",
+  "url": "https://rg.org/news/prediction-markets/polymarket-daily-israel-government-vote-bitcoin-cowboys-seahawks-december-7-2026",
+  "source": "Polymarket (דרך rg.org, נכון לבוקר 7.12)"
+ },
+ "items": [
+  {
+   "id": "bitcoin-quantum",
+   "section": "ai",
+   "kind": "ניתוח",
+   "title": "ביטקוין איבד חצי מערכו בחודש. הפחד: AI ישבור את ההצפנה",
+   "summary": "מה קורה למטבע שכל ערכו נשען על מתמטיקה, כשמישהו מטיל ספק במתמטיקה? ביום שבת ירד הביטקוין מתחת ל-41 אלף דולר, כמחצית משוויו לפני חודש. הטריגר לא היה ריבית ולא רגולציה: סוכנויות אמריקאיות, ובהן ה-NSA, וחברות טכנולוגיה גדולות קראו להאיץ את המעבר להצפנה עמידה למחשבים קוונטיים, אחרי שמעבדות AI חשפו תגליות חדשות. המטבע תיקן לכ-47 אלף דולר כשהמעבדות הרגיעו. דויטשה בנק מזכיר שאיש עוד לא הדגים מתקפה מעשית על הביטקוין, ובפולימרקט מתמחרים ב-2% בלבד את הסיכוי שמחשב קוונטי ישבור אותו השנה.",
+   "why": "הסיכון האמיתי אינו פריצה מחר בבוקר, אלא האמון. רשת מבוזרת מתקשה לעבור יחד לתקן הצפנה חדש, ולכן היא פגיעה יותר מבנק שיכול פשוט לעדכן תוכנה. הטרייד-אוף: הביזור שמגן על הביטקוין מפוליטיקאים הופך אותו לאיטי מול איום טכנולוגי.",
+   "source": "CNBC · Bloomberg · NBC News",
+   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "sources": [
+    {
+     "name": "CNBC: ביטקוין צונח על רקע חשש מ-AI ומחשוב קוונטי",
+     "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    },
+    {
+     "name": "Bloomberg: ביטקוין סביב שפל של שנתיים אחרי הבהלה",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic"
+    },
+    {
+     "name": "NBC News: מחירי הקריפטו צונחים",
+     "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מחיר ביטקוין, אלפי דולרים",
+    "unit": "",
+    "data": [
+     {
+      "l": "לפני חודש",
+      "v": 82,
+      "t": "כ-82"
+     },
+     {
+      "l": "שבת, השפל",
+      "v": 41,
+      "t": "מתחת ל-41"
+     },
+     {
+      "l": "אחרי התיקון",
+      "v": 47,
+      "t": "כ-47"
+     }
+    ],
+    "label": "לפני חודש: הערכה לפי ירידה של כמחצית"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "André François McKenzie / Unsplash",
+    "link": "https://unsplash.com/photos/gold-colored-bitcoin-iGYiBhdNTpE"
+   }
+  },
+  {
+   "id": "brexit-reset",
+   "section": "economy",
+   "kind": "מאחורי הקלעים",
+   "title": "עשור אחרי הברקזיט, בריטניה מצביעה להעתיק את חוקי אירופה",
+   "summary": "397 חברי פרלמנט הצביעו ביום שני בערב בעד חוק שמחזיר את בריטניה לאט אל ספר החוקים של בריסל. 116 בלבד התנגדו. חוק השותפות האירופית, הדגל של אנדי ברנהאם, מאפשר לממשלה לאמץ תקנות חדשות של האיחוד בתחומי המזון והחקלאות ובשוק הפליטות, כמעט בלי דיון בפרלמנט. אין בו חזרה לשוק המשותף, לאיחוד המכס או לתנועה חופשית. המבקרים מכנים זאת חבלה בברקזיט, והוויכוח על הסמכויות לשרים ועל סעיף יציאה לעשר שנים עובר עכשיו לוועדה.",
+   "why": "זו הודאה שקטה שריבונות רגולטורית עולה כסף: יצואנים בריטים מעדיפים לציית לכללים שלא קבעו, ובלבד שהמשאיות יעברו בנמל. עבור ישראל זה תזכורת שגם מדינה גדולה מתקשה לעמוד לבד מול גוש סחר.",
+   "source": "Financial Times · The Intelligent · Express & Star",
+   "url": "https://theintelligent.co.uk/politics/2026/commons-passes-european-partnership-bill-second-reading-397-116",
+   "sources": [
+    {
+     "name": "The Intelligent: בית הנבחרים העביר את החוק 397–116",
+     "url": "https://theintelligent.co.uk/politics/2026/commons-passes-european-partnership-bill-second-reading-397-116"
+    },
+    {
+     "name": "Express & Star: חוק ה-EU של ברנהאם עבר משוכה ראשונה",
+     "url": "https://www.expressandstar.com/uk-news/mps-back-andy-burnhams-new-eu-deal-as-it-passes-first-commons-hurdle-9491747"
+    },
+    {
+     "name": "The Intelligent US: חששות לריבונות",
+     "url": "https://theintelligent.us/international/2026/uk-commons-advances-european-partnership-legislation-amid-sovereignty-concerns"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "ההצבעה בבית הנבחרים, קריאה שנייה",
+    "data": [
+     {
+      "l": "בעד",
+      "v": 397
+     },
+     {
+      "l": "נגד",
+      "v": 116
+     }
+    ],
+    "label": "רוב של 281"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1584986098745-02507619826c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Yaopey Yong / Unsplash",
+    "link": "https://unsplash.com/photos/big-ben-and-river-thames-in-london-flmPTUCjkto"
+   }
+  },
+  {
+   "id": "accenture-walsh",
+   "section": "mgmt",
+   "kind": "ניהול",
+   "title": "אקסנצ'ר פיטרה בכיר בגלל רומן, והוא יוצא בלי מניות",
+   "summary": "ג'ון וולש ניהל את הזרוע הגדולה ביותר של אקסנצ'ר, אמריקה, רק 15 חודשים. בשבת הוא פוטר. בדיקה של עורכי דין חיצוניים מצאה שקיים קשר אישי עם עובדת ולא דיווח עליו, בניגוד למדיניות החברה. הפיטורים הם \"בעילה\": בלי פיצויים, ובלי מענקי המניות שטרם הבשילו. לפי פורצ'ן, פרידה רגילה הייתה מזכה אותו בכ-733 אלף דולר ובמיליוני דולרים במניות. את מקומו תפס מיד מניש שארמה, שכבר החזיק בתפקיד בעבר.",
+   "why": "חברות הייעוץ מוכרות ללקוחות בעיקר אמון, ולכן הן מעדיפות לשלם במנכ\"ל ולא במוניטין. המסר להנהלות: סעיף ה\"עילה\" בחוזה הוא היום כלי משמעת יעיל יותר מכל קוד אתי על הקיר.",
+   "source": "Financial Times · דיווח לרשות ני\"ע האמריקאית · Fortune",
+   "url": "https://fortune.com/2026/12/07/accenture-americas-ceo-relationship-stock-losses/",
+   "sources": [
+    {
+     "name": "Accenture: דיווח 8-K לרשות ני\"ע",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000051/acn-20261206.htm"
+    },
+    {
+     "name": "Fortune: מה הפסיד וולש",
+     "url": "https://fortune.com/2026/12/07/accenture-americas-ceo-relationship-stock-losses/"
+    },
+    {
+     "name": "Fox Business: אקסנצ'ר מפטרת בכיר",
+     "url": "https://www.foxbusiness.com/markets/accenture-fires-top-exec-over-undisclosed-relationship-employee"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה ההבדל בין פיטורים רגילים לפיטורים בעילה",
+    "a": {
+     "t": "כ-733 אלף $",
+     "s": "פיצויים בפרידה רגילה, לפי פורצ'ן"
+    },
+    "op": "→",
+    "b": {
+     "t": "0",
+     "s": "פיצויים ומניות שלא הבשילו"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1462396240927-52058a6a84ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Patrick Tomasso / Unsplash",
+    "link": "https://unsplash.com/photos/low-angle-photography-curtain-wall-buildings-gMes5dNykus"
+   }
+  },
+  {
+   "id": "draft-deal",
+   "section": "jewish",
+   "kind": "דת ומדינה",
+   "title": "יעד של 50% גיוס בחמש שנים. האדמו\"ר מגור עוד לא חתם",
+   "summary": "מי מחליט אם תקום ממשלה בישראל? השבוע זה האדמו\"ר מגור, שאישר ביום שני להמשיך במגעים אבל לא נתן הסכמה סופית. על השולחן מתווה בין ישר! ליהדות התורה: חוק יסוד שמעגן פטור ללומדי תורה, לצד יעדי גיוס שיעלו עד \"לא פחות מ-50%\" ממחזור הגיל החרדי בשנה החמישית. לפי דיווח אחד אלה אבני דרך ולא יעדים מחייבים. בציונות הדתית זועמים: ח\"כ יורם כהן מסיעת איזנקוט כינה זאת \"כניעה לחרדים\", ושישה רבנים כתבו לאיזנקוט \"אל תעשה את זה\". הצבעת האמון לא צפויה לפני יום חמישי, והמועד האחרון הוא 14 בדצמבר.",
+   "why": "זו פעם ראשונה שממשלה שאינה תלויה בחרדים שוקלת לעגן את הפטור בחוק יסוד. הטרייד-אוף ברור: יציבות קואליציונית עכשיו, מול התחייבות חוקתית שקשה לבטל. מי שישלם את המחיר הפוליטי הוא דווקא הציבור הדתי-לאומי, שבניו משרתים.",
+   "source": "Times of Israel · הארץ · כיפה · סרוגים",
+   "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/",
+   "sources": [
+    {
+     "name": "Times of Israel: ההצבעה לא לפני חמישי, איזנקוט ממתין ליהדות התורה",
+     "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/"
+    },
+    {
+     "name": "הארץ: האם איזנקוט יהפוך עסקה עם הרבנים למתגייסים?",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/.premium/can-eisenkot-turn-a-deal-with-the-rabbis-into-recruits-for-the-army/000001a2-50e4-db98-adae-ffe43bf40000"
+    },
+    {
+     "name": "כיפה: יורם כהן נגד המתווה",
+     "url": "https://kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%A4%D7%95%D7%9C%D7%99%D7%98%D7%99/1238120-0"
+    },
+    {
+     "name": "סרוגים: הרבנים הסרוגים לאיזנקוט, אל תעשה את זה",
+     "url": "https://www.srugim.co.il/101017681-%D7%94%D7%A8%D7%91%D7%A0%D7%99%D7%9D-%D7%94%D7%A1%D7%A8%D7%95%D7%92%D7%99%D7%9D-%D7%A4%D7%A0%D7%95-%D7%9C%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%90%D7%9C-%D7%AA%D7%A2%D7%A9%D7%94-%D7%90%D7%AA"
+    },
+    {
+     "name": "Times of Israel: יהדות התורה דורשת למחוק את הרישום הפלילי של 100 אלף עריקים",
+     "url": "https://www.timesofisrael.com/utj-said-to-seek-nixing-of-100000-haredi-draft-dodgers-criminal-status-in-coalition-talks/"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מה צריך לקרות עד 14 בדצמבר",
+    "data": [
+     "אישור האדמו\"ר מגור",
+     "הסכם עם יהדות התורה",
+     "הצבעת אמון בכנסת",
+     "השבעה"
+    ],
+    "label": "בלי יהדות התורה: 47 תומכים. איתה ועם רע\"ם: 62"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1549575483-5ed15f0353b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Anton Mislawsky / Unsplash",
+    "link": "https://unsplash.com/photos/two-men-in-white-top-standing-beside-wall-bEt1yhLX7oo"
+   }
+  },
+  {
+   "id": "geolocated-generation",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "הדור שגדל כנקודה כחולה על המפה של ההורים",
+   "summary": "מטפלת מבוגרת פותחת כל בוקר את האפליקציה ובודקת איפה בתה, סטודנטית בקולג' במדינה אחרת. סטודנט בשנה השלישית מכנה את המעקב של אביו \"הטרדה\". בכתבת השער של The Atlantic מתארת שרה ג'אנג דור שההורים עוקבים אחריו מהעריסה ועד הקמפוס, ממוניטור התינוק ועד Life360, שיש לה כ-102 מיליון משתמשים בחודש, פי ארבעה מ-2020. הטענה המרכזית: מעקב מתמיד מחליף אמון וסיכון אמיתיים בתחושת שליטה, ומעכב את העצמאות של הילדים. הטענה הנגדית החזקה: בלי המעקב הורים חרדים היו נותנים לילדים פחות חופש, לא יותר.",
+   "why": "השאלה כבר אינה אם לעקוב, אלא מתי מפסיקים. דור שלם מגיע לשוק העבודה ולצבא בלי ניסיון בלהיות לבד, ואף אחד עוד לא יודע מה המחיר.",
+   "source": "The Atlantic · Longreads",
+   "url": "https://longreads.com/2026/11/19/kids-surveillance-location-tracking/",
+   "sources": [
+    {
+     "name": "Longreads: על כתבת השער של The Atlantic",
+     "url": "https://longreads.com/2026/11/19/kids-surveillance-location-tracking/"
+    },
+    {
+     "name": "The Atlantic (Magzter): The Geolocated Generation",
+     "url": "https://www.magzter.com/stories/news/The-Atlantic/THE-GEOLOCATED-GENERATION"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "משתמשים חודשיים ב-Life360, מיליונים",
+    "unit": "",
+    "data": [
+     {
+      "l": "2020",
+      "v": 26,
+      "t": "כ-26"
+     },
+     {
+      "l": "2026",
+      "v": 102,
+      "t": "כ-102"
+     }
+    ],
+    "label": "2020: הערכה לפי פי ארבעה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1548345680-f5475ea5df84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "henry perks / Unsplash",
+    "link": "https://unsplash.com/photos/person-holding-black-smartphone-BJXAxQ1L7dI"
+   }
+  },
+  {
+   "id": "gorilla-ladder",
+   "section": "psych",
+   "kind": "מחקר",
+   "spicy": true,
+   "title": "בספארי ברמת גן, גורילה אחת טיפסה על גב אחותה",
+   "summary": "ליישה התיישבה על סלע מתחת לעץ, ואחותה למחצה אמליה טיפסה על גבה ושברה ענף בגובה כ-4.5 מטרים. גזע העץ היה מוקף גדר חשמלית, ולכן לא היה מסלול אחר. מצלמות האבטחה בספארי ברמת גן תיעדו את הרגע בספטמבר 2024. חוקרים מאוניברסיטת תל אביב פרסמו בכתב העת Primates שלושה מקרים כאלה, מ-2021 עד 2025. איש לא לימד אותן את זה. ולא תמיד הן חלקו אחר כך באוכל.",
+   "why": "\"סולם חי\" דורש להבין מה השנייה צריכה ולהסכים לשמש כלי בשבילה. אם זה תכנון משותף, זו עדות לשיתוף פעולה מתוחכם אצל קופי אדם. אם לא, זו תזכורת כמה קל לנו לייחס כוונה למה שהוא אולי הזדמנות.",
+   "source": "Primates · EurekAlert · i24NEWS · JNS",
+   "url": "https://www.eurekalert.org/news-releases/1152042",
+   "sources": [
+    {
+     "name": "EurekAlert: גורילות יוצרות סולם חי",
+     "url": "https://www.eurekalert.org/news-releases/1152042"
+    },
+    {
+     "name": "i24NEWS: גורילות בספארי בישראל",
+     "url": "https://www.i24news.tv/en/news/israel/environment/artc-gorillas-form-living-ladder-to-reach-high-branches-at-israeli-safari-park"
+    },
+    {
+     "name": "JNS: תיעוד נדיר מהספארי",
+     "url": "https://www.jns.org/news/israel-news/watch-in-rare-display-gorillas-at-israeli-zoo-form-living-ladder-to-reach-inaccessible-food"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 2,
+    "att": 2,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [],
+   "viz": {
+    "type": "stat",
+    "caption": "גובה הענף שאליו הגיעו",
+    "value": "4.5 מ'",
+    "label": "בלי כלים, בלי אימון, עם גב של אחות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1624975981958-9e5ea70cc8d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Paula Robinson / Unsplash",
+    "link": "https://unsplash.com/photos/black-gorilla-on-green-grass-during-daytime-r5QsqLJ3znU"
+   }
+  },
+  {
+   "id": "korea-births",
+   "section": "ideas",
+   "kind": "חברה ודמוגרפיה",
+   "title": "המדינה עם הילודה הנמוכה בעולם רושמת זינוק של 14%",
+   "summary": "27 חודשים ברציפות נולדים בדרום קוריאה יותר תינוקות מבשנה שלפני. בינואר עד ספטמבר נולדו 218,896 תינוקות, עלייה של 14.3%, הקצב המהיר ביותר מאז החלה המדידה ב-1981. שיעור הפריון, שצנח ל-0.72 ב-2023, בדרך לעבור את 0.9 לראשונה מאז 2019. אבל יש סימן אזהרה: מספר הנישואים, שמנבא את הלידות בקוריאה, ירד לראשונה אחרי 11 רבעונים. לשם השוואה, בישראל שיעור הפריון 2.88, כפול מממוצע ה-OECD.",
+   "why": "המדינה שנחשבה למקרה אבוד מוכיחה שאפשר להזיז את המספרים, לפחות זמנית. השאלה אם זו תפנית או גל של דחיות מהקורונה תוכרע לפי הנישואים. לישראל, שבה הילודה גבוהה, זה מזכיר שגם מגמות דמוגרפיות \"קבועות\" יכולות להתהפך.",
+   "source": "Seoul Economic Daily · Korea JoongAng Daily · הלמ\"ס",
+   "url": "https://en.sedaily.com/economy/2026/11/25/korea-births-up-143-percent-this-year-fastest-growth-on",
+   "sources": [
+    {
+     "name": "Seoul Economic Daily: הלידות עלו ב-14.3%",
+     "url": "https://en.sedaily.com/economy/2026/11/25/korea-births-up-143-percent-this-year-fastest-growth-on"
+    },
+    {
+     "name": "JoongAng Daily: הפריון חוזר לטווח של 0.9",
+     "url": "https://www.koreajoongangdaily.com/korea/births-jump-at-record-pace-putting-fertility-rate-back-in-09-range/12990865"
+    },
+    {
+     "name": "הלמ\"ס: נתוני אוכלוסייה",
+     "url": "https://www.cbs.gov.il/he/mediarelease/DocLib/2026/282/11_26_282b.pdf"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [],
+   "viz": {
+    "type": "bars",
+    "caption": "שיעור הפריון בדרום קוריאה",
+    "unit": "",
+    "data": [
+     {
+      "l": "2023",
+      "v": 0.72
+     },
+     {
+      "l": "2024",
+      "v": 0.75
+     },
+     {
+      "l": "2025",
+      "v": 0.8
+     },
+     {
+      "l": "2026",
+      "v": 0.9,
+      "t": "מעל 0.9?"
+     }
+    ],
+    "label": "2026: תחזית לפי הלידות עד ספטמבר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1611389350165-ba947d7fb8b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Gantumur Delgerdalai / Unsplash",
+    "link": "https://unsplash.com/photos/persons-hand-on-yellow-light-CNfLqHIn_pI"
+   }
+  },
+  {
+   "id": "visa-v",
+   "section": "design",
+   "kind": "מיתוג",
+   "title": "ויזה זרקה את הדגל ונשארה עם V אחת",
+   "summary": "הדגל הכחול-לבן-צהוב של ויזה החזיק רק חמש שנים. במקומו מופיע עכשיו סמל עצמאי: V אחת. סטודיו Base Design עיצב את הרענון, ויחד עם בית היציקה Displaay נוצר גופן חדש, Visa Sans. הגופן גאומטרי כדי להיראות זהה בכל גודל, מאפליקציה בשעון ועד שלט חוצות, ופינותיו מעוגלות כמו העיקול של ה-V. הסמליל עצמו לא השתנה, וויזה מתעקשת שמדובר ב\"רענון, לא המצאה מחדש\".",
+   "why": "כשהכרטיס הפיזי נעלם לתוך הטלפון, המותג צריך לעבוד כאייקון של כמה פיקסלים. ענקיות התשלומים מתחרות עכשיו על שבריר שנייה במסך הקופה, לא על הארנק.",
+   "source": "Dezeen · It's Nice That · Creative Boom",
+   "url": "https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/",
+   "sources": [
+    {
+     "name": "Dezeen: ויזה מקבלת V חדשה",
+     "url": "https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/"
+    },
+    {
+     "name": "It's Nice That: רענון המותג של Base Design",
+     "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126"
+    },
+    {
+     "name": "Creative Boom: מה בעצם השתנה",
+     "url": "https://creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [],
+   "viz": {
+    "type": "swatch",
+    "caption": "צבעי ויזה",
+    "data": [
+     "#1a1f71",
+     "#f7b600",
+     "#ffffff"
+    ],
+    "label": "הכחול נשאר, הדגל הלך"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1688149013444-da644d290749?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "CardMapr.nl / Unsplash",
+    "link": "https://unsplash.com/photos/a-person-is-holding-a-blue-credit-card-0hs_mYB9KRc"
+   }
+  },
+  {
+   "id": "zhuhai-robots",
+   "section": "geo",
+   "kind": "ניתוח",
+   "title": "בתערוכת התעופה של סין, הכוכב היה חייל רובוט",
+   "summary": "קצינים של חיל האוויר האמריקאי עמדו ביום שני בקהל בג'והאי וצפו בסין מציגה את מה שהיא מתכננת להפעיל נגדם. בתערוכת התעופה הגדולה במדינה הוצג לראשונה על הקרקע מטוס החמקן J-35A, לצד רחפן התקיפה \"תקיפה 12\" שנועד לטוס בצמוד למטוסים מאוישים. אבל את תשומת הלב גנב רובוט דמוי אדם, בגובה כ-170 ס\"מ, שיודע ללכת, לזחול במקומות צרים, לאסוף מודיעין ולהניח מטעני נפץ. בתערוכה יותר מ-1,100 מציגים, והיא נמשכת עד 13 בדצמבר.",
+   "why": "סין מסמנת שהמלחמה הבאה תהיה של מכונות זולות ורבות, לא של מטוסים יקרים ומעטים. זו בדיוק הזירה שבה התעשייה הביטחונית הישראלית, הרחפנים, היירוט והבינה המלאכותית, מתחרה על לקוחות.",
+   "source": "Technology.org · SCMP · Global Times · Reuters",
+   "url": "https://www.technology.org/2026/12/07/airshow-china-2026-opens-zhuhai-j-35a-static-display-us-air-force/",
+   "sources": [
+    {
+     "name": "Technology.org: תערוכת התעופה נפתחה בג'והאי",
+     "url": "https://www.technology.org/2026/12/07/airshow-china-2026-opens-zhuhai-j-35a-static-display-us-air-force/"
+    },
+    {
+     "name": "SCMP: ה-J-35A במרכז הבמה",
+     "url": "https://www.scmp.com/news/china/military/article/3376138/zhuhai-air-show-chinas-j-35a-stealth-jet-and-delayed-ma700-turboprop-take-spotlight"
+    },
+    {
+     "name": "Global Times: הרחפנים החדשים",
+     "url": "https://www.globaltimes.cn/page/202612/1375641.shtml"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "הארץ",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "type": "podcast",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "מציגים בתערוכה בג'והאי",
+    "value": "1,100+",
+    "label": "7 עד 13 בדצמבר, השנה ה-30 לתערוכה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1696882044776-1e280a57c484?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Lincoln Holley / Unsplash",
+    "link": "https://unsplash.com/photos/a-fighter-jet-flying-through-a-cloudy-sky-KzV5WkfVD6c"
+   }
+  },
+  {
+   "id": "pride-prejudice",
+   "section": "watch",
+   "kind": "מה לראות",
+   "title": "גאווה ודעה קדומה של נטפליקס: אוליביה קולמן גונבת את ההצגה",
+   "summary": "מאתיים שנה אחרי שג'יין אוסטן כתבה אותה, גברת בנט מקבלת סוף-סוף הגנה. בעיבוד החדש של נטפליקס, מיני-סדרה בשישה פרקים שעלתה ב-3 בדצמבר, אוליביה קולמן מגלמת את האם הטרחנית, ואמה קורין וג'ק לאודן את אליזבת' ודארסי. המבקרים חלוקים. רבים משבחים את הנאמנות לספר ואת שחקני המשנה, בעיקר את קולמן. TheWrap קבע שהזוג הראשי \"נכשל במבחן הכימיה\", ו-TV Guide כינה את הסדרה \"מאופקת\" ופוחדת לקחת סיכונים.",
+   "why": "השאלה המעניינת היא למה צריך עוד גרסה. כשכל הסטרימרים מחפשים קניין רוחני בטוח, הקלאסיקה היא הנכס הזול ביותר. התוצאה עלולה להיות סדרה שאיש לא שונא ואיש לא זוכר.",
+   "source": "TheWrap · TV Guide · The Daily Beast",
+   "url": "https://thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review",
+   "sources": [
+    {
+     "name": "TheWrap: ביקורת",
+     "url": "https://thewrap.com/creative-content/reviews/pride-and-prejudice-netflix-review"
+    },
+    {
+     "name": "TV Guide: ביקורת",
+     "url": "https://www.tvguide.com/news/pride-and-prejudice-review-netflix-jane-austen-adaptation/"
+    },
+    {
+     "name": "The Daily Beast: קולמן מפיחה חיים",
+     "url": "https://www.thedailybeast.com/obsessed/pride-and-prejudice-olivia-colman-breathes-life-into-netflix-adaptation"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 0,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה אומרים המבקרים",
+    "a": {
+     "t": "נאמנה לספר",
+     "s": "קולמן ושחקני המשנה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "בלי ניצוץ",
+     "s": "הזוג הראשי, לפי TheWrap"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1688396538097-af54bb314ab6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Hugo Kruip / Unsplash",
+    "link": "https://unsplash.com/photos/a-stone-house-with-a-green-roof-surrounded-by-greenery-i3Sx427bVXc"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "source": "IDI",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "type": "podcast",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 13 · סיום הסיבוב הראשון",
+   "games": [
+    {
+     "home": "בני סכנין",
+     "away": "הפועל תל אביב",
+     "hs": 0,
+     "as": 0,
+     "date": "07.12"
+    },
+    {
+     "home": "מכבי נתניה",
+     "away": "מכבי פתח תקוה",
+     "hs": 3,
+     "as": 1,
+     "date": "07.12"
+    },
+    {
+     "home": "בית\"ר ירושלים",
+     "away": "הפועל באר שבע",
+     "hs": 0,
+     "as": 2,
+     "date": "06.12"
+    },
+    {
+     "home": "הפועל חיפה",
+     "away": "מכבי חיפה",
+     "hs": 0,
+     "as": 2,
+     "date": "05.12"
+    },
+    {
+     "home": "מכבי תל אביב",
+     "away": "עירוני טבריה",
+     "hs": 2,
+     "as": 0,
+     "date": "05.12"
+    },
+    {
+     "home": "הפועל פתח תקוה",
+     "away": "עירוני קרית שמונה",
+     "hs": 0,
+     "as": 0,
+     "date": "05.12"
+    },
+    {
+     "home": "הפועל רמת גן",
+     "away": "הפועל ירושלים",
+     "hs": 0,
+     "as": 0,
+     "date": "05.12"
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "note": "מחזור 15 · אתלטיקו–בטיס 5:6, שער ניצחון בדקה 90+9",
+   "games": [
+    {
+     "home": "סביליה",
+     "away": "מלאגה",
+     "hs": 6,
+     "as": 1,
+     "date": "07.12"
+    },
+    {
+     "home": "אתלטיקו מדריד",
+     "away": "בטיס",
+     "hs": 5,
+     "as": 6,
+     "date": "06.12"
+    },
+    {
+     "home": "אתלטיק בילבאו",
+     "away": "ריאל מדריד",
+     "hs": 1,
+     "as": 1,
+     "date": "06.12"
+    },
+    {
+     "home": "חטאפה",
+     "away": "ולנסיה",
+     "hs": 0,
+     "as": 3,
+     "date": "06.12"
+    },
+    {
+     "home": "אוססונה",
+     "away": "אלצ'ה",
+     "hs": 2,
+     "as": 0,
+     "date": "06.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "מחזור 14 · סנדרלנד ניצחה בדרבי הצפון",
+   "games": [
+    {
+     "home": "ניוקאסל",
+     "away": "סנדרלנד",
+     "hs": 0,
+     "as": 1,
+     "date": "06.12"
+    },
+    {
+     "home": "אברטון",
+     "away": "פולהאם",
+     "hs": 2,
+     "as": 2,
+     "date": "06.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "סקוטי בארנס קלע 54 נקודות לטורונטו",
+   "games": [
+    {
+     "home": "טורונטו",
+     "away": "שארלוט",
+     "hs": 117,
+     "as": 111,
+     "date": "08.12"
+    },
+    {
+     "home": "שיקגו",
+     "away": "ברוקלין",
+     "hs": 91,
+     "as": 118,
+     "date": "08.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "08.12 05:00",
+ "watchToday": [
+  {
+   "time": "19:45",
+   "comp": "ליגת האלופות",
+   "match": "ויקינג – פיינורד",
+   "channel": "ערוץ לא אומת",
+   "why": "פותח את ערב המחזור השישי"
+  },
+  {
+   "time": "22:00",
+   "comp": "ליגת האלופות",
+   "match": "ברצלונה – מנצ'סטר סיטי",
+   "channel": "ספורט 5",
+   "why": "המוליכה בספרד מול סיטי"
+  },
+  {
+   "time": "22:00",
+   "comp": "ליגת האלופות",
+   "match": "אסטון וילה – פריז סן ז'רמן",
+   "channel": "5+",
+   "why": "וילה מול מחזיקת התואר הצרפתית"
+  },
+  {
+   "time": "22:00",
+   "comp": "ליגת האלופות",
+   "match": "מנצ'סטר יונייטד – לייפציג",
+   "channel": "ערוץ לא אומת",
+   "why": "יונייטד במקום ה-19 בליגה, מחפשת אוויר"
+  },
+  {
+   "time": "22:00",
+   "comp": "ליגת האלופות",
+   "match": "באיירן מינכן – סלביה פראג",
+   "channel": "ערוץ לא אומת",
+   "why": "באיירן בדרך לשמינית הגמר"
+  },
+  {
+   "time": "02:00",
+   "comp": "גביע ה-NBA, חצי גמר",
+   "match": "אטלנטה – בוסטון",
+   "channel": "ערוץ לא אומת",
+   "why": "כרטיס לגמר באינדיאנפוליס ביום חמישי"
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "אחרי מחזור 13 · הפרשי השערים של שתי קבוצות חיפה ונקודות טבריה לא אומתו · בשוויון הסדר משוער",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "13",
+      "+27",
+      "33"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "13",
+      "+17",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "13",
+      "+7",
+      "26"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "13",
+      "+10",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "13",
+      "0",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "13",
+      "+3",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "13",
+      "+1",
+      "18"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "13",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "13",
+      "-7",
+      "14"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "13",
+      "-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "13",
+      "-14",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "13",
+      "-5",
+      "8"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "13",
+      "-11",
+      "8"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "13",
+      "-14",
+      "8"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי מחזור 14 · עודכנו אברטון, פולהאם, ניוקאסל, סנדרלנד, ברייטון ווילה · חלק מהמאזנים לא אומתו · בשוויון הסדר משוער",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "14",
+      "9-4-1",
+      "31"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ליברפול",
+     "vals": [
+      "14",
+      "7-4-3",
+      "25"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ברייטון",
+     "vals": [
+      "14",
+      "7-3-4",
+      "24"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "13",
+      "6-4-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "14",
+      "5-7-2",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "צ'לסי",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "לידס",
+     "vals": [
+      "13",
+      "5-5-3",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ניוקאסל",
+     "vals": [
+      "14",
+      "5-4-5",
+      "19"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אסטון וילה",
+     "vals": [
+      "14",
+      "4-7-3",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "14",
+      "4-6-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "13",
+      "3-4-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "14",
+      "3-3-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "13",
+      "1-5-7",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "13",
+      "2-1-10",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "אחרי מחזור 15 · ריאל: 37 לפי חישוב, מקור אחד מציין 36 · ראסינג, אלאבס, אספניול ואחרות לא עודכנו · בשוויון הסדר משוער",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "16",
+      "15-0-1",
+      "45"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "16",
+      "12-1-3",
+      "37"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "16",
+      "11-1-4",
+      "34"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "15",
+      "9-3-3",
+      "30"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "15",
+      "7-4-4",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "15",
+      "7-1-7",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אלאבס",
+     "vals": [
+      "15",
+      "5-5-5",
+      "20"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "15",
+      "5-4-6",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "15",
+      "4-4-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "חטאפה",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "15",
+      "2-5-8",
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "15",
+      "0-5-10",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "NBA · מזרח · 10 הראשונות · עודכן חלקית, ייתכנו פערים של כמה משחקים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "7"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בוסטון",
+     "vals": [
+      "14",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "10",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "12"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "8",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "NBA · מערב · 10 הראשונות · עודכן חלקית, ייתכנו פערים של כמה משחקים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "11",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
