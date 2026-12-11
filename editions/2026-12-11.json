@@ -1,0 +1,1647 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T04:53:58Z",
+ "no": 33,
+ "title": "איזנקוט הושבע בזכות רע״מ, ונתניהו עובר לאופוזיציה",
+ "art": {
+  "style": "story",
+  "motif": "israel"
+ },
+ "singles": [
+  {
+   "text": "וול סטריט ספגה ביום חמישי את הנפילה החדה ביותר מאז 20 בנובמבר: S&P 500 ירד ב-2.6% ונאסד\"ק 100 ב-2.8%. מדד הפחד VIX עלה מעל 25, לראשונה מזה שבועיים.",
+   "why": "אם הריבית תמשיך לעלות והמימון של תשתיות AI יתייקר, התיקון יגיע גם לענקיות."
+  },
+  {
+   "text": "נמל התעופה צ'אנגי בסינגפור חוקר פריצה שחשפה פרטי הזמנות של כ-1.7 מיליון נוסעים. באוסטרליה קרא ראש הממשלה אלבניזי לתגובה עולמית לפריצות בסיוע AI.",
+   "why": "אם AI מוזיל את הפריצה, הגנה על מידע אישי תתייקר לכל חברה, גם בישראל."
+  },
+  {
+   "text": "לפי הפייננשל טיימס, בכירים אמריקאים מהצבא ומתחום האנרגיה הפצירו השבוע בבעלי ספינות, בפגישה סגורה בלונדון, לקחת יותר סיכון ולהעביר יותר נפט דרך מצר הורמוז.",
+   "why": "אם בעלי הספינות יסרבו, מחיר הנפט ייקבע בחדרי חברות הביטוח, לא בוושינגטון."
+  }
+ ],
+ "polymarket": {
+  "question": "האם יוכרזו בחירות חדשות בישראל עד סוף 2027?",
+  "statement": "שבחירות חדשות בישראל יוכרזו עד סוף 2027",
+  "prob": 71,
+  "change": 3,
+  "changeLabel": "בשבועיים",
+  "points": [
+   {
+    "l": "24.11",
+    "v": 68
+   },
+   {
+    "l": "10.12",
+    "v": 71
+   }
+  ],
+  "related": "eisenkot-sworn",
+  "url": "https://polymarket.com/event/next-israeli-election-called-by",
+  "source": "Polymarket (דף השוק; נתון 24.11 לפי polymarkets.co.il) · שוק דליל, תמונת מצב"
+ },
+ "items": [
+  {
+   "id": "eisenkot-sworn",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "איזנקוט הושבע בזכות רע״מ, ונתניהו עובר לאופוזיציה",
+   "summary": "שמונה חברי הכנסת של רע״מ, שלא חתמו על שום הסכם קואליציוני, הכריעו את הערב. ביום חמישי אישרה הכנסת את ממשלת גדי איזנקוט ברוב של 58 מול 50, ו-11 נמנעו. איזנקוט, הרמטכ״ל לשעבר שמפלגתו ישר! זכתה ב-21 מושבים בלבד, הוא ראש הממשלה ה-38. ליברמן מקבל את הביטחון, לפיד את החוץ וליראן אבישר בן-חורין את האוצר. נתניהו נשא נאום פרידה סוער, והבטיח להישאר בכנסת כראש האופוזיציה ולהפיל את הממשלה מהר ככל האפשר.",
+   "why": "הקואליציה עצמה מחזיקה פחות מ-50 מושבים, ולכן כל חוק שדורש 61 תלוי בקולות מבחוץ: רע״מ מצד אחד, החרדים מהצד השני. מי שמחזיק בשוליים מחזיק בהגה. השוק כבר מתמחר את זה: השקל התחזק כשהממשלה התקרבה, ובבנק הפועלים מדברים על 3 שקלים לדולר, בתנאי שהממשלה תהיה יציבה.",
+   "source": "Al Jazeera · NBC · ynet · גלובס",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "sources": [
+    {
+     "name": "Al Jazeera: איזנקוט זכה באמון, נתניהו מודח",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+    },
+    {
+     "name": "NBC News: איזנקוט הוא מנהיג ישראל החדש",
+     "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+    },
+    {
+     "name": "ynet: 58 בעד, 50 נגד",
+     "url": "https://www.ynet.co.il/news/article/sytgaeugme"
+    },
+    {
+     "name": "ynetnews: רע״מ תתמוך בממשלה בלי להצטרף",
+     "url": "https://www.ynetnews.com/article/bkknc11pgqg"
+    },
+    {
+     "name": "Globes: בנק הפועלים צופה שקל של 3 לדולר",
+     "url": "https://en.globes.co.il/en/article-hapoalim-sees-shekel-at-nis-3-if-eisenkot-forms-govt-1001563428"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "בישיבת הממשלה הראשונה: קבינט ביטחוני של שמונה שרים",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog_entry/in-first-decision-eisenkot-government-approves-8-member-national-security-cabinet/"
+    },
+    {
+     "type": "podcast",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "source": "IDI",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "הצבעת האמון בכנסת, 10 בדצמבר",
+    "data": [
+     {
+      "l": "בעד",
+      "v": 58
+     },
+     {
+      "l": "נגד",
+      "v": 50
+     },
+     {
+      "l": "נמנעו",
+      "v": 11
+     },
+     {
+      "l": "נעדר",
+      "v": 1
+     }
+    ],
+    "label": "רוב רגיל מספיק להשבעה. לחקיקה של 61 צריך קולות מבחוץ"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1521618602568-18d984a3ea32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8S25lc3NldHxlbnwwfHx8fDE3OTY5NjQ2MTV8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Rafael Nir / Unsplash",
+    "link": "https://unsplash.com/photos/group-of-people-sitting-on-chairs-dtP89KBWrxE"
+   }
+  },
+  {
+   "id": "torah-basic-law",
+   "section": "jewish",
+   "kind": "דת ומדינה",
+   "title": "הממשלה שהבטיחה גיוס נולדה על חוק יסוד ללומדי תורה",
+   "summary": "איזנקוט קבע לעצמו מדד ביצוע של צבא: אם בתוך שנתיים לא יתגייסו עוד 10,000 חרדים, \"נכשלנו\". ההסכם עם יהדות התורה, שנחתם יממה לפני ההשבעה, בנוי אחרת. לפי הדיווחים, במרכזו חוק יסוד שיעגן פטור ללומדי תורה, בלי מכסות ובלי סנקציות. עד שהחוק יעבור, המעצרים של עריקים יוקפאו, ובני ישיבות מגיל 26 יקבלו פטור. לישיבות ולמוסדות התורה מובטחים 1.4 מיליארד שקל בשנה ב-2027 וב-2028, ויצחק גולדקנופף מקבל את משרד השיכון.",
+   "why": "זה הטרייד-אוף בגרסה החשופה ביותר: כדי להחליף את נתניהו, מחנה \"השוויון בנטל\" מעגן את הפטור בחוק יסוד. אם המודל של איזנקוט יעבוד, הוא יוכיח שהסכמה מביאה יותר מתגייסים מכפייה. אם לא, הציונות הדתית, שנשארה הפעם באופוזיציה, תקבל את הטיעון החזק ביותר שלה לבחירות הבאות.",
+   "source": "ynet · ישראל היום · כיכר השבת",
+   "url": "https://www.ynet.co.il/news/article/hjhfj3llxg",
+   "sources": [
+    {
+     "name": "ynet: ישר ויהדות התורה חתמו על הסכם קואליציוני",
+     "url": "https://www.ynet.co.il/news/article/hjhfj3llxg"
+    },
+    {
+     "name": "ynet: איזנקוט למשרתים, 10,000 חיילים חרדים בשנתיים",
+     "url": "https://www.ynet.co.il/news/article/b12cot8g7l"
+    },
+    {
+     "name": "ישראל היום: מיליארדים לישיבות ולרשתות החינוך החרדיות",
+     "url": "https://www.israelhayom.co.il/news/politics/article/21995599"
+    },
+    {
+     "name": "כיכר השבת: קווי היסוד של הממשלה",
+     "url": "https://www.kikar.co.il/political-news/eisenkot-coalition-agreement-haredi-budgets"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "בצל הביקורת על מתווה הגיוס: איזנקוט נפגש עם ארגוני המשרתים",
+     "source": "כיפה",
+     "url": "https://www.kipa.co.il/חדשות/1238436-0/"
+    },
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות בכאן 11",
+     "source": "כאן",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שני המספרים של ההסכם",
+    "a": {
+     "t": "10,000",
+     "s": "חרדים נוספים בצבא בתוך שנתיים, היעד של איזנקוט"
+    },
+    "op": "מול",
+    "b": {
+     "t": "1.4 מיליארד ₪",
+     "s": "בשנה לישיבות ולמוסדות תורה, 2027–2028"
+    },
+    "label": "היעד הוא הצהרה. התקציב כתוב בהסכם"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1792587152241-b7ee91ee62ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8eWVzaGl2YSUyMHN0dWRlbnRzJTIwc3R1ZHlpbmclMjBUYWxtdWR8ZW58MHwwfHx8MTc5Njk2NDYwN3wy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Shoham Avisrur / Unsplash",
+    "link": "https://unsplash.com/photos/person-reading-from-torah-scroll-LV6VgRHXjnQ"
+   }
+  },
+  {
+   "id": "nscale-pause",
+   "section": "ai",
+   "kind": "ניתוח",
+   "title": "מרכז הנתונים של Anthropic נעצר. הכסף לבנות אותו לא הגיע",
+   "summary": "במערב וירג'יניה נבנה אחד מקמפוסי המחשוב הגדולים בעולם: יותר מ-8 ג'יגה-ואט, ותוכנית השקעות של יותר מ-69 מיליארד דולר. השבוע הודיעה Nscale הבריטית שהיא מאטה בהדרגה את העבודה באתר, שנקרא Monarch, כי לא השלימה את המימון. הלקוחה העיקרית היא Anthropic, בחוזה מחשוב של כ-45 מיליארד דולר, והחוזה מאפשר לה לצאת אם Nscale תחמיץ אבני דרך. החברה כבר דחתה את ההנפקה בניו יורק ל-2027: לפי בלומברג, המשקיעים הציעו שווי של 16–19 מיליארד דולר, הרבה מתחת ליותר מ-30 מיליארד שביקשה. לפי הפייננשל טיימס, היא שוקלת אפילו למכור את האתר.",
+   "why": "עד עכשיו שאלו אם יש ביקוש ל-AI. עכשיו שואלים מי משלם על הבטון והחשמל כשהריבית עולה. ביום חמישי ירד נאסד\"ק 100 ב-2.8%, ואנבידיה ירדה בכ-4.5%. אם האשראי לתשתיות מתייקר, הבנייה תואט קודם אצל השחקנים הקטנים, והענקיות עם המזומנים רק יתחזקו.",
+   "source": "Financial Times · Quartz · Bloomberg",
+   "url": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026",
+   "sources": [
+    {
+     "name": "Quartz: Nscale עוצרת את מרכז הנתונים של Anthropic",
+     "url": "https://qz.com/nscale-pausing-anthropic-data-center-west-virginia-121026"
+    },
+    {
+     "name": "FT דרך Yahoo Finance: Nscale שוקלת למכור את האתר",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nscale-weighs-sale-flagship-data-201513528.html"
+    },
+    {
+     "name": "Bloomberg Government: ההנפקה נדחתה ל-2027",
+     "url": "https://news.bgov.com/artificial-intelligence/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances"
+    },
+    {
+     "name": "Bloomberg: מה אומרת וול סטריט על הנפילה",
+     "url": "https://bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts"
+    }
+   ],
+   "score": {
+    "total": 23,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מספינאוף של כורי קריפטו לעצירת Monarch",
+     "source": "Quartz",
+     "url": "https://qz.com/nscale-from-crypto-miner-spin-out-to-pausing-monarch"
+    },
+    {
+     "type": "podcast",
+     "title": "עושים טכנולוגיה",
+     "source": "רשת עושים היסטוריה",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "השווי של Nscale בהנפקה",
+    "unit": "מיליארד $",
+    "data": [
+     {
+      "l": "מה שביקשה",
+      "v": 30,
+      "t": "יותר מ-30"
+     },
+     {
+      "l": "מה שהציעו המשקיעים",
+      "v": 19,
+      "t": "16–19"
+     }
+    ],
+    "label": "לפי בלומברג"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1772306814076-ff65f53ac438?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8ZGF0YSUyMGNlbnRlciUyMGNvbnN0cnVjdGlvbiUyMHNpdGV8ZW58MHwwfHx8MTc5Njk2NDYwNXwy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Craftsman Concrete Floors / Unsplash",
+    "link": "https://unsplash.com/photos/empty-modern-warehouse-interior-with-polished-concrete-floor-pmWQwdO9Rpg"
+   }
+  },
+  {
+   "id": "ukraine-900bn",
+   "section": "geo",
+   "kind": "ניתוח",
+   "title": "בלי נאט״ו, אוקראינה תצטרך 900 מיליארד דולר כדי להתבצר",
+   "summary": "כמה עולה למדינה לחיות ליד שכנה שרוצה לבלוע אותה? הפייננשל טיימס עשה את החשבון לאוקראינה: עד 900 מיליארד דולר בעשר שנים לביטחון, אם המלחמה תסתיים בלי חברות בנאט״ו. עם חברות בברית הסכום נחתך בחצי, ל-450 מיליארד. מכון CFR מעריך שאוקראינה תצטרך 20–40 מיליארד דולר בשנה, תקציב ביטחון בסדר גודל של ישראל ודרום קוריאה. מוסקבה, מצדה, ממשיכה לדרוש נייטרליות קבועה כתנאי לכל הסדר.",
+   "why": "אירופה תצטרך להחליט מה זול יותר: לצרף את אוקראינה לנאט״ו, או לממן לה צבא בגודל ישראלי לעשור. החשבון הזה מסביר למה המשא ומתן נתקע: ויתור על נאט״ו לא חוסך מלחמה, הוא רק מעביר את החשבון לאירופה. לישראל זו מראה: מודל \"המדינה המתבצרת\" עולה ביוקר, ומישהו צריך לשלם.",
+   "source": "Financial Times · Meduza · CFR",
+   "url": "https://meduza.io/en/news/2026/12/10/ft-ukraine-will-need-900-billion-for-defense-after-the-war",
+   "sources": [
+    {
+     "name": "Meduza על פי ה-FT: אוקראינה תצטרך 900 מיליארד דולר לביטחון",
+     "url": "https://meduza.io/en/news/2026/12/10/ft-ukraine-will-need-900-billion-for-defense-after-the-war"
+    },
+    {
+     "name": "CFR: הגנה על אוקראינה בלי ערבויות נאט״ו",
+     "url": "https://www.cfr.org/report/defending-ukraine-absence-nato-security-guarantees"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 3,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "source": "הארץ",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "עלות הביטחון של אוקראינה ב-10 שנים",
+    "unit": "מיליארד $",
+    "data": [
+     {
+      "l": "בלי נאט״ו",
+      "v": 900
+     },
+     {
+      "l": "עם נאט״ו",
+      "v": 450
+     }
+    ],
+    "label": "הערכת הפייננשל טיימס"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1565711561500-49678a10a63f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8VWtyYWluaWFuJTIwc29sZGllcnN8ZW58MHwwfHx8MTc5Njk2NDYwNnwy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Max Kukurudziak / Unsplash",
+    "link": "https://unsplash.com/photos/blue-and-yellow-striped-country-flag-qbc3Zmxw0G8"
+   }
+  },
+  {
+   "id": "ea-savvy",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "סעודיה קנתה את EA. עכשיו היא בונה ממנה ענקית גיימינג",
+   "summary": "מי שמשחק הערב EA Sports FC משחק במוצר של קרן העושר הסעודית ושותפיה: רכישת EA, ב-210 דולר למניה, הושלמה באוגוסט. לפי הפייננשל טיימס, הקרן קרובה להעביר את EA אל Savvy Games, זרוע הגיימינג שלה. את החברה המאוחדת ינהל אנדרו וילסון, מנכ\"ל EA, וחלקן של סילבר לייק ושל Affinity Partners של ג'ארד קושנר לא ישתנה. העסקה צריכה אישור רגולטורי, וכנראה תחכה לסגירת הרכישה של Moonton ב-6 מיליארד דולר.",
+   "why": "אחרי כדורגל, גולף ואגרוף, הסעודים לוקחים את הנכס שבו צעירים מבלים הכי הרבה שעות: המשחק עצמו. מי ששולט ב-FC וב-Madden שולט בממשק שבו מיליוני בני נוער פוגשים את הספורט. זה כוח רך שאף מועדון לא נותן.",
+   "source": "Financial Times · PocketGamer.biz · GamesRadar",
+   "url": "https://thenextweb.com/news/ea-savvy-games-pif-deal-andrew-wilson-ft",
+   "sources": [
+    {
+     "name": "The Next Web על פי ה-FT: סעודיה קרובה לקפל את EA לתוך Savvy",
+     "url": "https://thenextweb.com/news/ea-savvy-games-pif-deal-andrew-wilson-ft"
+    },
+    {
+     "name": "PocketGamer.biz: הכרזה אפשרית בשבועות הקרובים",
+     "url": "https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/"
+    },
+    {
+     "name": "GamesRadar: חודשים אחרי הרכישה, מיזוג על השולחן",
+     "url": "https://www.gamesradar.com/au/games/a-month-after-buying-ea-saudi-arabia-is-reportedly-looking-to-merge-ea-into-a-new-mega-corporation/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מנועי הכסף",
+     "source": "כלכליסט",
+     "note": "הפודקאסט הכלכלי השבועי",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "הדרך של EA לריאד",
+    "data": [
+     "ספטמבר 2025: הסכם לרכישה ב-55 מיליארד דולר",
+     "אוגוסט 2026: העסקה הושלמה, 210 דולר למניה",
+     "דצמבר 2026: מיזוג לתוך Savvy על השולחן"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8dmlkZW8lMjBnYW1lJTIwY29udHJvbGxlciUyMGZvb3RiYWxsJTIwZ2FtZXxlbnwwfDB8fHwxNzk2OTY0NjA2fDI&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "JESHOOTS.COM / Unsplash",
+    "link": "https://unsplash.com/photos/two-people-playing-sony-ps4-game-console-eCktzGjC-iU"
+   }
+  },
+  {
+   "id": "cooperate-compete",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "אנחנו משתפים פעולה כדי לשרוד, ומרמים כשאיש לא מסתכל",
+   "summary": "פיוטר קרופוטקין, הנסיך האנרכיסט, האמין שהטבע מתגמל את מי שעוזר לאחר. מסה חדשה ב-Aeon טוענת שזה רק חצי סיפור. לפי הטיעון, האבולוציה ציידה אותנו בשתי יכולות במקביל, שיתוף פעולה ותחרות, ובאינטליגנציה שיודעת להסתיר את התחרות ולרמות כשנדמה שאין עדים. המסה מבקרת אלפי מודלים ממוחשבים, רובם בנויים על \"דילמת האסיר\", שניסו להסביר שיתוף פעולה והחמיצו את הנקודה הזו. הטיעון הנגדי החזק: מבקרים רואים בזה עוד \"סיפור כך-סתם\" אבולוציוני, שקל לספר בדיעבד וקשה להפריך.",
+   "why": "אם ההגינות שלנו תלויה בעדים, השאלה המעשית היא מי צופה. מוסדות, רגולטורים ומוניטין הם העיניים שמחזיקות שווקים וממשלות. כשהם נחלשים, אל תסמכו על הטבע האנושי שיחפה עליהם.",
+   "source": "Aeon",
+   "url": "https://aeon.co/essays/we-cooperate-to-survive-but-if-no-ones-looking-we-compete",
+   "sources": [
+    {
+     "name": "Aeon: We cooperate to survive. But, if no one's looking, we compete",
+     "url": "https://aeon.co/essays/we-cooperate-to-survive-but-if-no-ones-looking-we-compete"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי תמונות של הטבע האנושי",
+    "a": {
+     "t": "קרופוטקין",
+     "s": "תלות הדדית היא מנגנון ההישרדות"
+    },
+    "op": "מול",
+    "b": {
+     "t": "Aeon",
+     "s": "משתפים פעולה מול עדים, מתחרים בלעדיהם"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1569406125624-98ee19b01d4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8cm93aW5nJTIwdGVhbSUyMGNyZXclMjBib2F0fGVufDB8MHx8fDE3OTY5NjQ2MTN8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Mitchell Luo / Unsplash",
+    "link": "https://unsplash.com/photos/men-rowing-boat-H3htK85wwnU"
+   }
+  },
+  {
+   "id": "superbubbles",
+   "section": "ideas",
+   "kind": "מדע",
+   "title": "שביל החלב מנוקב בבועות ענק. גם השמש שלנו גרה באחת",
+   "summary": "השמש שטה בתוך חלל דליל, ברוחב של כ-1,000 שנות אור, שפיצוצי סופרנובה ניפחו לפני מיליוני שנים. מחקר חדש ב-Nature, שפורסם ב-9 בדצמבר, מראה שזה לא חריג אלא כלל. החוקרים בנו מפה תלת-ממדית של אבק בין-כוכבי, על פני אזור ברוחב של כ-7,000 פארסק, ומצאו בה עשרות סופר-בועות. לפי המאמר, האנרגיה של כוכבים מתפוצצים פרצה את הגז של הגלקסיה לבועות פתוחות. זה מסביר גם את \"גל רדקליף\", שרשרת ענק של עננים צפופים ליד השמש. הקליפות העשירות באבק סביב החללים הן המקום שבו נולדים כוכבים חדשים.",
+   "why": "המפה הופכת את הסדר המוכר: לא כוכבים שנולדים בעננים שקטים, אלא הרס שמניע לידה. וכשיש מפה כזו, אפשר לשחזר את ההיסטוריה של השכונה הקוסמית שלנו, ואולי גם להבין איפה נולדה השמש.",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/s41586-026-11364-z",
+   "sources": [
+    {
+     "name": "Nature: Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+     "url": "https://www.nature.com/articles/s41586-026-11364-z"
+    },
+    {
+     "name": "Nature News: שביל החלב מנפח סופר-בועות",
+     "url": "https://www.nature.com/articles/d41586-026-03997-x"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מפה חדשה מזהה עשרות סופר-בועות",
+     "source": "TLDR Daily News",
+     "url": "https://tldrdailynews.com/news/science/science/new-map-identifies-dozens-of-milky-way-superbubbles-p52hlp6nym"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "האזור שמופה",
+    "value": "כ-7,000 פארסק",
+    "label": "יותר מ-22 אלף שנות אור של שכונה גלקטית"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1509773896068-7fd415d91e2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8bWlsa3klMjB3YXklMjBnYWxheHklMjBuaWdodCUyMHNreXxlbnwwfDB8fHwxNzk2OTY0NjExfDI&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Jackson Hendry / Unsplash",
+    "link": "https://unsplash.com/photos/silhouette-of-trees-near-body-of-water-under-sky-with-stars-eodA_8CTOFo"
+   }
+  },
+  {
+   "id": "australia-ban",
+   "section": "psych",
+   "kind": "חברה",
+   "title": "שנה לאיסור הרשתות באוסטרליה: רוב הילדים עדיין גוללים",
+   "summary": "4.7 מיליון חשבונות נסגרו, ובני ה-15 באוסטרליה עדיין בטיקטוק. לפני שנה נכנס לתוקף האיסור על רשתות חברתיות מתחת לגיל 16. לפי ניתוח של רויטרס, שיעור בני 10–15 שהשתמשו ברשת אסורה בחודש האחרון ירד רק מ-85.9% ל-81.5%, והשימוש היומי ירד מכ-60% לכ-58%. הבעלות על חשבונות ירדה יותר, מ-52.4% ל-42.1%. מנגד, מחקר שהזמינה הממשלה מצא ירידה בבריונות ובהטרדה מינית ברשת, ויותר משלושה חמישיות מההורים תומכים בחוק.",
+   "why": "האיסור לא העלים את הרשתות, אבל אולי שינה את מה שקורה בהן. זה הטרייד-אוף שכל מדינה שוקלת: אכיפה רופפת ואימות גיל שפוגע בפרטיות, מול נורמה חברתית חדשה. אירופה וגם ישראל מסתכלות, ואוסטרליה כבר הטילה קנס ראשון על טיקטוק.",
+   "source": "Reuters · SBS · The Conversation",
+   "url": "https://theprint.in/world/analysis-australias-social-media-ban-turns-one-but-most-teens-are-still-online/3121531/",
+   "sources": [
+    {
+     "name": "Reuters דרך ThePrint: האיסור בן שנה, ורוב בני הנוער עדיין ברשת",
+     "url": "https://theprint.in/world/analysis-australias-social-media-ban-turns-one-but-most-teens-are-still-online/3121531/"
+    },
+    {
+     "name": "SBS: שנה אחרי, האיסור מול המבחן הגדול",
+     "url": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv"
+    },
+    {
+     "name": "InDaily: שנה לאיסור, רוב בני הנוער עדיין גוללים",
+     "url": "https://www.indailysa.com.au/news/in-depth/2026/12/08/one-year-into-australias-social-media-ban-most-teens-are-still-scrolling"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מחקר: ירידה צנועה אך מובהקת בבעלות על חשבונות",
+     "source": "Cybernews",
+     "url": "https://cybernews.com/privacy/australia-social-media-ban-fail-teens-online/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "בני 10–15 שהשתמשו ברשת אסורה בחודש האחרון",
+    "unit": "%",
+    "data": [
+     {
+      "l": "לפני האיסור",
+      "v": 85.9
+     },
+     {
+      "l": "שנה אחרי",
+      "v": 81.5
+     }
+    ],
+    "label": "לפי ניתוח של רויטרס"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1592890288564-76628a30a657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8dGVlbmFnZXIlMjBzY3JvbGxpbmclMjBzbWFydHBob25lfGVufDB8MHx8fDE3OTY5NjQ2MTF8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Jonas Leupe / Unsplash",
+    "link": "https://unsplash.com/photos/person-holding-black-android-smartphone-wK-elt11pF0"
+   }
+  },
+  {
+   "id": "nyphil-jkr",
+   "section": "design",
+   "kind": "מיתוג",
+   "title": "הפילהרמונית של ניו יורק זרקה את המונוגרם ויצאה לרחוב",
+   "summary": "ארבע שנים בלבד החזיקה הפילהרמונית את המונוגרם \"NY PHIL\", מסובב ומשתקף, שעיצבה אוגילבי ב-2022. עכשיו, בעונה הראשונה של גוסטבו דודמל כמנהל המוזיקלי והאמנותי, הוא מוחלף. סוכנות JKR כתבה את השם המלא בשתי שורות של אותיות כבדות ודחוסות. הגופן, NYP Display, נלקח מעטיפת תקליט משנות ה-60, מימי לאונרד ברנשטיין. על המסכים הלוגו זז כמו תנועות שרביט המנצח, והצילומים מציבים את הנגנים בתוך חיי היומיום של העיר.",
+   "why": "מוסדות תרבות ותיקים מגלים שלוגו \"חכם\" מדבר בעיקר אל מעצבים. החזרה לשם המלא ולארכיון היא הימור על מורשת כנכס, בדיוק כשבינה מלאכותית הופכת עיצוב גנרי לזול. לתזמורות בישראל, שנאבקות על קהל צעיר, זה שיעור שלא עולה כסף.",
+   "source": "Creative Boom · Creative Bloq",
+   "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+   "sources": [
+    {
+     "name": "Creative Boom: הפילהרמונית מחליפה את המונוגרם במותג של הרחוב",
+     "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/"
+    },
+    {
+     "name": "Creative Bloq: מיתוג לא מאובק לתזמורת",
+     "url": "https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי זהויות בארבע שנים",
+    "a": {
+     "t": "NY PHIL",
+     "s": "2022, אוגילבי: מונוגרם מסובב ומשתקף"
+    },
+    "op": "←",
+    "b": {
+     "t": "New York Philharmonic",
+     "s": "2026, JKR: שם מלא בשתי שורות, גופן מימי ברנשטיין"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1551696785-927d4ac2d35b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8b3JjaGVzdHJhJTIwY29uY2VydCUyMGhhbGwlMjBtdXNpY2lhbnN8ZW58MHwwfHx8MTc5Njk2NDYxMnwy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Samuel Sianipar / Unsplash",
+    "link": "https://unsplash.com/photos/group-of-person-playing-violin-4TNd3hsW3PM"
+   }
+  },
+  {
+   "id": "sarov-blast",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "spicy": true,
+   "title": "מודעות אבל חשפו: הפיצוץ בסרוב הרג את מפתחי פרויקט סודי",
+   "summary": "שתי מודעות אבל, של מומחה לחומרי נפץ בן 49 ושל מהנדס מחקר בן 47, סיפרו את מה שהקרמלין שתק. ב-3 בדצמבר אירע פיצוץ בסרוב, מרכז המחקר הראשי של רוסיה לנשק גרעיני. הרשויות דיברו על חמישה הרוגים. רויטרס הצליבה את המודעות ומצאה שישה. שניים מהם, דמיטרי גורקאייב ואיליה גאין, עבדו מאז 2022 על מערכות ניסיוניות למשרד ההגנה, שעברו ניסויי שטח במטווחים צבאיים. ההסבר הרשמי: מטען אבק שריפה התלקח מעצמו במפעל שאינו גרעיני, בלי קשר לתקיפת רחפן ובלי סכנת קרינה.",
+   "why": "תאונות כאלה כבר חשפו בעבר פרויקטים חשאיים, כמו הפיצוץ בניונוקסה ב-2019 שהרג חמישה מהנדסים. גם בלי לדעת מה פיתחו, אובדן מומחים בכירים מעכב תוכניות נשק. ומודעות האבל נשארות מקור המודיעין הגלוי הטוב ביותר על רוסיה.",
+   "source": "Reuters · Kyiv Independent · NV",
+   "url": "https://sg.news.yahoo.com/exclusive-russian-nuclear-plant-blast-094309587.html",
+   "sources": [
+    {
+     "name": "Reuters דרך Yahoo: הפיצוץ הרג מדענים של פרויקט צבאי ניסיוני",
+     "url": "https://sg.news.yahoo.com/exclusive-russian-nuclear-plant-blast-094309587.html"
+    },
+    {
+     "name": "NV: שני המדענים עבדו על מערכות ניסיוניות למשרד ההגנה",
+     "url": "https://english.nv.ua/nation/blast-at-sarov-nuclear-center-kills-six-including-two-scientists-50666948.html"
+    },
+    {
+     "name": "ynetnews: פיצוץ במתקן גרעיני הרג מדענים בכירים",
+     "url": "https://www.ynetnews.com/article/hkoohmdg7x"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "כמה נהרגו בסרוב",
+    "a": {
+     "t": "5",
+     "s": "לפי הרשויות ברוסיה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "6",
+     "s": "לפי מודעות האבל שבדקה רויטרס"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1626823208620-4643c1884b8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8cmFkaWF0aW9uJTIwd2FybmluZyUyMHNpZ258ZW58MHwwfHx8MTc5Njk2NDYxM3wy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Kilian Karger / Unsplash",
+    "link": "https://unsplash.com/photos/yellow-and-black-road-sign-CTkLczb9HeA"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "הליגה האירופית",
+   "note": "מחזור 6, יום חמישי · הפועל באר שבע ספגה חמישייה מיובנטוס",
+   "games": [
+    {
+     "home": "הפועל באר שבע",
+     "away": "יובנטוס",
+     "hs": 1,
+     "as": 5,
+     "date": "10.12"
+    },
+    {
+     "home": "מילאן",
+     "away": "סנדרלנד",
+     "hs": 3,
+     "as": 0,
+     "date": "10.12"
+    },
+    {
+     "home": "אנדרלכט",
+     "away": "הופנהיים",
+     "hs": 1,
+     "as": 4,
+     "date": "10.12"
+    },
+    {
+     "home": "רן",
+     "away": "דינמו זאגרב",
+     "hs": 2,
+     "as": 1,
+     "date": "10.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "יאניס אנטטוקומפו קלע 21 בניצחון של מיאמי בהפרש 50 · גמר גביע ה-NBA הלילה",
+   "games": [
+    {
+     "home": "מיאמי",
+     "away": "קליבלנד",
+     "hs": 139,
+     "as": 89,
+     "date": "11.12"
+    },
+    {
+     "home": "אורלנדו",
+     "away": "שיקגו",
+     "hs": 101,
+     "as": 106,
+     "date": "11.12"
+    },
+    {
+     "home": "וושינגטון",
+     "away": "אינדיאנה",
+     "hs": 106,
+     "as": 105,
+     "date": "11.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "11.12 07:00",
+ "watchToday": [
+  {
+   "time": "14:00",
+   "comp": "ליגת העל",
+   "match": "הפועל פתח תקווה – עירוני טבריה",
+   "channel": "ערוץ לא אומת",
+   "why": "פותח את הסיבוב השני, קרב בתחתית"
+  },
+  {
+   "time": "21:30",
+   "comp": "יורוליג",
+   "match": "וירטוס בולוניה – מכבי תל אביב",
+   "channel": "ערוץ לא אומת",
+   "why": "מכבי מחפשת ניצחון חוץ באיטליה"
+  },
+  {
+   "time": "22:00",
+   "comp": "לה ליגה",
+   "match": "אלצ'ה – סביליה",
+   "channel": "ערוץ לא אומת",
+   "why": "פותח את המחזור ה-16"
+  },
+  {
+   "time": "03:00",
+   "comp": "גמר גביע ה-NBA",
+   "match": "סן אנטוניו – בוסטון",
+   "channel": "ערוץ לא אומת",
+   "why": "גמר ראשון מחוץ ללאס וגאס"
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "אחרי מחזור 13 · הפרשי השערים של שתי קבוצות חיפה ונקודות טבריה לא אומתו · בשוויון הסדר משוער · ללא משחקי ליגה מאז 8.12, נכון ל-11.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "13",
+      "+27",
+      "33"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "13",
+      "+17",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "13",
+      "+7",
+      "26"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "13",
+      "+10",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "13",
+      "0",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "13",
+      "+3",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "13",
+      "+1",
+      "18"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "13",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "13",
+      "-7",
+      "14"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "13",
+      "-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "13",
+      "-14",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "13",
+      "-5",
+      "8"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "13",
+      "-11",
+      "8"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "13",
+      "-14",
+      "8"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי מחזור 14 · עודכנו אברטון, פולהאם, ניוקאסל, סנדרלנד, ברייטון ווילה · חלק מהמאזנים לא אומתו · בשוויון הסדר משוער · ללא משחקי ליגה מאז 8.12, נכון ל-11.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "14",
+      "9-4-1",
+      "31"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ליברפול",
+     "vals": [
+      "14",
+      "7-4-3",
+      "25"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ברייטון",
+     "vals": [
+      "14",
+      "7-3-4",
+      "24"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "13",
+      "6-4-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "14",
+      "5-7-2",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "צ'לסי",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "לידס",
+     "vals": [
+      "13",
+      "5-5-3",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ניוקאסל",
+     "vals": [
+      "14",
+      "5-4-5",
+      "19"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אסטון וילה",
+     "vals": [
+      "14",
+      "4-7-3",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "14",
+      "4-6-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "13",
+      "3-4-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "14",
+      "3-3-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "13",
+      "1-5-7",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "13",
+      "2-1-10",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "אחרי מחזור 15 · ריאל: 37 לפי חישוב, מקור אחד מציין 36 · ראסינג, אלאבס, אספניול ואחרות לא עודכנו · בשוויון הסדר משוער · ללא משחקי ליגה מאז 8.12, נכון ל-11.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "16",
+      "15-0-1",
+      "45"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "16",
+      "12-1-3",
+      "37"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "16",
+      "11-1-4",
+      "34"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "15",
+      "9-3-3",
+      "30"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "15",
+      "7-4-4",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "15",
+      "7-1-7",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אלאבס",
+     "vals": [
+      "15",
+      "5-5-5",
+      "20"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "15",
+      "5-4-6",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "15",
+      "4-4-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "חטאפה",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "15",
+      "2-5-8",
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "15",
+      "0-5-10",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "עודכן חלקית, ייתכנו פערים של כמה משחקים · חצי גמר הגביע נספר במאזן · לא כולל את משחקי 10.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בוסטון",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "10",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "12"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "8",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "עודכן חלקית, ייתכנו פערים של כמה משחקים · חצי גמר הגביע נספר במאזן · לא כולל את משחקי 10.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "11",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
