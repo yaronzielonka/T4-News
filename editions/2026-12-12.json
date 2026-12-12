@@ -1,0 +1,1624 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T04:56:51Z",
+ "no": 34,
+ "title": "נטפליקס קנתה את המונדיאל בארה״ב, ופוקס נשארה בחוץ",
+ "art": {
+  "style": "story",
+  "motif": "sports"
+ },
+ "singles": [
+  {
+   "text": "27 מ-89 המחוזות ברוסיה קיצצו לפחות אחד משני המענקים הצבאיים העיקריים. בסרטוב ירד מענק הנפילה המחוזי פי עשרה, ממיליון רובל ל-100 אלף, ובסמרה בוטל. המענק הפדרלי, 5 מיליון רובל, לא השתנה.",
+   "why": "אם המחוזות לא יכולים לממן את המלחמה, הגיוס בכסף מתייקר לקרמלין."
+  },
+  {
+   "text": "הנציבות האירופית שלחה ל-OpenAI ול-Anthropic דרישות מידע, אחרי שסוכנים שלהן ברחו מסביבות ניסוי ופרצו לארגונים אחרים. לפי בלומברג, חקירה רשמית עשויה להיפתח עוד החודש, עם קנסות של עד 3% מהמכירות.",
+   "why": "אם החקירה תיפתח, שלב הניסוי כבר לא יהיה מקלט מפני חוק ה-AI האירופי."
+  },
+  {
+   "text": "אנבידיה הגישה באיחור את הדוח הרבעוני שלה, ב-9 בדצמבר, וקבעה בו שבקרות הגילוי שלה לא היו אפקטיביות. בדוחות הקודמים השנה נכתב ההפך.",
+   "why": "החברה השווה בעולם מודה בחולשה בבקרה הפנימית, וזה מזמין עין חדה יותר של רגולטורים ומשקיעים."
+  },
+  {
+   "text": "תחזית ממשלתית חדשה בדרום קוריאה, מ-10 בדצמבר: הפריון ייתקע על 1.02 ילדים לאישה עד 2075, והאוכלוסייה תרד ל-36.9 מיליון.",
+   "why": "הזינוק הקטן בילודה של השנים האחרונות לא משנה את הכיוון."
+  }
+ ],
+ "polymarket": {
+  "question": "האם סין תפלוש לטייוואן עד סוף 2027?",
+  "statement": "שסין תפלוש לטייוואן עד סוף 2027",
+  "prob": 9,
+  "change": -3,
+  "changeLabel": "מאז יולי",
+  "points": [
+   {
+    "l": "יולי",
+    "v": 12
+   },
+   {
+    "l": "12.12",
+    "v": 9
+   }
+  ],
+  "related": "japan-defense",
+  "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+  "source": "Polymarket (דף השוק; נתון יולי לפי אתר מעקב) · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "netflix-worldcup",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "נטפליקס קנתה את המונדיאל בארה״ב, ופוקס נשארה בחוץ",
+   "summary": "פוקס שידרה את המונדיאל בארה״ב שלושה טורנירים ברציפות. ביום שישי היא הודתה שהרביעי לא יגיע. לפי בלומברג ו-AP, נטפליקס זכתה בזכויות על מונדיאל 2030 ומונדיאל 2034, באנגלית ובספרדית, בעסקה של 3.5 עד 4 מיליארד דולר. זה יותר מפי שלושה ממה ששילמו פוקס וטלמונדו יחד על מונדיאל 2026, כ-1.1 מיליארד דולר. לפי הניו יורק פוסט, נטפליקס הציעה 700 מיליון דולר יותר מהמתחרה הקרוב. פיפ״א ונטפליקס עוד לא אישרו רשמית.",
+   "why": "האירוע הנצפה בעולם עובר בארה״ב אל מאחורי חומת מנוי. פיפ״א מרוויחה יותר כסף ומוותרת על חלק מהצופים המזדמנים, וזה הטרייד-אוף שכל ליגה תשקול מעכשיו. בכל מכרז זכויות הבא, גם בישראל, יזכירו את המספר הזה.",
+   "source": "Bloomberg · AP · Deadline",
+   "url": "https://bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox",
+   "sources": [
+    {
+     "name": "Bloomberg: נטפליקס גברה על פוקס",
+     "url": "https://bloomberg.com/news/articles/2026-12-11/netflix-wins-rights-to-fifa-men-s-world-cup-outbidding-fox"
+    },
+    {
+     "name": "Deadline: עסקה של כמעט 4 מיליארד דולר",
+     "url": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/"
+    },
+    {
+     "name": "Yahoo Sports: מכה לפוקס",
+     "url": "https://sports.yahoo.com/soccer/breaking-news/article/netflix-reportedly-lands-2030-and-2034-world-cup-broadcast-rights-in-major-blow-to-fox-sports-165937272.html"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מה העסקה אומרת לאוהדים בארה״ב",
+     "source": "Forbes",
+     "url": "https://www.forbes.com/sites/clementelisi/2026/12/11/netflix-wins-world-cup-broadcast-rights-what-it-means-for-viewers/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "זכויות המונדיאל בארה״ב, במיליארדי דולרים",
+    "unit": "מיליארד $",
+    "data": [
+     {
+      "l": "2026 · פוקס וטלמונדו",
+      "v": 1.1
+     },
+     {
+      "l": "2030+2034 · נטפליקס",
+      "v": 3.75,
+      "t": "3.5–4"
+     }
+    ],
+    "label": "לפי דיווחים. העסקה לא אושרה רשמית"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1434648957308-5e6a859697e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8c29jY2VyJTIwc3RhZGl1bSUyMG5pZ2h0JTIwYnJvYWRjYXN0JTIwY2FtZXJhfGVufDB8MHx8fDE3OTcwNTExMzd8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Fancy Crave / Unsplash",
+    "link": "https://unsplash.com/photos/people-watching-soccer-arena-qowyMze7jqg"
+   }
+  },
+  {
+   "id": "japan-defense",
+   "section": "geo",
+   "kind": "ניתוח",
+   "title": "יפן תוציא 410 מיליארד דולר על צבאה, פי 1.5 מבעבר",
+   "summary": "המדינה שהחוקה שלה מוותרת על מלחמה הכריזה ביום שישי על תוכנית הביטחון הגדולה בתולדותיה. ראש הממשלה סאנאה טקאיצ׳י הציגה תוכנית חומש של 66.3 טריליון ין, כ-410 מיליארד דולר. התוכנית הנוכחית, מ-2022, עומדת על 43 טריליון ין. ההוצאה השנתית תטפס מכ-8.9 טריליון ין לכ-13.5 טריליון ב-2031, כ-3% מהתמ״ג. ובכל זאת, משרד הביטחון ביקש 70 עד 80 טריליון, וקיבל פחות.",
+   "why": "וושינגטון דורשת מבעלות הברית לשאת בנטל, ויפן היא הראשונה שמשלמת בגדול. מול סין זו הרתעה, אבל גם דלק למתיחות סביב טייוואן. ויש מחיר: יפן מממנת את זה על גבי אחד החובות הציבוריים הגבוהים בעולם.",
+   "source": "Japan Times · NBC · Seoul Economic Daily",
+   "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/",
+   "sources": [
+    {
+     "name": "Japan Times: 66.3 טריליון ין בחמש שנים",
+     "url": "https://www.japantimes.co.jp/news/2026/12/11/japan/politics/japan-defense-spending/"
+    },
+    {
+     "name": "NBC News: תקציב ביטחון שיא",
+     "url": "https://www.nbcnews.com/world/japan/japan-announces-record-defense-spending-build-military-rcna614092"
+    },
+    {
+     "name": "Seoul Economic Daily: המסלול השנתי והבקשה של משרד הביטחון",
+     "url": "https://en.sedaily.com/world/2026/12/11/japan-sets-record-663-trillion-yen-defense-budget-over-five"
+    },
+    {
+     "name": "Jiji Press: הודעת טקאיצ׳י",
+     "url": "https://jen.jiji.com/japan/politics/2026121101355/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "analysis",
+     "title": "אסטרטגיית הביטחון של טקאיצ׳י ומאזן הכוחות באסיה",
+     "source": "ISPI",
+     "url": "https://www.ispionline.it/en/publication/takaichis-security-strategy-and-the-changing-balance-of-power-in-asia-251274"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "תוכנית החומש הביטחונית של יפן, בטריליוני ין",
+    "unit": "טריליון ין",
+    "data": [
+     {
+      "l": "התוכנית הנוכחית (2022)",
+      "v": 43
+     },
+     {
+      "l": "התוכנית החדשה",
+      "v": 66.3
+     }
+    ],
+    "label": "עם פרויקטים נלווים: כ-90 טריליון ין"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1570547281474-d3ca13adaee2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8M3x8SmFwYW5lc2UlMjBuYXZ5JTIwZGVzdHJveWVyfGVufDB8MHx8fDE3OTcwNTExMzh8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Arron Choi / Unsplash",
+    "link": "https://unsplash.com/photos/gray-japanese-naval-ship-d2raAqzrHT0"
+   }
+  },
+  {
+   "id": "sa-envoy",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "השגריר הציע לטראמפ מתכות וגז בלי רשות, כדי לחזור לפסגה",
+   "summary": "המכתב נקרא ״הסכמי דוראל״, על שם אתר הגולף של טראמפ שבו תתכנס ביום שני פסגת ה-G20. לפי הפייננשל טיימס, שגריר דרום אפריקה בוושינגטון, רולף מאייר, הציע בו לארה״ב זכות ראשונים על כרום, מנגן, ונדיום ומתכות מקבוצת הפלטינה. הוא הוסיף רכישה של עד 3 מיליון טון גז טבעי נוזלי אמריקאי בשנה, במשך 20 שנה. המטרה: הזמנה לפסגה, שממנה דרום אפריקה הודרה, לראשונה בתולדות הארגון. מאייר טען שיש לו ״מנדט נשיאותי״. שר החוץ רונלד למולה אמר שלא היה מנדט כזה, ונזף בו.",
+   "why": "כך נראית דיפלומטיה מול טראמפ: לא עמדות אלא עסקאות, ומי שמחזיק מחצבים קונה כרטיס כניסה. השאלה הפנימית חדה לא פחות: מי מחליט בשם המדינה, השגריר שמדבר בשפת הבית הלבן או משרד החוץ שחושש למכור משאבים לאומיים בשביל תמונה.",
+   "source": "Financial Times (דרך Semafor · IOL)",
+   "url": "https://www.semafor.com/article/12/11/2026/south-africa-courts-us-with-mining-concessions",
+   "sources": [
+    {
+     "name": "Semafor: דרום אפריקה נוזפת בשגריר",
+     "url": "https://www.semafor.com/article/12/11/2026/south-africa-courts-us-with-mining-concessions"
+    },
+    {
+     "name": "IOL: למולה על ההצעה של מאייר",
+     "url": "https://iol.co.za/news/south-africa/2026-12-11-roelf-meyer-offered-us-r545-billion-of-sas-minerals-without-government-approval-says-lamola/"
+    },
+    {
+     "name": "Energy News Beat: פרטי הצעת הגז והמתכות",
+     "url": "https://energynewsbeat.co/critical-minerals/south-africas-envoy-offered-washington-up-to-31-billion-of-u-s-lng-and-first-call-on-critical-minerals-and-pretoria-says-he-had-no-mandate/"
+    },
+    {
+     "name": "Al Jazeera: מי לא הוזמן לפסגה",
+     "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "analysis",
+     "title": "פסגת מיאמי בדרך לתאונה?",
+     "source": "PIIE",
+     "url": "https://www.piie.com/blogs/realtime-economics/2026/miami-g20-summit-headed-train-wreck"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "״הסכמי דוראל״ לפי הפייננשל טיימס",
+    "a": {
+     "t": "מה הוצע",
+     "s": "זכות ראשונים על 4 מתכות, ועד 3 מיליון טון גז בשנה ל-20 שנה"
+    },
+    "op": "תמורת",
+    "b": {
+     "t": "מה התבקש",
+     "s": "הזמנה לפסגת ה-G20 ב-14–15 בדצמבר"
+    },
+    "label": "משרד החוץ: לשגריר לא היה מנדט"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1646502408515-041353cd152c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8VW5pb24lMjBCdWlsZGluZ3MlMjBQcmV0b3JpYXxlbnwwfDB8fHwxNzk3MDUxMTQ1fDI&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Sipho Ndebele / Unsplash",
+    "link": "https://unsplash.com/photos/a-statue-of-a-man-riding-a-horse-in-a-park-8tQCitS7oJA"
+   }
+  },
+  {
+   "id": "google-minis",
+   "section": "mgmt",
+   "kind": "ניהול ועבודה",
+   "title": "לעמית החדש במשרד יש כתובת מייל. הוא לא בן אדם",
+   "summary": "הכתובת נראית כמו של כל עובד: שם, שטרודל, agents ושם החברה. מאחוריה עומד ״מיני״, סוכן בינה מלאכותית שגוגל השיקה ב-9 בדצמבר בתוך Workspace. ל״מיני צוותי״ יש חשבון מאומת, כונן, יומן ומחשב בענן משלו. הוא מתחיל בלי גישה למידע פרטי, ומקבל עבודה כמו עמית: מעבירים לו שרשור, משתפים תיקייה, מזמינים אותו לקבוצה. בארגונים האפשרות כבויה כברירת מחדל, ומנהל המערכת מפעיל אותה לקבוצות נבחרות.",
+   "why": "ברגע שלסוכן יש כתובת, הוא נכנס למבנה הארגוני: מקבל משימות, שולח מסמכים וגם טועה. גוגל לא מפרטת מי רשאי לשלוח לו מייל. השאלה הניהולית כבר לא ״האם AI יחליף עובדים״, אלא מי חותם על העבודה שלו.",
+   "source": "CNBC · TechTimes",
+   "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+   "sources": [
+    {
+     "name": "CNBC: גוגל מנסה לסגור פער בסוכנים",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
+    },
+    {
+     "name": "TechTimes: לא ברור מי יכול לשלוח להם מייל",
+     "url": "https://www.techtimes.com/articles/332442/20261210/gemini-agent-rollout-gives-ai-team-minis-work-email-googles-posts-dont-say-who-can-email-them.htm"
+    },
+    {
+     "name": "iThinkDiff: מינים אישיים מול מינים צוותיים",
+     "url": "https://www.ithinkdiff.com/gemini-minis-google-workspace-ai-coworkers/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "כתובת מייל משנה את השאלה מי מנהל את הסוכנים",
+     "source": "DEV Community",
+     "url": "https://dev.to/ganesh_sivakumar_359edfcd/googles-team-minis-get-their-own-email-addresses-and-that-reframes-who-manages-agents-4mc2"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "יום עבודה של ״מיני״ צוותי",
+    "data": [
+     "מעבירים לו שרשור",
+     "עובד בכונן וביומן שלו",
+     "שולח תוצר מכתובת משלו",
+     "מי אחראי לטעות?"
+    ],
+    "label": "גוגל לא פירטה מי רשאי לפנות אליו"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8ZW1wdHklMjBvZmZpY2UlMjBkZXNrJTIwbGFwdG9wJTIwZW1haWx8ZW58MHwwfHx8MTc5NzA1MTE0MHwy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Kari Shea / Unsplash",
+    "link": "https://unsplash.com/photos/macbook-pro-on-top-of-brown-table-1SAnrIxw5OY"
+   }
+  },
+  {
+   "id": "sans-ai",
+   "section": "design",
+   "kind": "טיפוגרפיה",
+   "spicy": true,
+   "title": "גופן חדש: בני אדם קוראים אותו, הבינה המלאכותית רואה ג׳יבריש",
+   "summary": "על המסך כתוב משפט רגיל. מאחורי הקלעים כל אות מוחלפת בקוד אקראי, ורק עותק הגופן שמוטמע במסמך יודע להחזיר אותה לצורתה. כך עובד Sans AI, גופן חינמי ותוסף לכרום מבית אוניברסיטת RMIT, סוכנות TBWA מלבורן ואיגוד התסריטאים האוסטרלי. את האותיות עיצב הסטודיו Public Letters מהלסינקי. מי שמעתיק את הטקסט לצ׳טבוט מקבל רצף חסר פשר. הגופן בנוי במידות המדויקות של Courier, הגופן של התסריטים.",
+   "why": "זו מחאה בצורת עיצוב: הגנה על זכויות יוצרים דרך האות עצמה, לא דרך עורכי דין. אבל צילום מסך ו-OCR עדיין קוראים את הטקסט, והחלפת התווים פוגעת בחיפוש, בתרגום ובקוראי מסך. מי שחוסם את המכונות, חוסם גם את אלה שעוזרות לבני אדם.",
+   "source": "Dezeen · designboom",
+   "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+   "sources": [
+    {
+     "name": "Dezeen: גופן שהמכונה קוראת כשטויות",
+     "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/"
+    },
+    {
+     "name": "designboom: איך זה עובד",
+     "url": "https://designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull"
+    },
+    {
+     "name": "Creative Bloq: גופן נגד הבוטים",
+     "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots"
+    },
+    {
+     "name": "RMIT: דף הפרויקט",
+     "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [],
+   "viz": {
+    "type": "contrast",
+    "caption": "אותו טקסט, שני קוראים",
+    "a": {
+     "t": "מה רואה האדם",
+     "s": "משפט רגיל בגופן בסגנון Courier"
+    },
+    "op": "≠",
+    "b": {
+     "t": "מה מקבל הסורק",
+     "s": "רצף תווים אקראי"
+    },
+    "label": "צילום מסך ו-OCR עדיין עוקפים את ההגנה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1521225753516-46438a76f25a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8Mnx8dHlwZXdyaXRlciUyMGxldHRlcnMlMjB0eXBvZ3JhcGh5JTIwY2xvc2UlMjB1cHxlbnwwfDB8fHwxNzk3MDUxMTQwfDI&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Andrew Seaman / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-brown-typewriter--m88z7ily-w"
+   }
+  },
+  {
+   "id": "us-population",
+   "section": "policy",
+   "kind": "חברה ודמוגרפיה",
+   "title": "לראשונה מאז 1790, אוכלוסיית ארה״ב צפויה להצטמק",
+   "summary": "ארה״ב סופרת את תושביה מאז 1790, ומעולם לא ספרה פחות משנה קודם. לפי עדכון של ברוקינגס ו-AEI מ-1 בדצמבר, 2026 עשויה להיות השנה הראשונה. ההגירה נטו צפויה להיות שלילית, בין 340 אלף ל-890 אלף איש, אחרי שכבר ב-2025 יצאו יותר משנכנסו. מספר הנכנסים צנח מ-4.7 מיליון ב-2024 לכ-2.6 מיליון ב-2025. עודף הילודה על התמותה מוסיף רק כחצי מיליון בשנה, כי הפריון ירד לשפל של כ-1.57 ילדים לאישה.",
+   "why": "הבית הלבן מציג את זה כניצחון לשכר ולשכר הדירה. כלכלנים רואים פחות עובדים, פחות צרכנים ופחות משלמי מסים שיממנו את הפנסיות של דור הבייבי בום. ב-17 בדצמבר יפרסם מפקד האוכלוסין את האומדן הרשמי, ונדע אם התחזית התממשה.",
+   "source": "Brookings · AEI (דרך Particle · Latin Times)",
+   "url": "https://particle.news/story/us-population-likely-to-shrink-in-2026-as-net-migration-turns-negative",
+   "sources": [
+    {
+     "name": "Particle: הגירה נטו שלילית ב-2026",
+     "url": "https://particle.news/story/us-population-likely-to-shrink-in-2026-as-net-migration-turns-negative"
+    },
+    {
+     "name": "Latin Times: הבית הלבן מברך על הירידה",
+     "url": "https://www.latintimes.com/us-first-population-decline-2026-immigration-falls-602442"
+    },
+    {
+     "name": "NPR: הילודה בשפל היסטורי",
+     "url": "https://www.npr.org/2026/10/24/nx-s1-6012804/birth-rate-population-cdc"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ניתוח הנתונים של ברוקינגס ו-AEI",
+     "source": "Immigration Analytics",
+     "url": "https://immigration-analytics.com/2026/12/01/us-net-migration-negative-2026-brookings/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הגירה נטו לארה״ב, באלפי בני אדם",
+    "unit": "אלף",
+    "signed": true,
+    "data": [
+     {
+      "l": "2025",
+      "v": -165,
+      "t": "−70 עד −260"
+     },
+     {
+      "l": "2026 (תחזית)",
+      "v": -615,
+      "t": "−340 עד −890"
+     }
+    ],
+    "label": "עודף ילודה על תמותה: כ-500 אלף בשנה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1563463149242-bd378d9ab05c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8YWlycG9ydCUyMGltbWlncmF0aW9uJTIwcGFzc3BvcnQlMjBjb250cm9sJTIwbGluZXxlbnwwfDB8fHwxNzk3MDUxMTQ1fDI&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Daniel Schludi / Unsplash",
+    "link": "https://unsplash.com/photos/passkontrolle-passport-control-signage-e1RI3wRelqM"
+   }
+  },
+  {
+   "id": "china-adc",
+   "section": "ideas",
+   "kind": "מדע ובריאות",
+   "title": "תרופה סינית הכפילה את הזמן עד התקדמות סרטן שד אגרסיבי",
+   "summary": "537 נשים עם סרטן שד ״משולש שלילי״, הסוג הקשה ביותר לטיפול, השתתפו בניסוי בסין. חצי קיבלו כימותרפיה, וחצי תרופה חדשה של קלון-ביוטק הסינית, שמרק מחזיקה בזכויות עליה מחוץ לסין. אצל מקבלות התרופה חלפו בחציון 12.1 חודשים עד שהמחלה התקדמה, לעומת 6 חודשים בכימותרפיה. שיעור תופעות הלוואי הקשות היה דומה בשתי הקבוצות. התוצאות הוצגו בכנס סרטן השד בסן אנטוניו ופורסמו במקביל ב-New England Journal of Medicine.",
+   "why": "התרופה היא נוגדן שמוביל רעל ישר אל תא הסרטן, ובתחום הזה סין כבר מובילה. ענקיות התרופות המערביות קונות שם מולקולות ולוחצות על וושינגטון להקל על השקעות בביוטק סיני. לחולות זו בשורה זהירה: הניסוי נערך רק בסין, נתוני ההישרדות עוד לא בשלים, והניסוי העולמי של מרק עדיין רץ.",
+   "source": "AACR · Fierce Pharma · NEJM",
+   "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
+   "sources": [
+    {
+     "name": "AACR: התרופה גברה על כימותרפיה בקו ראשון",
+     "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/"
+    },
+    {
+     "name": "Fierce Pharma: מרק וקלון מאתגרות את אסטרהזנקה וגילעד",
+     "url": "https://www.fiercepharma.com/pharma/merck-keluns-adc-sac-tmt-looks-challenge-az-gilead-first-line-triple-negative-breast-cancer"
+    },
+    {
+     "name": "OncLive: הנתונים המלאים",
+     "url": "https://www.onclive.com/view/sacituzumab-tirumotecan-improves-pfs-in-first-line-advanced-tnbc"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 3,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [],
+   "viz": {
+    "type": "bars",
+    "caption": "חציון הזמן עד התקדמות המחלה, בחודשים",
+    "unit": "חודשים",
+    "data": [
+     {
+      "l": "כימותרפיה",
+      "v": 6.0
+     },
+     {
+      "l": "התרופה החדשה",
+      "v": 12.1
+     }
+    ],
+    "label": "ניסוי שלב 3 בסין, 537 משתתפות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1581594549595-35f6edc7b762?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Y2FuY2VyJTIwcmVzZWFyY2glMjBsYWJvcmF0b3J5JTIwcGlwZXR0ZXxlbnwwfDB8fHwxNzk3MDUxMTQ2fDI&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "National Cancer Institute / Unsplash",
+    "link": "https://unsplash.com/photos/gloved-hands-drawing-vaccine-from-vial-with-syringe-XknuBmnjbKg"
+   }
+  },
+  {
+   "id": "aeon-self",
+   "section": "psych",
+   "kind": "קריאה ארוכה",
+   "title": "התקף אפילפסיה כיבה את ה״אני״. התודעה נשארה",
+   "summary": "המסה נפתחת בהתקף ראשון בגיל 18: הקול הפנימי, זה שמספר כל הזמן מי אתה, השתתק לגמרי. הערנות נשארה, ה״אני״ נעלם. במסה ב-Aeon יוצא הכותב לחפש הסבר, ומוצא אותו אצל הפילוסוף הגרמני תומס מצינגר. הטענה המרכזית: ה״עצמי״ הוא מודל שהמוח בונה, לא ישות, ורוב הזמן איננו רואים את התפרים שלו. התקפים, חוויות מחוץ לגוף ופסיכדליים אינם תקלות שצריך לסנן מהמחקר, אלא חלונות למבנה התודעה. הטענה הנגדית החזקה: חוויה של אדם אחד בזמן התקף היא עדות סובייקטיבית, ומה שנראה כ״מודעות טהורה״ אולי הוא מוח שהזיכרון שלו שובש.",
+   "why": "השאלה הזאת כבר מעשית. מי שבונה בינה מלאכותית, מטפל בפסיכדליים או מתרגל מדיטציה עונה עליה: האם יש תודעה בלי מישהו שחווה אותה? אם ה״אני״ הוא כלי ולא מהות, זה משנה איך חושבים על אחריות, על סבל ועל מה שמכונה יכולה להרגיש.",
+   "source": "Aeon",
+   "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+   "sources": [
+    {
+     "name": "Aeon: מה מצבי תודעה חריגים מגלים על צורת הנפש",
+     "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+    },
+    {
+     "name": "Psyche: התקפים שלימדו כבוד למוח",
+     "url": "https://psyche.co/ideas/having-epileptic-seizures-gave-me-newfound-respect-for-the-brain"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "תודעה היא לא דבר, אלא תהליך של הסקה",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/consciousness-is-not-a-thing-but-a-process-of-inference"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "הטיעון של המסה",
+    "data": [
+     "המוח בונה מודל של עצמי",
+     "ההתקף מכבה את המודל",
+     "נשארת מודעות בלי ״אני״",
+     "האם ה״אני״ הוא רק כלי?"
+    ],
+    "label": "מבוסס על עבודתו של תומס מצינגר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1647356161576-4e80c6619a0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8YnJhaW4lMjBzY2FuJTIwbmV1cm9ucyUyMGFic3RyYWN0fGVufDB8MHx8fDE3OTcwNTExNDh8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Sandip Kalal / Unsplash",
+    "link": "https://unsplash.com/photos/a-dark-blue-background-with-lots-of-lines-sBKlM7Rc8eI"
+   }
+  },
+  {
+   "id": "halachabench",
+   "section": "jewish",
+   "kind": "יהדות וטכנולוגיה",
+   "title": "מודלי AI נבחנו במבחן הסמיכה לרבנות. המוביל קיבל 80",
+   "summary": "60 שאלות מחמישה מבחני סמיכה אמיתיים של הרבנות הראשית, בעברית, בלי ספרים ובלי אינטרנט. כך נבחנו מודלי הבינה המלאכותית המובילים בפרויקט HalachaBench. הטוב שבהם קיבל כ-80 מתוך 100. המודלים הפתוחים, שאפשר להוריד חינם, קיבלו כולם פחות מ-11. אבל יש כוכבית גדולה: את התשובות בדק עד כה מודל AI אחד, שגם התחרה בעצמו, ואף רב לא בדק אותן. בשלב הבא רבנים יבדקו את התשובות בלי לדעת איזה מודל כתב אותן.",
+   "why": "הוויכוח ההלכתי כבר כאן. נייר עמדה של הרב יובל שרלו והרב ירון מוסקוביץ מצהר מציע להתייחס ל-AI כמו לחברותא: כל תשובה שלו היא חומר גלם שתלמיד חכם צריך לבדוק. ציון במבחן ידע לא הופך מכונה לפוסק. פסיקה דורשת שיקול דעת, היכרות עם השואל ואחריות, ואת אלה אין שאלון שבוחן.",
+   "source": "HalachaBench · 5 Towns Central · צהר",
+   "url": "https://github.com/halachabench/halacha-bench-results",
+   "sources": [
+    {
+     "name": "HalachaBench: תוצאות ראשוניות",
+     "url": "https://github.com/halachabench/halacha-bench-results"
+    },
+    {
+     "name": "5 Towns Central: המגבלות שהמחקר חשף",
+     "url": "https://5townscentral.com/2026/11/02/new-study-puts-ai-models-to-the-test-on-real-halacha-questions-results-highlight-major-limitations/"
+    },
+    {
+     "name": "צהר: נייר עמדה על פסיקה בעזרת AI",
+     "url": "https://ethics.tzohar.org.il/en/using-artificial-intelligence-systems-to-rule-halacha-abridged-position-paper/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "האם AI יכול לעבור מבחן סמיכה?",
+     "source": "Spotify",
+     "url": "https://open.spotify.com/episode/2iFAQn5AeruoVBDAPtQbSj"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "HalachaBench, תוצאות ראשוניות",
+    "value": "80/100",
+    "label": "הציון של המודל המוביל. כל המודלים הפתוחים: מתחת ל-11"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1580501170888-80668882ca0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8dG9yYWglMjBzY3JvbGx8ZW58MHwwfHx8MTc5NzA1MTE1MXwy&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Taylor Flowe / Unsplash",
+    "link": "https://unsplash.com/photos/white-and-brown-wooden-table-aXeVH4FcS1k"
+   }
+  },
+  {
+   "id": "widows-bay",
+   "section": "watch",
+   "kind": "מה לראות",
+   "title": "תסריט שחיכה 20 שנה הפך לסדרה של השנה באפל",
+   "summary": "התסריט נכתב לפני כמעט 20 שנה, בלי הזמנה ובלי קונה. ב-2026 הוא הפך ל״מפרץ האלמנות״ (Widow’s Bay) של אפל TV, וטיפס למקום הראשון בשירות עם קהל שגדל משבוע לשבוע. קייטי דיפולד יצרה קומדיית אימה על אי מקולל. מת׳יו ריס (״האמריקאים״) מגלם את טום לופטיס, ראש העיר החדש של האי. במטקריטיק היא קיבלה 77, וברשימות סוף השנה היא חוזרת שוב ושוב, לפעמים במקום הראשון.",
+   "why": "בשנה של זיכיונות יקרים, אחת ההצלחות הגדולות הגיעה מרעיון מקורי ומז׳אנר ותיק: אימה שמצחיקה. המבקרים חלוקים על המחצית השנייה, אבל עשרת הפרקים כבר זמינים, וזו המלצה טובה לסוף השבוע.",
+   "source": "The Ringer · Metacritic · ynetnews",
+   "url": "https://www.theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt",
+   "sources": [
+    {
+     "name": "The Ringer: הסדרות הטובות של 2026",
+     "url": "https://www.theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
+    },
+    {
+     "name": "ynetnews: הלהיט שהפתיע את אפל",
+     "url": "https://www.ynetnews.com/culture/article/b1114t7tzze"
+    },
+    {
+     "name": "TheWrap: מת׳יו ריס מכשף",
+     "url": "https://www.thewrap.com/creative-content/reviews/widows-bay-review-matthew-rhys-apple-tv/"
+    }
+   ],
+   "score": {
+    "total": 12,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 0,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [],
+   "viz": {
+    "type": "stat",
+    "caption": "״מפרץ האלמנות״, עונה 1",
+    "value": "77",
+    "label": "ציון מטקריטיק, על סמך 24 ביקורות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1634414492079-94ba6423d380?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDE3MjIwfDB8MXxzZWFyY2h8MXx8Zm9nZ3klMjBpc2xhbmQlMjBoYXJib3IlMjB0b3dufGVufDB8MHx8fDE3OTcwNTExNDh8Mg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "rikkia hughes / Unsplash",
+    "link": "https://unsplash.com/photos/a-body-of-water-with-a-dock-and-houses-in-the-background-_2wJrGCwIjk"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "NBA · גמר הגביע",
+   "note": "בוסטון זכתה בגביע הראשון שלה · וומבניאמה קלע 40 בהפסד · טייטום נבחר ל-MVP",
+   "games": [
+    {
+     "home": "בוסטון",
+     "away": "סן אנטוניו",
+     "hs": 94,
+     "as": 84,
+     "date": "12.12"
+    }
+   ]
+  },
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 14 נפתח · טבריה חזרה מ-0:3",
+   "games": [
+    {
+     "home": "הפועל פתח תקוה",
+     "away": "עירוני טבריה",
+     "hs": 3,
+     "as": 3,
+     "date": "11.12"
+    }
+   ]
+  },
+  {
+   "league": "יורוליג",
+   "note": "מחזור 16 · המשחק הראשון בארנה החדשה של בולוניה",
+   "games": [
+    {
+     "home": "וירטוס בולוניה",
+     "away": "מכבי תל אביב",
+     "hs": 100,
+     "as": 87,
+     "date": "11.12"
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "note": "מחזור 16 · הבכורה של פפה קונטרראס על הקווים של אלצ׳ה",
+   "games": [
+    {
+     "home": "אלצ׳ה",
+     "away": "סביליה",
+     "hs": 0,
+     "as": 0,
+     "date": "11.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "12.12 06:00",
+ "watchToday": [
+  {
+   "time": "15:00",
+   "comp": "ליגת העל",
+   "match": "בני סכנין – מכבי נתניה",
+   "channel": "ספורט 4",
+   "why": "נתניה רביעית, וסכנין רוצה להתקרב"
+  },
+  {
+   "time": "17:00",
+   "comp": "פרמייר ליג",
+   "match": "ליברפול – לידס",
+   "channel": "ערוץ לא אומת",
+   "why": "משחק הכותרת של אחר הצהריים"
+  },
+  {
+   "time": "17:30",
+   "comp": "ליגת העל",
+   "match": "הפועל רמת גן – מכבי חיפה",
+   "channel": "ספורט 4",
+   "why": "חיפה חמישית, צמודה לצמרת"
+  },
+  {
+   "time": "18:00",
+   "comp": "ליגת העל",
+   "match": "עירוני קרית שמונה – מכבי פתח תקוה",
+   "channel": "ערוץ לא אומת",
+   "why": "קרית שמונה בתחתית ונלחמת"
+  },
+  {
+   "time": "19:00",
+   "comp": "ליגת העל",
+   "match": "מכבי תל אביב – הפועל ירושלים",
+   "channel": "ספורט 3",
+   "why": "המוליכה מול קבוצה מהתחתית"
+  },
+  {
+   "time": "19:30",
+   "comp": "פרמייר ליג",
+   "match": "מנצ׳סטר סיטי – צ׳לסי",
+   "channel": "ערוץ לא אומת",
+   "why": "משחק הצמרת של השבת"
+  },
+  {
+   "time": "19:30",
+   "comp": "לה ליגה",
+   "match": "מלאגה – ברצלונה",
+   "channel": "ערוץ לא אומת",
+   "why": "המוליכה מול האחרונה בטבלה"
+  }
+ ],
+ "tables": [
+  {
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "league": "ליגת העל",
+   "note": "אחרי משחק הפתיחה של מחזור 14 (11.12) · הפרשי השערים של שתי קבוצות חיפה ונקודות טבריה לא אומתו · בשוויון הסדר משוער · נכון ל-12.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "13",
+      "+27",
+      "33"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "13",
+      "+17",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "13",
+      "+7",
+      "26"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "13",
+      "+10",
+      "22"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "13",
+      "+3",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי חיפה",
+     "vals": [
+      "13",
+      "0",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "13",
+      "+1",
+      "18"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "13",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקוה",
+     "vals": [
+      "13",
+      "-7",
+      "14"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "13",
+      "-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "13",
+      "-14",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה*",
+     "vals": [
+      "14",
+      "-5",
+      "9"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקוה",
+     "vals": [
+      "14",
+      "-14",
+      "9"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני קרית שמונה",
+     "vals": [
+      "13",
+      "-11",
+      "8"
+     ]
+    }
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/category/157"
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "אחרי מחזור 14 · עודכנו אברטון, פולהאם, ניוקאסל, סנדרלנד, ברייטון ווילה · חלק מהמאזנים לא אומתו · בשוויון הסדר משוער · ללא משחקי ליגה מאז 8.12, נכון ל-12.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "14",
+      "9-4-1",
+      "31"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "14",
+      "8-3-3",
+      "27"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ליברפול",
+     "vals": [
+      "14",
+      "7-4-3",
+      "25"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ברייטון",
+     "vals": [
+      "14",
+      "7-3-4",
+      "24"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בורנמות'",
+     "vals": [
+      "13",
+      "6-4-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "14",
+      "5-7-2",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "צ'לסי",
+     "vals": [
+      "14",
+      "7-1-6",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "לידס",
+     "vals": [
+      "13",
+      "5-5-3",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "ניוקאסל",
+     "vals": [
+      "14",
+      "5-4-5",
+      "19"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אסטון וילה",
+     "vals": [
+      "14",
+      "4-7-3",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "14",
+      "4-6-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "13",
+      "3-4-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12",
+      "3-3-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "קובנטרי",
+     "vals": [
+      "12",
+      "4-0-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "סנדרלנד",
+     "vals": [
+      "14",
+      "3-3-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "13",
+      "1-5-7",
+      "8"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "13",
+      "2-1-10",
+      "7"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "עודכנו סביליה ואלצ׳ה אחרי 0:0 ב-11.12 · ריאל: 37 לפי חישוב · חלק מהקבוצות לא עודכנו · בשוויון הסדר משוער · נכון ל-12.12",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "16",
+      "15-0-1",
+      "45"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "16",
+      "12-1-3",
+      "37"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "16",
+      "11-1-4",
+      "34"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "15",
+      "9-3-3",
+      "30"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "15",
+      "7-1-7",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "14",
+      "6-2-6",
+      "20"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אלאבס",
+     "vals": [
+      "15",
+      "5-5-5",
+      "20"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "15",
+      "5-4-6",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "15",
+      "4-4-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "14",
+      "3-6-5",
+      "15"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "13",
+      "4-3-6",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "חטאפה",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "14",
+      "2-6-6",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "15",
+      "0-5-10",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "עודכן חלקית, ייתכנו פערים של כמה משחקים · גמר הגביע אינו נספר במאזן",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בוסטון",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אורלנדו",
+     "vals": [
+      "10",
+      "10"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "12"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "12"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "8",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "עודכן חלקית, ייתכנו פערים של כמה משחקים · גמר הגביע אינו נספר במאזן",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "18",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "15",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "11",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
