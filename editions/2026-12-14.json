@@ -1,0 +1,1753 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T05:00:35Z",
+ "no": 36,
+ "title": "סעודיה תחת אש החות׳ים לוחצת על טראמפ להרגיע את איראן",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1588011930968-eadac80e6a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Maksym Kaharlytskyi / Unsplash",
+  "link": "https://unsplash.com/photos/red-and-white-tower-under-blue-sky-during-night-time-u13zBF4r56A"
+ },
+ "singles": [
+  {
+   "text": "שיחות הבינה המלאכותית בין ארה״ב לסין נתקעו לקראת ארוחת הערב של טראמפ ושי ביום שלישי, לפי הפייננשל טיימס. בייג׳ינג זועמת על כללים אמריקאיים שחוסמים גישה מרחוק לשבבים מתקדמים, והפסקת האש במכסים פגה ב-10 בינואר.",
+   "why": "אם הערוץ לא ייפתח, שתי מעצמות ה-AI יישארו בלי קו חם לתקלה רצינית, בדיוק כשהמודלים מתחזקים."
+  },
+  {
+   "text": "״יום חמישי הגדול״: הבנק המרכזי האירופי ובנק אנגליה מחליטים ב-17 בדצמבר, בנק יפן ב-18. השווקים מצפים להעלאה בשלושתם, וביפן זו תהיה העלאה שלישית השנה, הכי הרבה מאז 1989.",
+   "why": "העולם מהדק יחד, ובנק ישראל, עם ריבית של 3.25% ושקל חלש, יתקשה להוריד ריבית ב-4 בינואר."
+  },
+  {
+   "text": "אבטחת סוכני AI היא קטגוריית האקזיט החמה של ההייטק הישראלי ב-2026. F5 קונה את זניטי ב-700 עד 900 מיליון דולר, לפי המקור, סיילספורס במגעים לרכישת נומה לפי שווי של 1.6 עד 1.7 מיליארד דולר, ופאלו אלטו השלימה שלוש רכישות בארץ.",
+   "why": "כל ארגון שמכניס סוכנים צריך מי שישמור עליהם. אבל גל רכישות כזה עלול לרוקן את דור המייסדים הבא."
+  },
+  {
+   "text": "בעלי הקבוצות בבייסבול האמריקאי נעלו את השחקנים ב-2 בדצמבר, כדי לכפות לראשונה תקרת שכר של 258 מיליון דולר לקבוצה ורצפה של 180 מיליון. השחקנים דוחים כל תקרה, והפגישה ב-10 בדצמבר לא הזיזה דבר.",
+   "why": "אם התקרה תעבור, הליגה הגדולה האחרונה בארה״ב בלי תקרה תהפוך לעסק של שווי נכסים. עונת 2027 אמורה להיפתח ב-24 במרץ."
+  }
+ ],
+ "polymarket": {
+  "question": "האם עד סוף השנה תתחיל הפוגה של שבועיים בלי תקיפות אמריקאיות באיראן?",
+  "statement": "שעד סוף השנה תתחיל הפוגה של שבועיים בלי תקיפה אמריקאית באיראן",
+  "prob": 80,
+  "change": -15,
+  "changeLabel": "מאז סוף נובמבר",
+  "points": [
+   {
+    "l": "29.11",
+    "v": 95
+   },
+   {
+    "l": "2.12",
+    "v": 75
+   },
+   {
+    "l": "6.12",
+    "v": 80
+   }
+  ],
+  "related": "saudi-brake-iran",
+  "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+  "source": "Polymarket · המחיר האחרון שנמצא (6.12, לפי Rio Times); הדף החי לא היה נגיש · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "saudi-brake-iran",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "סעודיה תחת אש החות׳ים לוחצת על טראמפ להרגיע את איראן",
+   "summary": "ביום שבת טענו החות׳ים שפגעו בתחנת שאיבה על צינור מזרח–מערב, הצינור שסעודיה בנתה כדי לעקוף את מצר הורמוז. למחרת ישב שר ההגנה הסעודי, הנסיך חאלד בן סלמאן, מול טראמפ באתר הגולף שלו במיאמי, וביקש להוריד את הלהבות מול איראן, לפי Axios. יורש העצר מוחמד בן סלמאן ביטל בכלל את נסיעתו לפסגת ה-G20 בגלל ההסלמה. באותו לילה טענו משמרות המהפכה שתקפו מרכז שליטה ברחפנים אמריקאיים בבסיס בכווית, כנקמה על תקיפה אמריקאית באי הנגאם. הנפט הגיב מיד: ברנט עלה ב-0.8% ל-85.4 דולר לחבית, אחרי שבוע שבו צנח ביותר מ-7%.",
+   "why": "המדינה שדחפה במשך שנים את וושינגטון להקשיח מול טהרן היא עכשיו הבלם, כי הצינורות שלה בטווח. לישראל זה אומר פחות גיבוי מהמפרץ לסבב נוסף מול איראן. במקביל וושינגטון מתנה את הסכם הגרעין האזרחי עם ריאד בנורמליזציה עם ישראל, וכל טיל חות׳י מייקר את המחיר הזה.",
+   "source": "Axios · Reuters · The Defense Post",
+   "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
+   "sources": [
+    {
+     "name": "Axios: שר ההגנה הסעודי נפגש עם טראמפ ודחק בהרגעה מול איראן",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    },
+    {
+     "name": "Business Recorder (Reuters): הנפט מתאושש מחשש לתקיפות חות׳יות נוספות",
+     "url": "https://www.brecorder.com/news/40453501/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks"
+    },
+    {
+     "name": "The Defense Post: החות׳ים טוענים לחמש תקיפות בסעודיה",
+     "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
+    },
+    {
+     "name": "US News (Reuters): משמרות המהפכה טוענים לתקיפה בכווית",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-13/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "טראמפ מתנה את הסכם הגרעין הסעודי בנורמליזציה עם ישראל",
+     "source": "The New Arab",
+     "url": "https://www.newarab.com/news/trump-tying-saudi-nuclear-deal-israel-normalisation-report"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "72 שעות במפרץ",
+    "data": [
+     "שבת: החות׳ים טוענים לחמש תקיפות בסעודיה",
+     "ראשון: שר ההגנה הסעודי אצל טראמפ במיאמי",
+     "ראשון בלילה: איראן טוענת לתקיפה בכווית",
+     "שני: ברנט עולה ל-85.4 דולר"
+    ],
+    "label": "הטענות של החות׳ים ושל איראן לא אומתו באופן עצמאי"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1588011930968-eadac80e6a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Maksym Kaharlytskyi / Unsplash",
+    "link": "https://unsplash.com/photos/red-and-white-tower-under-blue-sky-during-night-time-u13zBF4r56A"
+   }
+  },
+  {
+   "id": "finmin-sparta",
+   "section": "israel",
+   "kind": "הכסף שלנו",
+   "title": "שרת האוצר החדשה נפרדת מ״ספרטה״, ותקציב הביטחון נקבע בלעדיה",
+   "summary": "הכיסא של סמוטריץ׳ נשאר ריק בטקס החילופים: הוא החרים אותו וכינה את הממשלה לא לגיטימית. לירן אביסר בן חורין, האישה הראשונה בתפקיד, נכנסה ביום ראשון ללשכה והודיעה שחזון ״סופר-ספרטה״, כלכלה שמתכוננת לבידוד, ירד מהשולחן. במקומו היא מבטיחה להפוך את ישראל למרכז אזורי של אנרגיה, תחבורה, טכנולוגיה ובינה מלאכותית, ולהגיש תקציב דו-שנתי בתוך 145 יום. הבעיה כבר מחכה לה: ההסכם הקואליציוני בין אייזנקוט לליברמן קבע רצפה של 185 מיליארד שקל לביטחון מ-2027, בלי שהאוצר היה בחדר. התחייבויות קואליציוניות נוספות יעלו לפחות 5.7 מיליארד שקל.",
+   "why": "רצפת ביטחון קשיחה מותירה שלוש דרכים: להעלות מסים, להגדיל את הגירעון או לקצץ בתקציב האזרחי. השקל החלש ובנק ישראל, שיחליט על הריבית ב-4 בינואר, יגיבו לבחירה. והחזון האזורי שלה תלוי במשהו שאינו בידיה: נורמליזציה עם סעודיה.",
+   "source": "גלובס · ynet · הארץ",
+   "url": "https://en.globes.co.il/en/article-new-finance-minister-promises-sweeping-reforms-1001567208",
+   "sources": [
+    {
+     "name": "Globes: שרת האוצר החדשה מבטיחה רפורמות רחבות",
+     "url": "https://en.globes.co.il/en/article-new-finance-minister-promises-sweeping-reforms-1001567208"
+    },
+    {
+     "name": "Ynetnews: שרת האוצר נכנסה לתפקיד",
+     "url": "https://www.ynetnews.com/business/article/bjhsibneql"
+    },
+    {
+     "name": "Haaretz: שרת האוצר נשבעת לסיים את כלכלת ספרטה",
+     "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-13/ty-article/.premium/israels-finance-minister-vows-to-end-netanyahus-isolationist-spartan-economy/000001a2-6f87-de6e-a7a2-ffcf4b440000"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "בנק ישראל השאיר את הריבית על 3.25%",
+     "source": "בנק ישראל",
+     "url": "https://www.boi.org.il/en/communication-and-publications/press-releases/the-monetary-committee-decides-on-november-23-2026-to-keep-the-interest-rate-unchanged-at-325-percent/"
+    },
+    {
+     "type": "podcast",
+     "title": "קטע כלכלי",
+     "source": "גלובס",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "המספר שנקבע בלי האוצר",
+    "value": "185 מיליארד ₪",
+    "label": "רצפת תקציב הביטחון מ-2027, לפי ההסכם הקואליציוני"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1680773873281-d054a0ad59af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Shalev Cohen / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-building-with-a-lot-of-trees-and-bushes-ddPhy5p0jj4"
+   }
+  },
+  {
+   "id": "chip-backed-debt",
+   "section": "ai",
+   "kind": "ניתוח",
+   "title": "232 מיליארד דולר בהלוואות, והבטוחה היא שבב שמתיישן",
+   "summary": "הבטוחה של ההלוואה החמה בוול סטריט היא כרטיס גרפי שעלול לאבד את ערכו בתוך כמה שנים. לפי ספירה של הפייננשל טיימס, ההלוואות המגובות בשבבי AI כבר עברו 232 מיליארד דולר, כמעט כולן ב-2026 וכמחציתן מאז אוקטובר. המבנה פשוט: השבבים נכנסים לחברה ייעודית ומושכרים לחברת הבינה המלאכותית, ודמי השכירות מחזירים את החוב. שתי עסקאות של Anthropic לבדן הן כמחצית מהשוק, וברודקום עזרה לגייס 98 מיליארד דולר לשבבים שיושכרו לה. פיץ׳ מגבילה עסקאות כאלה לדירוג A לכל היותר, ואינה נותנת שום ערך למכירה החוזרת של השבב.",
+   "why": "הבום עובר ממימון בהון עצמי לחוב, ומתרכז בלווה אחד. אם הדור הבא של המודלים ידרוש שבבים חדשים מהר מהצפוי, הבטוחה תישחק לפני שהחוב ייפרע. מנגד, מי שמחזיר את ההלוואה הוא השוכר ולא השבב, והסכום קטן לעומת ההשקעות של ענקיות הענן.",
+   "source": "Financial Times (דרך WiseVoter) · StartupFortune",
+   "url": "https://wisevoter.com/world/2026/12/13/ai-chip-backed-borrowing-passes-200bn",
+   "sources": [
+    {
+     "name": "WiseVoter, לפי ה-FT: החוב המגובה בשבבי AI עבר 200 מיליארד דולר",
+     "url": "https://wisevoter.com/world/2026/12/13/ai-chip-backed-borrowing-passes-200bn"
+    },
+    {
+     "name": "StartupFortune: המלווים מהמרים שהשבבים ישמרו על ערכם",
+     "url": "https://startupfortune.com/chip-backed-ai-debt-passes-200bn-as-lenders-bet-gpus-hold-their-value/"
+    },
+    {
+     "name": "Archyde: ג׳יי.פי מורגן צופה שמימון השבבים יגמד את חוב מרכזי הנתונים",
+     "url": "https://www.archyde.com/chip-backed-ai-debt-surpasses-200-billion-jpmorgan-expects-to-dwarf-data-center-debt/"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "עושים טכנולוגיה",
+     "source": "רשת עושים היסטוריה",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "חוב על בטוחה של סיליקון",
+    "value": "232 מיליארד $",
+    "label": "הלוואות מגובות בשבבי AI, כמחציתן מאז אוקטובר (ספירת ה-FT)"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1624701928517-44c8ac49d93c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Thomas Foster / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-white-box-fan-vWgoeEYdtIY"
+   }
+  },
+  {
+   "id": "a7-tether",
+   "section": "economy",
+   "kind": "תחקיר",
+   "title": "מזומן במוסקבה, טת׳ר בהונג קונג: 10 מיליארד דולר עקפו את הסנקציות",
+   "summary": "בקבוצת צ׳אט אחת של חברת A7 המוסקבאית נרשמו בתוך כעשרה שבועות עסקאות מזומן של 361 מיליארד רובל, כ-4.3 מיליארד דולר. תחקיר של הפייננשל טיימס, שנשען על מאות אלפי מסמכים שדלפו, איתר 169 ארנקים דיגיטליים בשליטת החברה, שנמצאת תחת סנקציות. דרכם עברו 10.8 מיליארד דולר במטבע היציב טת׳ר, רובם במחצית הראשונה של 2025. חלק מהכסף הגיע מארנקים שמשויכים לבורסות הקריפטו HashKey ו-HTX, ו-HTX מכחישה שסייעה ביודעין. טת׳ר הקפיאה רק שישה ארנקים, ולפי העיתון A7 ממשיכה לפעול.",
+   "why": "רוסיה בונה לעצמה מערכת דולרית מקבילה, על מטבע שצמוד לדולר אבל נמצא מחוץ להישג ידו של משרד האוצר האמריקאי. זה הטרייד-אוף של המטבעות היציבים: אותה טכנולוגיה שמפיצה את הדולר בעולם שוחקת את הנשק החזק של וושינגטון, הסנקציות. ומי שמממן את המלחמה באוקראינה כנראה ימשיך לשלם על יבוא.",
+   "source": "Financial Times (דרך The Block) · BeInCrypto",
+   "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+   "sources": [
+    {
+     "name": "The Block, לפי ה-FT: A7 החליפה מזומן מוסקבאי בטת׳ר ב-10 מיליארד דולר",
+     "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+    },
+    {
+     "name": "BeInCrypto: 10 מיליארד דולר במזומן מוסקבאי",
+     "url": "https://beincrypto.com/moscow-cash-10-billion-tether-sanctioned-russian-firm/"
+    },
+    {
+     "name": "LB.ua: תחקיר ה-FT על חברת הפינטק הקרובה לקרמלין",
+     "url": "https://en.lb.ua/news/2026/12/13/54324_ft_kremlin-linked_fintech.html"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "קטע כלכלי",
+     "source": "גלובס",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "169 ארנקים של A7",
+    "data": [
+     {
+      "l": "הוקפאו בידי טת׳ר",
+      "v": 6
+     },
+     {
+      "l": "לא הוקפאו",
+      "v": 163
+     }
+    ],
+    "label": "דרך הארנקים עברו 10.8 מיליארד דולר, לפי ה-FT"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1537891115166-4affb371bbd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Pavel Homenko / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-photo-of-city-buildings-during-nighttime-ZScaWhnb5Xg"
+   }
+  },
+  {
+   "id": "nagel-bat-ai",
+   "section": "ideas",
+   "kind": "רעיונות",
+   "title": "הפילוסוף של העטלף, בן 89: לצ׳טבוט אין חוויה פנימית",
+   "summary": "ב-1974 שאל תומאס נייגל ״איך זה להיות עטלף?״, והפך את השאלה למבחן של התודעה. עכשיו, בגיל 89, הוא זוכה בפרס ברגרואן לפילוסופיה ותרבות, מיליון דולר, ואומר בראיון ל-Philosophy Now שאין שום ״איך זה״ להיות צ׳טבוט. כלומר, אין שם מישהו שחווה משהו. הפרס הוכרז ב-17 בנובמבר, והחודש הוא מקבל פרופיל בהרווארד גאזט ומסה בכתב העת Noema. לא כולם מוחאים כפיים: ב-LessWrong, הפורום של קהילת הבינה המלאכותית, פורסם מאמר שכותרתו ״נייגל לא היה ראוי לפרס״.",
+   "why": "השאלה אם למכונה יש תודעה כבר אינה תרגיל לסמינר. היא תכריע אם מודלים יזכו להגנות, מי יישא באחריות למעשיהם ואיך נדבר איתם. נייגל מייצג את העמדה שחוויה סובייקטיבית אינה מתורגמת לחישוב. מבקריו עונים שבדיוק את זה אי אפשר לבדוק מבחוץ, לא אצל עטלף ולא אצל מודל.",
+   "source": "Harvard Gazette · Noema · Daily Nous",
+   "url": "https://news.harvard.edu/gazette/story/2026/12/what-is-it-like-to-be-thomas-nagel/",
+   "sources": [
+    {
+     "name": "Harvard Gazette: איך זה להיות תומאס נייגל",
+     "url": "https://news.harvard.edu/gazette/story/2026/12/what-is-it-like-to-be-thomas-nagel/"
+    },
+    {
+     "name": "Noema: פרס ברגרואן 2026 לתומאס נייגל",
+     "url": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel/"
+    },
+    {
+     "name": "Daily Nous: נייגל זוכה בפרס ברגרואן",
+     "url": "https://dailynous.com/2026/11/17/nagel-wins-berggruen-prize/"
+    },
+    {
+     "name": "LessWrong: נייגל לא היה ראוי לפרס (עמדה נגדית)",
+     "url": "https://www.lesswrong.com/posts/t2DayxqAjpCuLHADK/thomas-nagel-did-not-deserve-the-berggruen-prize"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "המבחן של נייגל",
+    "a": {
+     "t": "עטלף",
+     "s": "יש ״איך זה״ להיות הוא"
+    },
+    "op": "מול",
+    "b": {
+     "t": "צ׳טבוט",
+     "s": "לפי נייגל: אין שם אף אחד"
+    },
+    "label": "״איך זה להיות עטלף?״, 1974"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1770982399524-e48b272b9c84?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Jakub Klucký / Unsplash",
+    "link": "https://unsplash.com/photos/two-bats-flying-under-a-full-moon-ZoFxnmC3ZNs"
+   }
+  },
+  {
+   "id": "europe-dunkelflaute",
+   "section": "energy",
+   "kind": "ניתוח",
+   "title": "הרוח בגרמניה נעצרה, והחשמל באירופה חזר למחירי 2022",
+   "summary": "בשבוע אחד בתחילת דצמבר סיפקו טורבינות הרוח בגרמניה רק 4% מהביקוש, במקום כשליש כרגיל בחורף. ב-3 בדצמבר עבר המחיר הסיטונאי 500 אירו למגה-ואט-שעה ב-11 מדינות, והממוצע היומי בגרמניה הגיע ל-558 אירו, יותר מפי שניים מיום קודם. מאגרי הגז הגרמניים היו מלאים רק ב-51%, השיעור הנמוך לתאריך הזה מאז תחילת המדידה ב-2011. המלחמה במזרח התיכון מייקרת את הגז שאמור לכסות על הרוח החסרה. בלומברג מכנה את השבוע הזה אזהרה לחורף כולו.",
+   "why": "אירופה בנתה רשת שנשענת על רוח, ונשארה תלויה בגז בדיוק ברגעים שהרוח נעלמת. כל שבוע כזה מעלה את ערכו של הגז ממזרח הים התיכון, ואיתו את ערכם של לוויתן ושל הרישיונות החדשים מול חופי ישראל. מנגד, חשמל יקר מאט את הצמיחה באירופה, השוק הגדול של היצוא הישראלי.",
+   "source": "Bloomberg · Energy Connects · Euronews",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+   "sources": [
+    {
+     "name": "Bloomberg: שבוע סוער בשוקי החשמל, אזהרה לחורף",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter"
+    },
+    {
+     "name": "Energy Connects: מחירי החשמל באירופה זינקו לשיא מאז 2022",
+     "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-power-prices-surge-to-2022-high-as-wind-output-collapses/"
+    },
+    {
+     "name": "Euronews: למה מחירי החשמל באירופה שברו שיאים",
+     "url": "https://euronews.com/2026/12/10/dunkelflaute-or-a-fog-casting-fail-why-electricity-prices-hit-record-highs-in-europe-this-"
+    },
+    {
+     "name": "gCaptain (Reuters): סוכנות האנרגיה מקטינה את העודף הצפוי בשוק הנפט ב-2027",
+     "url": "https://gcaptain.com/world-oil-market-to-see-smaller-surplus-in-2027/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "כמה מהביקוש הגרמני כיסתה הרוח",
+    "a": {
+     "t": "כשליש",
+     "s": "בחורף רגיל"
+    },
+    "op": "→",
+    "b": {
+     "t": "4%",
+     "s": "בשבוע של תחילת דצמבר"
+    },
+    "label": "לפי מכון פראונהופר, דרך Euronews"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1575800135090-344c21dcf361?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Martin Pruskavec / Unsplash",
+    "link": "https://unsplash.com/photos/fogs-covering-wind-turbines-LIK6u_HzQs4"
+   }
+  },
+  {
+   "id": "seed-42",
+   "section": "ideas",
+   "kind": "מדע",
+   "spicy": true,
+   "title": "המספר 42 חשף מאות מאמרים מדעיים עם נתונים של מחולל אקראי",
+   "summary": "באחד הגרפים שפורסמו ב-Nature Communications, ה״מדידות״ זהות עד הספרה ה-14 אחרי הנקודה לפלט של מחולל מספרים אקראיים בשפת פייתון, כשהוא מופעל עם הזרע 42. הסטארט-אפ Blacklight, שעוסק ביושרה מדעית, סרק יותר ממיליון מאמרים ומצא 500 שבהם נתונים שמוצגים כמדידות תואמים פלט של מחוללים סטנדרטיים. 168 מהם פורסמו ב-Nature Communications, 47 ב-PLOS One ו-20 ב-Nature עצמו. לפי החברה, יותר מ-1% מהמאמרים האמפיריים מכילים נתונים כאלה, והשיעור הוכפל בשנה האחרונה. Blacklight מדגישה שרוב ההתאמות בסריקה לגיטימיות, למשל סימולציות מוצהרות, ואינה טוענת לכוונת זדון; ניתוח מתחרה מצא שיעור נמוך בהרבה.",
+   "why": "42 הוא ״התשובה לשאלה הגדולה על החיים, היקום וכל השאר״ ב״מדריך הטרמפיסט לגלקסיה״, ולכן גם ברירת המחדל של מתכנתים. אם הממצא יחזיק, הבינה המלאכותית היא גם הכלי שמקל לזייף נתונים וגם הכלי שתופס את הזיוף. ממי שינצח במרוץ הזה תלוי כמה נוכל לסמוך על מחקר שמגיע לרופא, לרגולטור ולמשקיע.",
+   "source": "Wccftech · MLQ · i10x (טענות Blacklight, לא אומתו בכתבי העת)",
+   "url": "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/",
+   "sources": [
+    {
+     "name": "Wccftech: חקירה מבוססת AI חשפה 500 מאמרים עם מספרים אקראיים",
+     "url": "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/"
+    },
+    {
+     "name": "MLQ: סריקת AI מצאה 500 מאמרים שהנתונים בהם תואמים מחוללים אקראיים",
+     "url": "https://mlq.ai/news/ai-scan-finds-500-papers-whose-data-match-random-number-generators/"
+    },
+    {
+     "name": "i10x: מספרים אקראיים כנתונים",
+     "url": "https://i10x.ai/news/random-numbers-as-data-500-papers-ai-audits-blacklight-alzheimers-images"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "עושים טכנולוגיה",
+     "source": "רשת עושים היסטוריה",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מאמרים שסומנו, לפי כתב עת",
+    "unit": "מאמרים",
+    "data": [
+     {
+      "l": "Nature Communications",
+      "v": 168
+     },
+     {
+      "l": "PLOS One",
+      "v": 47
+     },
+     {
+      "l": "Nature",
+      "v": 20
+     },
+     {
+      "l": "PeerJ",
+      "v": 19
+     },
+     {
+      "l": "Communications Biology",
+      "v": 14
+     }
+    ],
+    "label": "טענות Blacklight. עדיין לא פורסמו תיקונים או משיכות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1605142859862-978be7eba909?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Lucas Santos / Unsplash",
+    "link": "https://unsplash.com/photos/green-and-black-dice-on-brown-wooden-table-XIIsv6AshJY"
+   }
+  },
+  {
+   "id": "vanishing-diplomats",
+   "section": "geo",
+   "kind": "קריאה ארוכה",
+   "title": "ארה״ב פיטרה את הדיפלומטים שלה. מחצית השגרירויות בלי שגריר",
+   "summary": "שגרירה לשעבר באו״ם כותבת הספד למקצוע שלה, ועמיתים שפוטרו טוענים שהיא מנומסת מדי. לינדה תומס-גרינפילד וג׳ניפר דייוויס מספרות ב-Foreign Affairs שכ-2,000 דיפלומטים עזבו את משרד החוץ האמריקאי בשנה האחרונה, ו-42% מהסגל הבכיר נעלמו. כמעט מחצית ממשרות השגריר ריקות, ובקיץ הגיע שיעור המינויים הפוליטיים ל-90%. הטענה המרכזית: ידע מוסדי, שפות וקשרים שנבנו במשך עשורים נמחקו בדיוק כשהתחרות מול סין מחריפה, ורק בנייה מחדש מכוונת תתקן את הנזק. הטענה הנגדית החזקה: משרד החוץ היה מנופח ואיטי, נשיא נבחר רשאי לדרוש שירות רזה ונאמן, והכותבות הן בכירות לשעבר בממשל ביידן שמגינות על המוסד שלהן.",
+   "why": "כשאין שגריר, ההחלטות עוברות לשליחים אישיים ולשיחות טלפון מהבית הלבן, כמו שראינו השבוע מול סעודיה. לישראל זה אומר ערוץ קצר יותר לנשיא, אבל גם פחות אנשי מקצוע שמכירים את האזור ויודעים לבלום טעות לפני שהיא קורית.",
+   "source": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats",
+   "sources": [
+    {
+     "name": "Foreign Affairs: הדיפלומטים הנעלמים של אמריקה",
+     "url": "https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats"
+    },
+    {
+     "name": "The Purged Pigeon: לא נעלמנו, טיהרו אותנו (עמדה נגדית)",
+     "url": "https://thepurgedpigeon.substack.com/p/americas-diplomats-didnt-vanish-we"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מדיניות חוץ לעולם רב-קוטבי",
+     "source": "Foreign Affairs",
+     "url": "https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world"
+    },
+    {
+     "type": "podcast",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "source": "הארץ",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "שירות החוץ האמריקאי מתכווץ",
+    "unit": "עובדים",
+    "data": [
+     {
+      "l": "לפני 2025",
+      "v": 14000,
+      "t": "יותר מ-14,000"
+     },
+     {
+      "l": "2027 (תחזית)",
+      "v": 11000,
+      "t": "כ-11,000"
+     }
+    ],
+    "label": "לפי תחזית משרד החוץ, כפי שמובאת במאמר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/uploads/1413349410189e2a95d2e/39982a21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Luke Chesser / Unsplash",
+    "link": "https://unsplash.com/photos/silver-imac-on-desk-inside-office-wnShDP37vB4"
+   }
+  },
+  {
+   "id": "melamed-torah-am-aretz",
+   "section": "jewish",
+   "kind": "ספרים",
+   "title": "הרב מלמד כתב הלכות לעבודה, למדע ולצבא, ובירך חוקר שמתגייס",
+   "summary": "באירוע ההשקה סופר שחוקר במכון של ישיבת הר ברכה, הרב יאיר וייץ, ביקש מהרב אליעזר מלמד הכוונה בשאלת הגיוס, והפעם יצא עם ברכה להתגייס. הספר החדש בסדרת ״פניני הלכה״, ״תורה, עם וארץ״, שואל איך התורה מביאה ברכה לחיי עם ישראל בארצו: עבודה, מדע, חברה, יישוב הארץ וצבא. לדברי הרב מלמד, ההדרכה התורנית בתחומים האלה עדיין לא בוררה וגובשה כראוי. ראש מכון המחקר של הישיבה, הרב מאור כיים, סיפר שמפגש עם רבנים מארה״ב, ביניהם ראש ישיבה מישיבה יוניברסיטי, האיץ את הכתיבה.",
+   "why": "הספר יוצא בדיוק כשחוק יסוד לימוד תורה ומאבק הגיוס מפלגים את הציבור הדתי. ספרי הלכה שנלמדים בבתים ובישיבות קובעים נורמות בפועל, הרבה לפני הכנסת ובג״ץ. סדרה נפוצה שמכניסה עבודה, מדע וצבא לתוך עולם ההלכה משרטטת קו ברור מול התפיסה החרדית של לימוד תורה כעיסוק בלעדי.",
+   "source": "ערוץ 7 · כיפה",
+   "url": "https://inn.co.il/news/710937",
+   "sources": [
+    {
+     "name": "ערוץ 7: הרב מלמד השיק את ״תורה, עם וארץ״",
+     "url": "https://inn.co.il/news/710937"
+    },
+    {
+     "name": "ערוץ 7: ספר חדש, תורה, עם וארץ",
+     "url": "https://www.inn.co.il/news/711249"
+    },
+    {
+     "name": "כיפה: חודש הספר של הר ברכה",
+     "url": "https://www.kipa.co.il/כדאי-לדעת/1225760-0/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות בכאן 11",
+     "source": "כאן",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי תפיסות של עולם התורה",
+    "a": {
+     "t": "תורה בלבד",
+     "s": "לימוד כעיסוק בלעדי"
+    },
+    "op": "מול",
+    "b": {
+     "t": "תורה, עם וארץ",
+     "s": "עבודה, מדע וצבא בתוך ההלכה"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1794192929921-86ad1eda94e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Mikheil Kuzmidi / Unsplash",
+    "link": "https://unsplash.com/photos/library-reading-room-with-study-tables-rE7DggD6WnA"
+   }
+  },
+  {
+   "id": "immigrant-narcissism",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "למהגרים יש יותר ביטחון עצמי. לנכדים שלהם כבר פחות",
+   "summary": "מה צריך כדי לארוז מזוודה ולהתחיל מחדש בארץ זרה? לפי מחקר חדש, גם מנה של נרקיסיזם. לורן או׳רורק, רוז מקדרמוט ופיט הטמי העבירו ל-1,100 אמריקאים את שאלון הנרקיסיזם המקובל, בן 25 פריטים. מהגרים חדשים ובני הדור הראשון קיבלו ציונים גבוהים יותר, בעיקר באסרטיביות חברתית, בתחרותיות, בצורך להיראות ובתחושת זכאות. בכל דור נוסף הציונים יורדים בהדרגה, אבל הרצון להוביל נשאר זהה. החוקרים מתארים תכונה בטווח הנורמלי שעוזרת לשרוד בסביבה חדשה ולעתים עוינת, ומזהירים מהמסקנה ש״מהגרים הם נרקיסיסטים״.",
+   "why": "ישראל בנויה ממהגרים ומילדיהם. אם חלק מה״חוצפה הישראלית״ הוא תכונה של מהגרים, היא עשויה להתמתן דווקא בדורות שנולדו כאן. ובשוק העבודה, אותה תכונה שעוזרת לעולה חדש לפרוץ עלולה להיתפס כיהירות. ההקשר קובע אם היא נכס או נטל.",
+   "source": "PsyPost · Evolutionary Psychology",
+   "url": "https://www.psypost.org/certain-narcissistic-traits-appear-stronger-in-immigrants-and-fade-in-later-generations/",
+   "sources": [
+    {
+     "name": "PsyPost: תכונות נרקיסיסטיות חזקות יותר אצל מהגרים ודועכות בדורות הבאים",
+     "url": "https://www.psypost.org/certain-narcissistic-traits-appear-stronger-in-immigrants-and-fade-in-later-generations/"
+    },
+    {
+     "name": "המאמר המלא (PMC)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13111831/"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מה קורה לתכונה לאורך הדורות",
+    "data": [
+     "מהגר חדש: ציון גבוה",
+     "דור ראשון: עדיין גבוה",
+     "הדורות הבאים: ירידה הדרגתית",
+     "הרצון להוביל: לא משתנה"
+    ],
+    "label": "מגמה איכותית, לפי המאמר ב-Evolutionary Psychology"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1532968899863-5b52ef155913?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Briana Tozour / Unsplash",
+    "link": "https://unsplash.com/photos/people-walking-through-sunlit-airport-terminal-rUXh5USKfUQ"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "פרמייר ליג",
+   "note": "מחזור 15, ראשון: ארסנל ברחה ל-6 נקודות; ג׳קסון עם שלושער בקובנטרי",
+   "games": [
+    {
+     "home": "ארסנל",
+     "away": "בורנמות׳",
+     "hs": 4,
+     "as": 1,
+     "date": "13.12"
+    },
+    {
+     "home": "ברייטון",
+     "away": "אברטון",
+     "hs": 2,
+     "as": 1,
+     "date": "13.12"
+    },
+    {
+     "home": "קריסטל פאלאס",
+     "away": "מנצ׳סטר יונייטד",
+     "hs": 2,
+     "as": 1,
+     "date": "13.12"
+    },
+    {
+     "home": "סנדרלנד",
+     "away": "נוטינגהאם פורסט",
+     "hs": 2,
+     "as": 2,
+     "date": "13.12"
+    },
+    {
+     "home": "קובנטרי",
+     "away": "אסטון וילה",
+     "hs": 0,
+     "as": 6,
+     "date": "13.12"
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "note": "ראשון: ריאל דרסה את אוססונה; התוצאה של סוסיאדד ומי אירח בקורוניה לא אומתו סופית",
+   "games": [
+    {
+     "home": "ריאל מדריד",
+     "away": "אוססונה",
+     "hs": 5,
+     "as": 0,
+     "date": "13.12"
+    },
+    {
+     "home": "אתלטיקו מדריד",
+     "away": "ולנסיה",
+     "hs": 2,
+     "as": 2,
+     "date": "13.12"
+    },
+    {
+     "home": "ריאל סוסיאדד",
+     "away": "חטאפה",
+     "hs": 2,
+     "as": 0,
+     "date": "13.12"
+    },
+    {
+     "home": "דפורטיבו לה קורוניה",
+     "away": "אתלטיק בילבאו",
+     "hs": 1,
+     "as": 1,
+     "date": "13.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "ליל ראשון–שני; ומבנייאמה קלע 46 בניצחון בהארכה אחרי פיגור של 24",
+   "games": [
+    {
+     "home": "סן אנטוניו",
+     "away": "לוס אנג׳לס קליפרס",
+     "hs": 111,
+     "as": 106,
+     "date": "14.12"
+    },
+    {
+     "home": "סקרמנטו",
+     "away": "ניו אורלינס",
+     "hs": 110,
+     "as": 122,
+     "date": "14.12"
+    },
+    {
+     "home": "שיקגו",
+     "away": "יוסטון",
+     "hs": 115,
+     "as": 107,
+     "date": "14.12"
+    },
+    {
+     "home": "אוקלהומה סיטי",
+     "away": "טורונטו",
+     "hs": 116,
+     "as": 110,
+     "date": "14.12"
+    },
+    {
+     "home": "אינדיאנה",
+     "away": "דטרויט",
+     "hs": 122,
+     "as": 108,
+     "date": "14.12"
+    },
+    {
+     "home": "ברוקלין",
+     "away": "בוסטון",
+     "hs": 105,
+     "as": 115,
+     "date": "14.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "14.12 06:30",
+ "watchToday": [
+  {
+   "time": "19:30",
+   "comp": "סרייה A",
+   "match": "אטאלנטה – ג׳נואה",
+   "channel": "ערוץ לא אומת",
+   "why": "פתיחת ערב הכדורגל באיטליה"
+  },
+  {
+   "time": "20:00",
+   "comp": "ליגת העל",
+   "match": "הפועל חיפה – הפועל באר שבע",
+   "channel": "ספורט 2",
+   "why": "ב״ש, השלישית, יכולה להתקרב לצמרת"
+  },
+  {
+   "time": "20:30",
+   "comp": "ליגת העל",
+   "match": "בית״ר ירושלים – הפועל תל אביב",
+   "channel": "ספורט 5",
+   "why": "משחק צמרת; הפועל רודפת אחרי מכבי"
+  },
+  {
+   "time": "21:45",
+   "comp": "סרייה A",
+   "match": "יובנטוס – מונצה",
+   "channel": "ערוץ לא אומת",
+   "why": "יובנטוס נועלת את המחזור בטורינו"
+  },
+  {
+   "time": "22:00",
+   "comp": "פרמייר ליג",
+   "match": "האל סיטי – טוטנהאם",
+   "channel": "ספורט 1",
+   "why": "נעילת המחזור, שתיהן צמודות באמצע"
+  },
+  {
+   "time": "22:00",
+   "comp": "לה ליגה",
+   "match": "אספניול – סלטה ויגו",
+   "channel": "ערוץ לא אומת",
+   "why": "נעילת המחזור בספרד"
+  },
+  {
+   "time": "02:00",
+   "comp": "NBA",
+   "match": "אורלנדו – פילדלפיה",
+   "channel": "ערוץ לא אומת",
+   "why": "מוליכת המזרח יוצאת לחוץ"
+  },
+  {
+   "time": "02:30",
+   "comp": "NBA",
+   "match": "בוסטון – וושינגטון",
+   "channel": "ערוץ לא אומת",
+   "why": "בוסטון ברצף ניצחונות"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "note": "ללא שינוי מאז 13.12: הפועל חיפה–ב\"ש ובית\"ר–הפועל ת\"א ישוחקו הערב. בשוויון נקודות מוינו לפי הפרש, לא אומת מול טבלה רשמית",
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "13",
+      "+17",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "13",
+      "+7",
+      "26"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי נתניה",
+     "vals": [
+      "14",
+      "+10",
+      "23"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "13",
+      "+3",
+      "22"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "14",
+      "+1",
+      "19"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "13",
+      "-4",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "14",
+      "-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "14",
+      "-10",
+      "11"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "14",
+      "-16",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה",
+     "vals": [
+      "14",
+      "-5",
+      "9"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "14",
+      "-11",
+      "9"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "14",
+      "-14",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "עודכנה לפי חמשת משחקי 13.12 · המאזנים הבסיסיים מהמהדורות הקודמות, חלקם לא אומתו מול הטבלה הרשמית · בשוויון הסדר משוער · נכון ל-14.12 בבוקר",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "15",
+      "10-4-1",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "15",
+      "8-4-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "15",
+      "8-3-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "15",
+      "7-5-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ברנטפורד",
+     "vals": [
+      "15",
+      "6-7-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "צ'לסי",
+     "vals": [
+      "15",
+      "7-2-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בורנמות'",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "15",
+      "6-4-5",
+      "22"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אסטון וילה",
+     "vals": [
+      "15",
+      "5-7-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "לידס",
+     "vals": [
+      "14",
+      "5-6-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "15",
+      "4-6-5",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "14",
+      "3-5-6",
+      "14"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "איפסוויץ'",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "קובנטרי",
+     "vals": [
+      "13",
+      "4-0-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "14",
+      "3-1-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "14",
+      "1-5-8",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "עודכנה לפי ארבעה משחקי 13.12 · המאזנים הבסיסיים מהמהדורות הקודמות, חלקם לא אומתו · בשוויון הסדר משוער · נכון ל-14.12 בבוקר",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "17",
+      "16-0-1",
+      "48"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "17",
+      "13-1-3",
+      "40"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "17",
+      "11-2-4",
+      "35"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "16",
+      "8-1-7",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "16",
+      "7-3-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "15",
+      "5-6-4",
+      "21"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אלאבס",
+     "vals": [
+      "16",
+      "5-6-5",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "16",
+      "5-4-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "16",
+      "4-5-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "15",
+      "3-7-5",
+      "16"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "14",
+      "4-3-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "16",
+      "3-4-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "16",
+      "0-5-11",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "NBA · מזרח · עודכן לפי משחקי הלילה, ייתכנו פערים של משחק או שניים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "בוסטון",
+     "vals": [
+      "16",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "8"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "11",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "12",
+      "11"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "13"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "9",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "NBA · מערב · עודכן לפי משחקי הלילה, ייתכנו פערים של משחק או שניים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "19",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "6"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "16",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "12",
+      "9"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "12",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
