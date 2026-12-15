@@ -1,0 +1,1610 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T04:55:21Z",
+ "no": 37,
+ "title": "טראמפ הכריז על הפוגת חג המולד. אוקראינה לא הוזמנה לחדר",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1777824492915-c556bd7fdfbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Nadin Nandin / Unsplash",
+  "link": "https://unsplash.com/photos/white-building-with-a-blue-and-yellow-dome-in-snow-kLqImp4h77c"
+ },
+ "singles": [
+  {
+   "text": "ענקיות הטכנולוגיה בוחנות לחכור שבבים במקום לקנות, כי ההשקעות עוקפות את המזומן, לפי הפייננשל טיימס. לאמזון, לאלפבית ולמטא היה תזרים חופשי שלילי ברבעון השלישי, וספייס אקס כבר סגרה חכירת שבבים של 44 מיליארד דולר.",
+   "why": "חכירה מרחיקה את ההוצאה מהמאזן, אבל מגלגלת את סיכון השבב המתיישן אל המלווים."
+  },
+  {
+   "text": "משמרות המהפכה טוענים שמוקשים פגעו בחמש מכליות במצר הורמוז; ארה״ב מכחישה שספינה כלשהי נפגעה. בפולימרקט צנח הסיכוי שהפסקת האש תחזיק עד 25 בדצמבר לכ-36%.",
+   "why": "גם טענה שלא אומתה מייקרת ביטוח ומשלוח, וזה מספיק כדי להחזיק את הנפט גבוה."
+  },
+  {
+   "text": "ממשלת אייזנקוט הושבעה ברוב של 58 מול 50. לפי ההסכמים, תקציב 2027 לא יעבור לפני חוק הגיוס, ומ-1 בינואר המדינה תתנהל בתקציב המשכי.",
+   "why": "לממשלה 145 ימים להעביר תקציב, וחוק הגיוס נעשה לשער שדרכו עובר כל שקל."
+  },
+  {
+   "text": "שגרירי האיחוד האירופי הסכימו על חבילת הסנקציות ה-22 נגד רוסיה: כ-60 בנקים, 71 ספינות בצי הצללים, והארכת הסנקציות ל-36 חודשים במקום לשנה.",
+   "why": "הארכה לשלוש שנים מצמצמת את ההזדמנויות של מדינה אחת לחסום את המשטר כולו."
+  }
+ ],
+ "polymarket": {
+  "question": "האם הפסקת האש האפקטיבית בין ארה״ב לאיראן תחזיק עד 25 בדצמבר?",
+  "statement": "שהפסקת האש בין ארה״ב לאיראן תחזיק עד 25 בדצמבר",
+  "prob": 36,
+  "change": -24,
+  "changeLabel": "ביממה",
+  "points": [
+   {
+    "l": "13.12",
+    "v": 60
+   },
+   {
+    "l": "14.12",
+    "v": 36
+   }
+  ],
+  "related": "",
+  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+  "source": "Polymarket · לפי Rio Times, 14.12 · מסחר דליל (כ-9,400 דולר ביממה) · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "xmas-truce",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "טראמפ הכריז על הפוגת חג המולד. אוקראינה לא הוזמנה לחדר",
+   "summary": "פוטין הופיע על מסך באתר הגולף של טראמפ במיאמי, הודה לו על \"תרומה חשובה לקירוב השלום\", ובאותה נשימה טען שאין בכלל פלישה רוסית לאוקראינה. דקות קודם פתח טראמפ את פסגת ה-G20 בהכרזה: רוסיה ואוקראינה הסכימו להפסקת אש מלאה ב-24 עד 26 בדצמבר ובחג המולד האורתודוקסי, ב-7 בינואר. זלנסקי תמך, אבל התלונן שלא הוזמן לפסגה; טראמפ השיב שהיא עוסקת בכלכלה ובבינה מלאכותית, לא במלחמה. מלוני ומנהיגים אירופים נוספים לחצו על פוטין להפוך את ההפוגה לקבועה ולסגת. ברקע מתוכננת גם עסקת חילופי שבויים גדולה.",
+   "why": "הפוגה של שלושה ימים לא משנה את הקו בשטח, אבל היא בוחנת מנגנון: טראמפ מתווך ישירות מול פוטין, ואירופה ואוקראינה מגיבות מבחוץ. אם ההפוגה תחזיק, הלחץ להאריך אותה יגיע לפני שקייב תקבל ערבויות. המחיר: הסדר שנולד בחדר שבו הצד המותקף לא יושב.",
+   "source": "ABC News · Kyiv Post · CBS News · Axios",
+   "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+   "sources": [
+    {
+     "name": "ABC News: בפסגת ה-G20 טראמפ מכריז על הפסקת אש לחג המולד",
+     "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+    },
+    {
+     "name": "Kyiv Post: טראמפ: \"הפסקת אש מלאה\" ב-24–26 בדצמבר",
+     "url": "https://www.kyivpost.com/post/92950"
+    },
+    {
+     "name": "CBS News: מנהיגי אירופה מאתגרים את פוטין בדוראל",
+     "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+    },
+    {
+     "name": "Axios: מאבק על תאריכי ההפוגה",
+     "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "טראמפ פותח את ה-G20 באתר הגולף שלו",
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078189/trump-kicks-off-g20-at-his-miami-doral-resort"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "ההפוגה, לפי הלוח",
+    "data": [
+     "11.12: פוטין וזלנסקי תומכים ברעיון; ויכוח על התאריכים",
+     "14.12: טראמפ מכריז בפתיחת ה-G20",
+     "24–26.12: הפסקת אש מלאה",
+     "7.1: חג המולד האורתודוקסי"
+    ],
+    "label": "התאריכים לפי טראמפ; דיווחים קודמים ציינו מועדים אחרים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1777824492915-c556bd7fdfbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Nadin Nandin / Unsplash",
+    "link": "https://unsplash.com/photos/white-building-with-a-blue-and-yellow-dome-in-snow-kLqImp4h77c"
+   }
+  },
+  {
+   "id": "afd-broadcast",
+   "section": "policy",
+   "kind": "מאחורי הקלעים",
+   "title": "הצעד הראשון של AfD בשלטון: לבטל את השידור הציבורי",
+   "summary": "יומיים בלבד אחרי שאולריך זיגמונד נעשה לראש הממשלה הימני-קיצוני הראשון של מדינה גרמנית מאז הנאצים, סיעתו בסקסוניה-אנהלט הגישה הצעה לבטל את אמנות השידור הציבורי. היעד המיידי הוא MDR, השדר האזורי שמשרת גם את סקסוניה ואת תורינגיה. אלא שהאמנות נחתמו בין כל המדינות, וביטול ייכנס לתוקף רק בסוף 2028 או 2029. ל-AfD יש 39 מתוך 83 מושבים, ולכן היא זקוקה לקולות ממפלגות אחרות. וגם אז החוקה הגרמנית מחייבת לקיים שידור ציבורי, כך שהממשלה תיאלץ להקים חלופה.",
+   "why": "זה המבחן הראשון של שאלה שאירופה עוד לא פתרה: מה עושה ימין קיצוני כשהוא מגיע לשלטון ונתקל במנגנונים, לא רק ביריבים. ההגנה על התקשורת הגרמנית לא נשענת על פוליטיקאים אלא על אמנות בין-מדינתיות ועל החוקה. אם החומות האלה יחזיקו, הן יהיו מודל; אם לא, הן יהיו תקדים.",
+   "source": "Brussels Times · ZDF · Berliner Kurier",
+   "url": "https://www.brusselstimes.com/2444781/germany-afd-launches-process-to-end-public-broadcasting-contracts-in-saxony-anhalt",
+   "sources": [
+    {
+     "name": "Brussels Times: AfD פותחת בהליך לביטול חוזי השידור",
+     "url": "https://www.brusselstimes.com/2444781/germany-afd-launches-process-to-end-public-broadcasting-contracts-in-saxony-anhalt"
+    },
+    {
+     "name": "ZDF: איך AfD יכולה לשנות את עולם התקשורת",
+     "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertrag-rechtliche-vorgaben-sachsen-anhalt-mdr-100.html"
+    },
+    {
+     "name": "Berliner Kurier: השדר מזהיר",
+     "url": "https://www.berliner-kurier.de/panorama/afd-mdr-staatsvertrag-rundfunk-li.10323372"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "למה AfD לא תוכל לקיים את הבטחות השידור שלה",
+     "source": "LTO",
+     "url": "https://www.lto.de/recht/hintergruende/h/machtuebernahme-afd-sachsen-anhalt-rundfunk-kuerzungen"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "המושבים בפרלמנט של סקסוניה-אנהלט",
+    "data": [
+     {
+      "l": "AfD",
+      "v": 39
+     },
+     {
+      "l": "כל השאר",
+      "v": 44
+     }
+    ],
+    "label": "לביטול האמנות נדרש רוב: ל-AfD חסרים 3 קולות לפחות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1651465531201-7e430660fd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Brad Weaver / Unsplash",
+    "link": "https://unsplash.com/photos/a-room-with-a-camera-and-equipment-qhamVJdrkRs"
+   }
+  },
+  {
+   "id": "generation-maybe",
+   "section": "policy",
+   "kind": "חברה ודמוגרפיה",
+   "title": "בבריטניה, חמישית מהזוגות בלי ילדים. ספר שואל למה",
+   "summary": "אחד מכל חמישה זוגות בבריטניה אין לו ילדים, וכמעט מחצית מהמשפחות עוצרות בילד אחד. קמילה קוונדיש, בעלת טור כלכלי ויועצת מדיניות לשעבר, יצאה לראיין את מי שעומדים מאחורי המספרים. היא פגשה נשים בשנות השלושים שמגדלות לבד, גברים שהחמיצו, וקהילות שעדיין מביאות ילדים בניגוד למגמה. התובנה הבולטת בספר, \"Generation Maybe\", היא הדבקה חברתית: ההחלטה להביא ילד נשענת על מה שעושים החברים. האקונומיסט הכניס את הספר לרשימת ספרי השנה, וכלכלנית נובל קלאודיה גולדין שיבחה אותו.",
+   "why": "אם פריון הוא עניין של חיקוי, מענקי לידה לא יספיקו כדי להפוך את המגמה, ושווה להסתכל על נורמות ודיור. ישראל היא החריגה הבולטת בעולם המפותח, וזה נכס כלכלי שמחייב השקעה בתשתיות ובחינוך. ובעולם שמזדקן, מי שמביא ילדים מממן את הפנסיה של מי שלא.",
+   "source": "Penguin · The Economist",
+   "url": "https://www.penguin.co.uk/discover/articles/extract-generation-maybe-by-camilla-cavendish",
+   "sources": [
+    {
+     "name": "Penguin: קטע מתוך Generation Maybe",
+     "url": "https://www.penguin.co.uk/discover/articles/extract-generation-maybe-by-camilla-cavendish"
+    },
+    {
+     "name": "רשימת ספרי השנה של האקונומיסט, 2026",
+     "url": "https://www.yearendlists.com/2026/economist-the-best-books-of-2026"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "פאניקת ההתרוקנות: ביקורת על \"After the Spike\"",
+     "source": "Foreign Affairs",
+     "url": "https://www.foreignaffairs.com/reviews/depopulation-panic-jennifer-sciubba"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "משפחות עם ילדים בבריטניה, לפי הספר",
+    "data": [
+     {
+      "l": "ילד אחד",
+      "v": 48
+     },
+     {
+      "l": "שניים ומעלה",
+      "v": 52
+     }
+    ],
+    "label": "\"כמעט מחצית\" לפי הספר; החלוקה המדויקת משוערת"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1436915947297-3a94186c8133?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Aaron Burden / Unsplash",
+    "link": "https://unsplash.com/photos/selective-focus-shot-of-outdoor-swing-ob6O_xd67O0"
+   }
+  },
+  {
+   "id": "dog-breeds",
+   "section": "ideas",
+   "kind": "מדע",
+   "spicy": true,
+   "title": "התחש של היום נולד בימי הביניים, לא ברומא",
+   "summary": "כלב שחי בגרמניה במאה ה-16 כבר נשא את הגרסה הגנטית שמעניקה לתחש את רגליו הקצרות. כך עולה ממחקר חדש ב-Nature, שריצף 51 גנומים של כלבים קדומים מספרד, גרמניה והונגריה, מלפני 5,800 עד 127 שנה. לפני כ-4,000 שנה כלבי אירופה היו אוכלוסייה אחת, הומוגנית מבחינה גנטית. הכלבים של רומא היו מגוונים מאוד בגודלם, אבל אין להם קשר גנטי ברור לגזעים של היום. רק אחרי שנת 1200 מופיעים כלבים שדומים לגזעים מודרניים: שישה מתוך עשרה.",
+   "why": "הסיפור המקובל אומר שגזעי הכלבים הם המצאה ויקטוריאנית או ירושה רומית. הגנטיקה מצביעה על אמצע: הכלכלה של ימי הביניים, עם אחוזות, ציד ומלאכות, עיצבה את הכלבים שלנו. זו תזכורת שמוסדות כלכליים משנים גם את הביולוגיה סביבם.",
+   "source": "Nature · Archaeology · Michigan Medicine",
+   "url": "https://archaeology.org/news/2026/12/11/genome-study-examines-roots-of-europes-modern-dog-breeds/",
+   "sources": [
+    {
+     "name": "Archaeology: מחקר גנום בוחן את שורשי גזעי הכלבים באירופה",
+     "url": "https://archaeology.org/news/2026/12/11/genome-study-examines-roots-of-europes-modern-dog-breeds/"
+    },
+    {
+     "name": "Michigan Medicine: הגזעים הפופולריים נוצרו לפני כאלף שנה",
+     "url": "https://www.michiganmedicine.org/health-lab/popular-modern-dog-breeds-emerged-europe-around-1000-years-ago"
+    },
+    {
+     "name": "ScienceAlert: שורשי הגזעים בימי הביניים",
+     "url": "https://www.sciencealert.com/the-roots-of-modern-dog-breeds-go-back-to-the-middle-ages-study-finds"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "רבים מגזעי הכלבים שורשיהם בימי הביניים",
+     "source": "Archaeology Magazine",
+     "url": "https://archaeologymag.com/2026/12/many-dog-breeds-have-roots-in-the-middle-ages/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מאיפה בא הכלב שלך",
+    "data": [
+     "לפני 4,000 שנה: אוכלוסייה אחידה באירופה",
+     "רומא: מגוון בגדלים, בלי קשר לגזעים של היום",
+     "אחרי 1200: שישה מעשרה כלבים דומים לגזעים מודרניים",
+     "המאה ה-16: גרסת הרגליים הקצרות של התחש"
+    ],
+    "label": "לפי ריצוף 51 גנומים קדומים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1763672060269-80a958aa3bdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Anna Spoljar / Unsplash",
+    "link": "https://unsplash.com/photos/a-black-and-tan-dachshund-with-a-white-chest-O6Y39bIEHrM"
+   }
+  },
+  {
+   "id": "visa-v",
+   "section": "design",
+   "kind": "מיתוג",
+   "title": "ויזה פירקה את הלוגו שלה, ונשארה עם אות אחת",
+   "summary": "ה-V של ויזה יצאה לדרך עצמאית. המותג, שנראה כמעט זהה מאז 2021, קיבל סמל מקוצר: האות הראשונה, עם \"קצה הכנף\" המוכר של הלוגו. את הרענון עשה הצוות הפנימי של ויזה עם הסטודיו Base Design בניו יורק. לצד הסמל נוצר גופן חדש, Visa Sans, עם בית היציקה Displaay, וגרפיקה גושית שמכוונת לקהל צעיר. הלוגו המלא, הכחול והצהוב נשארו כמו שהיו. Creative Review דירג את הפרויקט במקום השמיני ברשימת המיתוגים הטובים של 2026.",
+   "why": "המותגים הגדולים מתכווצים לאות אחת כי הם חיים היום באייקון קטן במסך, בארנק הדיגיטלי ובשעון. ויזה כמעט לא נראית לצרכן, היא שכבה מתחת לבנק ולאפליקציה. סמל עצמאי הוא ניסיון להישאר גלויה בעולם שבו התשלום נעלם.",
+   "source": "Creative Bloq · Design Compass · It's Nice That",
+   "url": "https://creativebloq.com/news/visas-unpretentious-brand-refresh-nails-simple-design",
+   "sources": [
+    {
+     "name": "Creative Bloq: הרענון הצנוע של ויזה",
+     "url": "https://creativebloq.com/news/visas-unpretentious-brand-refresh-nails-simple-design"
+    },
+    {
+     "name": "Design Compass: ויזה הופכת את ה-V לסמל עצמאי",
+     "url": "https://designcompass.org/en/2026/12/01/visa-brand-identity-refresh-base-design/"
+    },
+    {
+     "name": "It's Nice That: Base Design וויזה",
+     "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מה באמת השתנה במיתוג של ויזה",
+     "source": "Creative Boom",
+     "url": "https://creativeboom.com/news/visa-has-a-new-look-by-base-design-so-whats-actually-changed"
+    }
+   ],
+   "viz": {
+    "type": "swatch",
+    "caption": "הצבעים שנשארו",
+    "data": [
+     "#1A1F71",
+     "#F7B600",
+     "#FFFFFF"
+    ],
+    "label": "הכחול והצהוב של ויזה; לפלטה נוספו צבעים חדשים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1688149013444-da644d290749?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "CardMapr.nl / Unsplash",
+    "link": "https://unsplash.com/photos/a-person-is-holding-a-blue-credit-card-0hs_mYB9KRc"
+   }
+  },
+  {
+   "id": "tea-capitalism",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "התה הסיני מוכיח: הקפיטליזם לא נולד רק במפעלי אנגליה",
+   "summary": "באמצע המאה ה-19 יצוא התה מסין לבריטניה הגיע לשיא בכמות ובמחיר. עד 1889 עקפו אותו מטעי אסאם, שהבריטים הקימו במטרה מוצהרת לנשל את סין. ההיסטוריון אנדרו ליו טוען באסיי ב-Aeon שזה בדיוק המקום להבין קפיטליזם. הסוחרים הסינים לחצו על המגדלים, תמחרו זמן עבודה ונאבקו בתחרות עולמית, בלי מכונות ובלי פרולטריון חופשי. מכאן טענתו: מי שמגדיר קפיטליזם לפי מפעל ממוכן ועובד שכיר מחמיץ את רוב ההיסטוריה שלו. הטענה הנגדית החזקה: אם כל שוק תחרותי הוא קפיטליזם, המושג מאבד את כוחו להסביר; ומבקרים מעירים שליו לא מסביר איך עבודה כפויה ועבודה חופשית משתלבות במודל.",
+   "why": "הוויכוח אינו אקדמי. אם הקפיטליזם צמח גם בסין, העלייה הסינית היא חזרה ולא חיקוי, וזה משנה את האופן שבו המערב קורא את התחרות איתה. ומאסאם יש לקח לעכשיו: מעצמה שמגדלת חלופה לספק שלה יכולה למחוק תעשייה בתוך דור.",
+   "source": "Aeon",
+   "url": "https://aeon.co/essays/the-china-tea-trade-was-a-paradox-of-global-capitalism",
+   "sources": [
+    {
+     "name": "Aeon: סחר התה הסיני כפרדוקס של הקפיטליזם העולמי",
+     "url": "https://aeon.co/essays/the-china-tea-trade-was-a-paradox-of-global-capitalism"
+    },
+    {
+     "name": "Jacobin: ביקורת על Tea War",
+     "url": "https://jacobin.com/2021/01/tea-war-book-review-capitalism-china-india"
+    },
+    {
+     "name": "Yale University Press: Tea War",
+     "url": "https://yalebooks.yale.edu/9780300243734/tea-war"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "צריך לחשוב מחדש על הקפיטליזם העולמי כדי לראות את אסיה",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי הגדרות לקפיטליזם",
+    "a": {
+     "t": "מפעל ושכר",
+     "s": "מכונות ועובדים חופשיים, אנגליה של המאה ה-19"
+    },
+    "op": "מול",
+    "b": {
+     "t": "שוק ותחרות",
+     "s": "סוחרי התה הסינים, בלי מכונות"
+    },
+    "label": "ליו טוען לשנייה; מבקריו חוששים שהיא רחבה מדי"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1743402814792-ee8f4fcd0aa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "一只猫的橘 / Unsplash",
+    "link": "https://unsplash.com/photos/a-person-works-amidst-a-verdant-tea-plantation-Mw1bnPE4MI0"
+   }
+  },
+  {
+   "id": "mallaby-prize",
+   "section": "culture",
+   "kind": "ספרים",
+   "title": "פעם שלישית ברציפות: ספר על בינה מלאכותית זוכה בפרס הפייננשל טיימס",
+   "summary": "סבסטיאן מלבי עלה לבמה בטייט מודרן בלונדון ונעשה לסופר הראשון שזוכה פעמיים בפרס ספר העסקים של השנה של הפייננשל טיימס. בפעם הראשונה, ב-2016, זכה על הביוגרפיה של אלן גרינספן. הפעם זכה על \"The Infinity Machine\", סיפורו של דמיס הסביס, מייסד דיפמיינד, והמרוץ שלו לבינת-על. העורכת רולה חלף, יושבת ראש השופטים, הגדירה את הספר תיאור כתוב ומתוחקר היטב של אחד החלוצים המשפיעים בתחום. זו השנה השלישית ברציפות שספר על בינה מלאכותית זוכה בפרס, שגובהו 30 אלף ליש״ט.",
+   "why": "פרס ספר העסקים הוא מדד לשאלה מה אנשי הכסף חושבים שחשוב להבין. שלוש שנים של AI אומרות שהשאלה עברה מ\"איך מנהלים חברה\" ל\"מי בונה את הטכנולוגיה שתנהל אותה\". המעבר מביוגרפיה של בנקאי מרכזי לביוגרפיה של מדען מסמן גם היכן יושב הכוח הכלכלי.",
+   "source": "Financial Times · CFR · Talking Biz News",
+   "url": "https://www.cfr.org/articles/sebastian-mallaby-wins-the-financial-times-business-book-of-the-year-for-a-second-time",
+   "sources": [
+    {
+     "name": "CFR: מלבי זוכה בפרס ספר העסקים של ה-FT בפעם השנייה",
+     "url": "https://www.cfr.org/articles/sebastian-mallaby-wins-the-financial-times-business-book-of-the-year-for-a-second-time"
+    },
+    {
+     "name": "Talking Biz News: הזוכה הראשון פעמיים",
+     "url": "https://talkingbiznews.com/media-news/mallaby-becomes-first-two-time-winner-of-ft-business-book-of-the-year/"
+    },
+    {
+     "name": "FourWeekMBA: ספר AI שלישי ברציפות",
+     "url": "https://fourweekmba.com/ai-deepmind-book-wins-ft-prize-third-ai-winner-in-a-row/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ספרי העסקים הטובים של 2026",
+     "source": "Five Books",
+     "url": "https://fivebooks.com/best-books/the-best-business-books-of-2026-the-financial-times-business-book-of-the-year-award-andrew-hill/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "פרס ספר העסקים של ה-FT",
+    "value": "3",
+    "label": "שנים ברציפות שספר על בינה מלאכותית זוכה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1723688958678-6c471759df97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "HorseRat / Unsplash",
+    "link": "https://unsplash.com/photos/a-board-game-set-up-in-a-dark-room-vJzRc2dkcSM"
+   }
+  },
+  {
+   "id": "nba-europe",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "ה-NBA מגייס 10 מיליארד אירו לאולמות, והיורוליג נשאר בחוץ",
+   "summary": "הערב מכבי תל אביב מארחת את ז׳לגיריס ביורוליג, ובמקביל ה-NBA בונה לה מתחרה. הליגה האמריקאית הודיעה על תוכנית של לפחות 10 מיליארד אירו לבנייה ולשיפוץ של אולמות באירופה. לצידה עומדות קרנות ההשקעה הגדולות: אפולו, בלקסטון, ארס, ארקטוס, HPS וג׳יי.פי מורגן. הליגה החדשה, בשיתוף פיב״א, אמורה לצאת לדרך בסתיו 2027, ואדם סילבר מדבר על טורניר מקדים כבר בעונה הבאה. היורוליג דחתה הצעה לשתף פעולה ומתכננת להתרחב ל-24 קבוצות.",
+   "why": "מי ששולט באולמות שולט בהכנסות מכרטיסים, מחסויות ומשידורים, ולכן הקרב יוכרע בנדל״ן ולא על הפרקט. לקבוצות ישראליות זו דילמה: ליגה אמריקאית עשירה עם מושבים מוגבלים, או יורוליג מוכרת שעלולה להיחלש. כסף פרטי גדול נכנס לכדורסל האירופי, והוא ידרוש תשואה.",
+   "source": "Inside Sport · AP · Bleacher Report",
+   "url": "https://insidersport.com/2026/11/26/nba-europe-arena-investment-league-lau/",
+   "sources": [
+    {
+     "name": "Inside Sport: ה-NBA משקיע 10 מיליארד אירו באולמות",
+     "url": "https://insidersport.com/2026/11/26/nba-europe-arena-investment-league-lau/"
+    },
+    {
+     "name": "Yahoo Sports (AP): יוזמת אולמות של 11 מיליארד דולר",
+     "url": "https://sports.yahoo.com/sports-business/articles/league-planning-stages-nba-announces-134840523.html"
+    },
+    {
+     "name": "Bleacher Report: ה-NBA ופיב״א מקדמים ליגה אירופית",
+     "url": "https://bleacherreport.com/articles/25537559-nba-announces-11b-arena-initiative-amid-push-european-league-fiba"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ה-NBA ופיב״א מתקדמים לליגה מקצוענית באירופה",
+     "source": "NBA.com",
+     "url": "https://www.nba.com/news/nba-fiba-move-forward-on-exploration-of-new-professional-mens-basketball-league-in-europe"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "חלוקת הבעלות המוצעת בליגה",
+    "data": [
+     {
+      "l": "ה-NBA ופיב״א",
+      "v": 52
+     },
+     {
+      "l": "הקבוצות",
+      "v": 48
+     }
+    ],
+    "label": "לפי ההצעה שדווחה ב-Inside Sport"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1693517413656-d3445182b2e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Zach Rowlandson / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-crowd-of-people-in-a-stadium-Y2MO0WLJEp8"
+   }
+  },
+  {
+   "id": "ai-psak",
+   "section": "jewish",
+   "kind": "יהדות וטכנולוגיה",
+   "title": "הרב נעזר בבינה המלאכותית, אבל לא ייתן לה לפסוק",
+   "summary": "הרב אהרל׳ה הראל משתמש בבינה מלאכותית לעיתים קרובות, וזו בדיוק הסיבה שהוא מזהיר ממנה. בשיעור בסדרת השו״ת שלו קבע שאין לסמוך עליה בפסיקת הלכה, לפחות לא במצבה הנוכחי. הוא דן בשני מאמרים בכתב העת התורני \"תחומין\" שבחנו אם מכונה יכולה לשמש פוסק. שני הכותבים הגיעו לאותה מסקנה: לא עכשיו. המכונה יודעת לצטט מקורות, אבל פסיקה דורשת שיקול דעת, אחריות והכרת השואל.",
+   "why": "השאלה של עולם הישיבות היא השאלה של כל מקצוע: מה נשאר לאדם כשהמכונה יודעת את החומר. ההלכה מציעה תשובה מעניינת, סמכות שנשענת על אחריות אישית ולא רק על ידע. בתי משפט, רופאים ורואי חשבון יתמודדו בקרוב עם אותה דילמה.",
+   "source": "ערוץ 7",
+   "url": "https://www.inn.co.il/news/712271",
+   "sources": [
+    {
+     "name": "ערוץ 7: הבינה המלאכותית יודעת הלכה, אבל האם היא יכולה לפסוק?",
+     "url": "https://www.inn.co.il/news/712271"
+    },
+    {
+     "name": "כיפה: AI פוסק הלכה",
+     "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1201579-0/"
+    }
+   ],
+   "score": {
+    "total": 12,
+    "rel": 1,
+    "cor": 1,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הרב יעקב אריאל: בינה מלאכותית לא יכולה לפסוק הלכה",
+     "source": "ערוץ 7",
+     "url": "https://www.inn.co.il/news/589800"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה המכונה יודעת, ומה לא",
+    "a": {
+     "t": "ידע",
+     "s": "מקורות, ציטוטים, תקדימים"
+    },
+    "op": "מול",
+    "b": {
+     "t": "פסיקה",
+     "s": "שיקול דעת, אחריות, הכרת השואל"
+    },
+    "label": "לפי השיעור ושני המאמרים ב\"תחומין\""
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1580501170888-80668882ca0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Taylor Flowe / Unsplash",
+    "link": "https://unsplash.com/photos/white-and-brown-wooden-table-aXeVH4FcS1k"
+   }
+  },
+  {
+   "id": "hybrid-teams",
+   "section": "mgmt",
+   "kind": "ניהול ועבודה",
+   "title": "צוות של מכונות מתחיל מבריק ונעשה אחיד. בני אדם מצילים אותו",
+   "summary": "תנו לקבוצה של מודלי שפה להמשיך סיפורים זה של זה, והיא תפתח בגאונות ותגמור בשעמום. זה מה שמצאו חוקרים בהובלת קורנל, בניסוי עם 879 משתתפים שפורסם ב-PNAS ב-8 בדצמבר. הם השוו שלוש \"חברות\": בני אדם בלבד, סוכני GPT-4 בלבד, ותערובת. רשתות המכונות פתחו ביצירתיות גבוהה, אבל הגיוון שלהן קרס עם הזמן. בקבוצות המעורבות ה-AI תרם את הברק, ובני האדם שמרו על רצף העלילה ועל מגוון הרעיונות.",
+   "why": "ארגונים שמחליפים צוותים בסוכנים עלולים לקבל תוצר מרשים שכולו נשמע אותו דבר. הערך של העובד האנושי עובר מ\"לייצר\" ל\"לגוון\". למנהלים זו הוראה מעשית: לא לבנות שרשראות של מכונות בלי בני אדם באמצע.",
+   "source": "Cornell Chronicle · Goldsmiths · PNAS",
+   "url": "https://news.cornell.edu/node/334034",
+   "sources": [
+    {
+     "name": "Cornell Chronicle: צוותים של בני אדם ו-AI משלבים את הטוב משניהם",
+     "url": "https://news.cornell.edu/node/334034"
+    },
+    {
+     "name": "Goldsmiths: חברות היברידיות משפרות יצירתיות",
+     "url": "https://gold.ac.uk/news/2026/hybrid-ai-human-societies-could-improve-creativity"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הדינמיקה של יצירתיות קולקטיבית בחברות היברידיות (טיוטה)",
+     "source": "arXiv",
+     "url": "https://arxiv.org/html/2502.17962v3"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה כל צד מביא לשולחן",
+    "a": {
+     "t": "AI",
+     "s": "ברק ויצירתיות, אבל גיוון שקורס"
+    },
+    "op": "+",
+    "b": {
+     "t": "בני אדם",
+     "s": "רצף עלילה וגיוון רעיונות"
+    },
+    "label": "879 משתתפים, ניסוי של קורנל ב-PNAS"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1586936893354-362ad6ae47ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "UX Indonesia / Unsplash",
+    "link": "https://unsplash.com/photos/team-collaborating-with-sticky-notes-w00FkE6e8zE"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "השלמת מחזור 14: נאנא אנטווי הכריע לבית״ר, הפועל ת״א שיחקה בעשרה מהדקה ה-33; באר שבע עלתה למקום השני",
+   "games": [
+    {
+     "home": "בית\"ר ירושלים",
+     "away": "הפועל תל אביב",
+     "hs": 1,
+     "as": 0,
+     "date": "14.12"
+    },
+    {
+     "home": "הפועל חיפה",
+     "away": "הפועל באר שבע",
+     "hs": 1,
+     "as": 3,
+     "date": "14.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "ליל שני–שלישי; סדריק קאוורד קלע 44, שיא קריירה, מול 40 של סטף קרי",
+   "games": [
+    {
+     "home": "ממפיס",
+     "away": "גולדן סטייט",
+     "hs": 135,
+     "as": 129,
+     "date": "15.12"
+    },
+    {
+     "home": "יוסטון",
+     "away": "ניו יורק",
+     "hs": 107,
+     "as": 113,
+     "date": "15.12"
+    },
+    {
+     "home": "דאלאס",
+     "away": "מילווקי",
+     "hs": 119,
+     "as": 104,
+     "date": "15.12"
+    },
+    {
+     "home": "דטרויט",
+     "away": "ברוקלין",
+     "hs": 106,
+     "as": 108,
+     "date": "15.12"
+    },
+    {
+     "home": "בוסטון",
+     "away": "וושינגטון",
+     "hs": 134,
+     "as": 103,
+     "date": "15.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "15.12 06:00",
+ "watchToday": [
+  {
+   "time": "19:00",
+   "comp": "יורוליג",
+   "match": "מכבי תל אביב – ז׳לגיריס",
+   "channel": "ספורט 5",
+   "why": "מחזור 17, בבית מול יריבה ותיקה"
+  },
+  {
+   "time": "21:15",
+   "comp": "יורוליג",
+   "match": "הפועל תל אביב – פנרבחצ׳ה",
+   "channel": "ערוץ לא אומת",
+   "why": "מול האלופה הטורקית; שעה לא אומתה סופית"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "note": "עודכנה לפי משחקי 14.12 · סדר המקומות 2–5 לפי טבלת ערוץ הספורט; ההפרשים חושבו מהמהדורה הקודמת",
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "14",
+      "+9",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "14",
+      "+16",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "14",
+      "+4",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי נתניה",
+     "vals": [
+      "14",
+      "+10",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "14",
+      "+1",
+      "19"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "14",
+      "-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "14",
+      "-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "14",
+      "-10",
+      "11"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "14",
+      "-16",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה",
+     "vals": [
+      "14",
+      "-5",
+      "9"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "14",
+      "-11",
+      "9"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "14",
+      "-14",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי חמשת משחקי 13.12 · המאזנים הבסיסיים מהמהדורות הקודמות, חלקם לא אומתו מול הטבלה הרשמית · בשוויון הסדר משוער · נכון ל-14.12 בבוקר",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "15",
+      "10-4-1",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "15",
+      "8-4-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "15",
+      "8-3-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "15",
+      "7-5-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ברנטפורד",
+     "vals": [
+      "15",
+      "6-7-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "צ'לסי",
+     "vals": [
+      "15",
+      "7-2-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בורנמות'",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "15",
+      "6-4-5",
+      "22"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אסטון וילה",
+     "vals": [
+      "15",
+      "5-7-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "לידס",
+     "vals": [
+      "14",
+      "5-6-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "15",
+      "4-6-5",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "14",
+      "3-5-6",
+      "14"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "איפסוויץ'",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "קובנטרי",
+     "vals": [
+      "13",
+      "4-0-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "14",
+      "3-1-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "14",
+      "1-5-8",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי ארבעה משחקי 13.12 · המאזנים הבסיסיים מהמהדורות הקודמות, חלקם לא אומתו · בשוויון הסדר משוער · נכון ל-14.12 בבוקר",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "17",
+      "16-0-1",
+      "48"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "17",
+      "13-1-3",
+      "40"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "17",
+      "11-2-4",
+      "35"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "16",
+      "8-1-7",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "16",
+      "7-3-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "15",
+      "5-6-4",
+      "21"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אלאבס",
+     "vals": [
+      "16",
+      "5-6-5",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "16",
+      "5-4-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "16",
+      "4-5-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "15",
+      "3-7-5",
+      "16"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "14",
+      "4-3-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "16",
+      "3-4-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "16",
+      "0-5-11",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "NBA · מזרח · עודכן לפי משחקי הלילה שאותרו, ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "בוסטון",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "9"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "11",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "13",
+      "11"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "13"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "9",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "NBA · מערב · עודכן לפי משחקי הלילה שאותרו, ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "19",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "13",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "12",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
