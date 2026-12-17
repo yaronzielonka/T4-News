@@ -1,0 +1,1571 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T04:56:27Z",
+ "no": 39,
+ "title": "אנבידיה נותנת לאמזון שנה לשלם, והסיכון עובר אליה",
+ "art": {
+  "style": "story",
+  "motif": "ai"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Taylor Vick / Unsplash",
+  "link": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+ },
+ "singles": [
+  {
+   "text": "העסקים ביפן אופטימיים כמו שלא היו מאז 1991: מדד הטנקאן של היצרנים הגדולים עלה ל-27+, הרבעון השביעי ברציפות של שיפור. בנק יפן מחליט מחר, וצפוי להעלות ל-1.5%.",
+   "why": "אם יפן ממשיכה להעלות, הכסף הזול שמימן השקעות בכל העולם במשך עשורים מתייקר."
+  },
+  {
+   "text": "ה-S&P 500 ירד ביום שלישי ב-1.46%, ל-6,899 נקודות, על רקע חשש מהעלאות ריבית של הפד ומהמימון של השקעות ה-AI. התשואה על אג״ח ל-10 שנים: 4.835%.",
+   "why": "השוק מתחיל לחבר בין אשראי מהספקים, כמו של אנבידיה, לבין ריבית גבוהה לאורך זמן."
+  },
+  {
+   "text": "לראשונה תחת הממשלה החדשה נעצר עריק חרדי. השר גולדקנופף מיהדות התורה אמר שמפלגתו הצטרפה לקואליציה \"בדיוק\" כדי למנוע מעצרים כאלה.",
+   "why": "חוק הגיוס הוא התנאי לתקציב 2027, וכל מעצר כזה בודק את הקואליציה מחדש."
+  },
+  {
+   "text": "בפולימרקט ירד הסיכוי להפסקת אש בין רוסיה לאוקראינה עד סוף השנה ל-5%, במסחר של 5.2 מיליון דולר. השוק לא סופר הפוגה לחג המולד כהפסקת אש.",
+   "why": "הפוגה בחגים איננה הסכם; השוק מתמחר מלחמה שנכנסת לשנה החמישית."
+  }
+ ],
+ "polymarket": {
+  "question": "האם בנק אנגליה יעלה היום את הריבית ב-0.25%?",
+  "statement": "שבנק אנגליה יעלה היום את הריבית",
+  "prob": 78,
+  "change": -2,
+  "changeLabel": "בשבוע",
+  "points": [
+   {
+    "l": "תחילת דצמבר",
+    "v": 96
+   },
+   {
+    "l": "10.12",
+    "v": 80
+   },
+   {
+    "l": "16.12",
+    "v": 78
+   }
+  ],
+  "related": "ecb-hike-de-cos",
+  "url": "https://polymarket.com/event/bank-of-england-decision-in-december-2026",
+  "source": "Polymarket · לפי CryptoSlate ו-COINOTAG, 16.12 · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "nvidia-amazon-credit",
+   "section": "ai",
+   "kind": "מאחורי הקלעים",
+   "title": "אנבידיה נותנת לאמזון שנה שלמה לשלם על השבבים",
+   "summary": "שנה פחות יום: זה הזמן שקיבלה אמזון מאנבידיה כדי לשלם על שבבי בינה מלאכותית בשווי עשרות מיליארדי דולרים, לפי הפייננשל טיימס. מטא קיבלה 90 יום. בדרך כלל אנבידיה גובה זמן קצר אחרי המשלוח. החובות של הלקוחות לאנבידיה הוכפלו בין סוף ינואר לסוף אוקטובר, וזמן הגבייה הממוצע התארך מ-51 ל-64 ימים. בדוחות שלה הוסיפה החברה סעיף חדש: היא נתנה, ואולי תיתן שוב, תנאי תשלום של 90 יום עד שנה ללקוחות גדולים.",
+   "why": "כשהספק מממן את הלקוח, קשה לדעת כמה מהביקוש אמיתי וכמה נקנה באשראי. והטרייד-אוף של אנבידיה: היא שומרת על לקוחות שבונים בעצמם שבבים מתחרים, כמו טריניום של אמזון, במחיר סיכון אשראי שעובר למאזן שלה.",
+   "source": "Financial Times · The Next Web · CoinDesk",
+   "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
+   "sources": [
+    {
+     "name": "The Next Web: לפי ה-FT, אנבידיה נותנת לאמזון עד שנה לשלם",
+     "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms"
+    },
+    {
+     "name": "CoinDesk: אמזון קיבלה כמעט שנה, והמניה בשפל",
+     "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
+    },
+    {
+     "name": "Yahoo Finance: השעון מתקתק, 364 יום לתשלום",
+     "url": "https://finance.yahoo.com/technology/ai/articles/clock-ticking-amazon-364-days-195224298.html"
+    }
+   ],
+   "score": {
+    "total": 23,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "קנה עכשיו, שלם אחר כך: מה זה אומר על וול סטריט",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-just-introduced-buy-now-164109138.html"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "כמה ימים יש ללקוח לשלם",
+    "unit": "ימים",
+    "data": [
+     {
+      "l": "אמזון",
+      "v": 364
+     },
+     {
+      "l": "מטא",
+      "v": 90
+     },
+     {
+      "l": "ממוצע, אוקטובר",
+      "v": 64
+     },
+     {
+      "l": "ממוצע, ינואר",
+      "v": 51
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Taylor Vick / Unsplash",
+    "link": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+   }
+  },
+  {
+   "id": "ecb-hike-de-cos",
+   "section": "economy",
+   "kind": "כסף וריבית",
+   "title": "אירופה מעלה היום ריבית, יום אחרי שבחרה נגיד חדש",
+   "summary": "73 מתוך 73 כלכלנים שסקרה רויטרס צופים שהבנק המרכזי האירופי יעלה היום את ריבית הפיקדונות ל-2.75%. שעה ורבע לפניו יחליט בנק אנגליה, ושם התמונה פחות ברורה: אחרי נתון אינפלציה רך מהצפוי, השווקים מתמחרים כ-74% להעלאה ל-4.25%. אתמול אישרו מנהיגי האיחוד את פבלו הרננדס דה קוס, ראש הבנק להסדרים בינלאומיים ונגיד בנק ספרד לשעבר, כמחליפה של כריסטין לגארד ב-8 בפברואר. לגארד הקדימה את פרישתה, ולפי הדיווחים זה מאפשר לסגור את המינוי לפני הבחירות בצרפת ב-2027. מחר מחליט בנק יפן, וגם שם צפויה העלאה, ל-1.5%.",
+   "why": "העולם העשיר עדיין מעלה ריבית, אף שהנפט בשפל של ארבעה חודשים והפעילות באירופה נחלשת. הסיכון הוא להדק בדיוק כשהמשק מאט, ולכן ב-ING כבר מעריכים שזו ההעלאה האחרונה. מבחינתנו: הריבית העולמית לא יורדת בקרוב, וגם לבנק ישראל יהיה קשה להוריד.",
+   "source": "CNBC · Axios · Morningstar",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "sources": [
+    {
+     "name": "CNBC: בנק אנגליה והבנק המרכזי האירופי צפויים להעלות ביום חמישי",
+     "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+    },
+    {
+     "name": "Axios: הרננדס דה קוס ייכנס לנעליה של לגארד",
+     "url": "https://www.axios.com/2026/12/16/ecb-president-hernandez-de-cos-lagarde"
+    },
+    {
+     "name": "Morningstar: מה לצפות מהחלטת 17 בדצמבר",
+     "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 1
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "שלושה מבחנים שמחכים לנגיד החדש מהיום הראשון",
+     "source": "investingLive",
+     "url": "https://investinglive.com/central-banks/ecb-picks-spain-s-hernandez-de-cos-as-president-with-3-tests-waiting-from-day-one/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הריבית אחרי ההעלאות הצפויות השבוע",
+    "unit": "%",
+    "data": [
+     {
+      "l": "בנק אנגליה",
+      "v": 4.25
+     },
+     {
+      "l": "הבנק המרכזי האירופי",
+      "v": 2.75
+     },
+     {
+      "l": "בנק יפן",
+      "v": 1.5
+     }
+    ],
+    "label": "צפי שוק, לפני ההחלטות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1593047385982-6779953820b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Tabrez Syed / Unsplash",
+    "link": "https://unsplash.com/photos/yellow-red-and-blue-lighted-building-PDnv0eG5yOA"
+   }
+  },
+  {
+   "id": "settlements-eisenkot",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "3,104 דירות בהתנחלויות אושרו, ואייזנקוט בחר לא לעצור",
+   "summary": "את ההחלטה לא קיבלה הממשלה. ועדה במשרד הביטחון, הגוף שנותן את האישור לבנייה בהתנחלויות, אישרה סופית 938 דירות וקידמה תכניות ל-2,090 נוספות. לפי שלום עכשיו, שרויטרס מצטטת, קודמו בסך הכול 3,104 יחידות דיור. זו הפעם הראשונה מאז שהושבעה ממשלת אייזנקוט. בשלום עכשיו טוענים שראש הממשלה ושר הביטחון ליברמן ידעו על הישיבה, ובחרו לא לבטל אותה. ובשבוע הבא עשויה ועדת תכנון לאשר עוד 1,100 דירות במזרח ירושלים, לפי עיר עמים.",
+   "why": "הממשלה נשענת גם על תומכי ההתנחלויות וגם על מפלגות שמתנגדות להן. כאן מתברר מי מחזיק בהגה: המנגנון ממשיך בקצב שנקבע מראש, ושינוי מדיניות דורש החלטה פעילה לעצור. בוושינגטון ובאירופה יקראו את זה כמבחן הראשון.",
+   "source": "Times of Israel · Arab News",
+   "url": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government",
+   "sources": [
+    {
+     "name": "Times of Israel: אישור בנייה ראשון בהתנחלויות תחת ממשלת אייזנקוט",
+     "url": "https://www.timesofisrael.com/liveblog_entry/israel-green-lights-new-settlement-construction-for-first-time-under-eisenkot-government"
+    },
+    {
+     "name": "Arab News: 1,100 דירות במזרח ירושלים עשויות לקבל אישור בשבוע הבא",
+     "url": "https://www.arabnews.com/middle-east/israeli-committee-could-approve-1100-east-jerusalem-settlement-homes-next-week-rights-group-says-3016742"
+    },
+    {
+     "name": "Times of Israel: יומן 16 בדצמבר",
+     "url": "https://www.timesofisrael.com/liveblog-december-16-2026/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "source": "IDI",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "יחידות דיור שקודמו בישיבה אחת",
+    "value": "3,104",
+    "label": "938 באישור סופי, השאר בשלבי תכנון · לפי שלום עכשיו"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1770459907854-127308b8969c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "George / Unsplash",
+    "link": "https://unsplash.com/photos/green-rolling-hills-with-a-distant-city-skyline-vJnMAAJZ1KA"
+   }
+  },
+  {
+   "id": "ai-jobs-undercurrents",
+   "section": "mgmt",
+   "kind": "עבודה",
+   "spicy": true,
+   "title": "הבינה המלאכותית עוד לא פגעה בשכר. הסטודנטים כבר בורחים",
+   "summary": "ההרשמה ללימודי מחשבים בארה״ב ירדה בכמעט 20% מהשיא של 2024, ובמערכת אוניברסיטאות אחת צנחה ההרשמה לשנים א׳-ב׳ ב-26%. הנתון הזה מופיע בדוח של אנתרופיק, החברה שמפתחת את Claude, והממצא המרכזי בו הפוך מהצפוי: לבינה המלאכותית אין עדיין השפעה נראית על אבטלה או על שכר. העובדים במקצועות החשופים ל-AI אפילו מובטלים פחות, בפער של כנקודת אחוז מאז 2022. אבל מתחת לפני השטח משהו זז: הפריון בענפים החשופים ביותר צומח מהר יותר בכ-6 נקודות אחוז מאז 2025, חלקם של העובדים בעוגה ירד שוב, והתעסוקה במוקדי שירות בעולם התחילה להתכווץ.",
+   "why": "הסטודנטים מצביעים ברגליים לפני שהנתונים מראים פגיעה, וזה עלול להגשים את עצמו: פחות מהנדסים צעירים בדיוק כשהביקוש אולי יחזור. וחשוב לזכור: זה דוח של חברת AI, שנשען על השימוש במוצר שלה ומראה מתאם, לא סיבתיות.",
+   "source": "Anthropic Economic Index",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "sources": [
+    {
+     "name": "Anthropic: מדד הכלכלה, דוח דצמבר",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+     "name": "explainx: AI מוסיף 0.3 עד נקודת אחוז לפריון בשנה",
+     "url": "https://explainx.ai/blog/anthropic-economic-index-undercurrents-december-2026"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "עושים טכנולוגיה",
+     "source": "רשת עושים היסטוריה",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "ההרשמה ללימודי מחשבים",
+    "unit": "%",
+    "signed": true,
+    "data": [
+     {
+      "l": "ארה״ב, מהשיא ב-2024",
+      "v": -20
+     },
+     {
+      "l": "שנים א׳-ב׳, מערכת אחת",
+      "v": -26
+     },
+     {
+      "l": "כל התואר הראשון, אותה מערכת",
+      "v": -11
+     }
+    ]
+   },
+   "image": {
+    "url": "https://assets.claude.com/aba3a1fa6d71feae0d191da19ea6cc51a2205cb2.jpg?w=2560&q=70&fm=webp&fit=max",
+    "kind": "article",
+    "credit": "Anthropic",
+    "link": "https://www.anthropic.com/research/economic-index-december-2026-report"
+   }
+  },
+  {
+   "id": "euro-banknotes",
+   "section": "design",
+   "kind": "עיצוב",
+   "title": "נהרות וציפורים: כך ייראו שטרות היורו הבאים",
+   "summary": "ב-2002 הדפיסה אירופה על שטרותיה גשרים וחלונות שלא קיימים באמת, כדי שאף מדינה לא תיעלב. הסדרה הבאה הולכת לטבע: הבנק המרכזי האירופי בחר בעיצוב \"נהרות וציפורים\" של המעצבים גיזלה גופל ופלוריאן טופרנגפונג מרגנסבורג. על כל אחד משישת השטרות, מ-5 עד 200 יורו, תופיע ציפור אירופית אחרת, ובגב יופיעו מבני מוסדות האיחוד ומפת היבשת. העיצוב גבר על עשר הצעות בתחרות, וזכה לתגובות החיוביות ביותר בכל קבוצות הגיל בסקר של כמעט 10 מיליון משיבים. לארנק הוא יגיע רק לקראת 2030 ואילך, אחרי שישולבו בו סימני ביטחון והתאמות לכבדי ראייה.",
+   "why": "שטר הוא הפריט הממשלתי הנפוץ ביותר ביבשת, ולכן גם הצהרת זהות. אירופה בוחרת בטבע כמכנה משותף, כי על היסטוריה ועל גיבורים קשה להסכים. ובעידן התשלום בטלפון, השאלה היא כמה אנשים עוד יחזיקו את השטרות האלה ביד.",
+   "source": "Euronews · Banque de France · Dezeen",
+   "url": "https://euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
+   "sources": [
+    {
+     "name": "Euronews: נהרות וציפורים במקום גשרים וחלונות",
+     "url": "https://euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows"
+    },
+    {
+     "name": "Banque de France: הודעת הבנק המרכזי האירופי על העיצוב שנבחר",
+     "url": "https://www.banque-france.fr/en/press-release/ecb-selects-design-new-euro-banknotes"
+    },
+    {
+     "name": "Dezeen: העיצוב המחודש הראשון של שטרות היורו",
+     "url": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "כל עשר ההצעות שהגיעו לגמר",
+     "source": "ECB",
+     "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/html/design-proposals.en.html"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה מופיע על השטר",
+    "a": {
+     "t": "גשרים וחלונות",
+     "s": "2002: מבנים דמיוניים"
+    },
+    "op": "→",
+    "b": {
+     "t": "ציפורים ונהרות",
+     "s": "הסדרה הבאה: טבע ומוסדות האיחוד"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1621280336935-ed7cae618aac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Ibrahim Boran / Unsplash",
+    "link": "https://unsplash.com/photos/euro-banknotes-in-various-denominations-kkACMU0GYko"
+   }
+  },
+  {
+   "id": "nature-retraction",
+   "section": "tech",
+   "kind": "מדע ורפואה",
+   "title": "Nature משכה מחקר על עריכה גנטית שהסתיר מוות של ילדה",
+   "summary": "ילדה בשנגחאי קיבלה טיפול ניסיוני בעריכה גנטית למחלת מוח נדירה, ומתה במרץ 2025 מסיבוך בכלי הדם שבית החולים ייחס לטיפול. כמעט שנה אחר כך פרסמה קבוצתו של זילונג צ׳יו מאוניברסיטת ג׳יאו טונג ב-Nature מחקר על אותו טיפול בעכברים ובקופים, בלי להזכיר את מותה. ב-15 בדצמבר משך כתב העת את המאמר: העורכים \"איבדו אמון במהימנות המחקר\" בגלל אי-התאמות בנתונים, בנהלים ובאישור האתי לניסויים בבעלי החיים. הבודקים לא מצאו ראיות לזיוף. סין כבר הקשיחה את הכללים, והגבילה ניסויים כאלה לבתי החולים הבכירים.",
+   "why": "סין דוהרת בניסויים קליניים בעריכה גנטית, והמהירות היא היתרון שלה על המערב. המקרה מראה את המחיר: כשהניסוי בבני אדם מקדים את המחקר בבעלי חיים, הבקרה מתהפכת. וגם שיפוט העמיתים בכתב העת היוקרתי בעולם לא ידע על המוות.",
+   "source": "Nature · Science · Seattle Times",
+   "url": "https://www.nature.com/articles/d41586-026-04134-4",
+   "sources": [
+    {
+     "name": "Nature: מחקר בבעלי חיים נמשך אחרי מותה של ילדה",
+     "url": "https://www.nature.com/articles/d41586-026-04134-4"
+    },
+    {
+     "name": "Science: Nature מושכת את המאמר הסיני",
+     "url": "https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death"
+    },
+    {
+     "name": "Seattle Times: כתב העת מושך מחקר שקשור למות ילדה",
+     "url": "https://www.seattletimes.com/business/journal-retracts-chinese-gene-editing-study-linked-to-childs-death/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [],
+   "viz": {
+    "type": "flow",
+    "caption": "ציר הזמן של המאמר",
+    "data": [
+     "מרץ 2025: הילדה מתה אחרי הטיפול",
+     "פברואר 2026: המאמר מתפרסם בלי לציין זאת",
+     "15 בדצמבר 2026: Nature מושכת אותו"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1614935151651-0bea6508db6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Julia Koblitz / Unsplash",
+    "link": "https://unsplash.com/photos/scientist-using-pipette-with-test-tubes-in-lab-RlOAwXt2fEA"
+   }
+  },
+  {
+   "id": "lakers-charter",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "הלייקרס נמכרים ב-12.5 מיליארד דולר, וחוזה הטלוויזיה מתפרק",
+   "summary": "בוב אייגר וג׳וש קושנר הסכימו לשלם 12.5 מיליארד דולר על הלוס אנג׳לס לייקרס. השבוע הודיעה צ׳רטר, בעלת הערוץ האזורי Spectrum SportsNet, שהיא לא תשלם את דמי הזכויות השנתיים, כ-200 מיליון דולר, ושהיא סוגרת את הערוץ. היא מציעה להמשיך לשדר את המשחקים עד סוף העונה הסדירה. הקבוצה השיבה במכתב שמכנה את המהלך \"גניבה\" ומאיים בתביעה. הקונים טוענים שצ׳רטר מחויבת לחוזה, והעסקה עוד ממתינה לאישור הבעלים ב-NBA.",
+   "why": "הערוצים האזוריים בארה״ב קורסים כי הצופים עוזבים את הכבלים. הקבוצות מגלות שחלק מהשווי שלהן נשען על חוזים שאין מי שישלם. הכסף עובר לסטרימינג, כמו בעסקת המונדיאל של נטפליקס, והשאלה היא אם הוא יגיע גם לקבוצות הבודדות.",
+   "source": "Yahoo Sports · Variety · Forbes",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/lakers-regional-tv-partner-spectrum-sportsnet-plans-to-pull-out-of-200m-annual-deal-as-125b-franchise-sale-remains-pending-021448973.html",
+   "sources": [
+    {
+     "name": "Yahoo Sports: הערוץ האזורי מתכנן לסגת מעסקת 200 מיליון דולר",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/lakers-regional-tv-partner-spectrum-sportsnet-plans-to-pull-out-of-200m-annual-deal-as-125b-franchise-sale-remains-pending-021448973.html"
+    },
+    {
+     "name": "Variety: הלייקרס מאשימים את צ׳רטר ב\"גניבה\"",
+     "url": "https://variety.com/2026/tv/news/lakers-charter-spectrum-sportsnet-theft-dispute-tv-deal-1236975177/"
+    },
+    {
+     "name": "Forbes: הלייקרס נגד שותפת השידור",
+     "url": "https://www.forbes.com/sites/markmedina/2026/12/15/lakers-accuse-broadcast-partner-of-engaging-in-theft-over-contract/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המכתב המלא של הלייקרס",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "השווי מול ההכנסה שבסכנה",
+    "a": {
+     "t": "12.5 מיליארד $",
+     "s": "מחיר הקבוצה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "200 מיליון $",
+     "s": "דמי שידור בשנה, שצ׳רטר לא תשלם"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1719521178357-64ac2316f0ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Kyle Richards / Unsplash",
+    "link": "https://unsplash.com/photos/a-view-of-a-basketball-court-from-above-w28ybVE1lQM"
+   }
+  },
+  {
+   "id": "oil-glut-hormuz",
+   "section": "energy",
+   "kind": "ניתוח",
+   "title": "מוקשים במצר הורמוז, והנפט דווקא בשפל של ארבעה חודשים",
+   "summary": "משמרות המהפכה טוענים שחמש מכליות עלו על מוקשים במצר הורמוז, ומכלית גז נוזלי עלתה באש ביציאה ממנו אחרי שנפגעה מקליע. ובכל זאת, ביום שישי צנח הברנט ב-6%, לסגירה הנמוכה מאז אוגוסט. ההסבר: האספקה מהמפרץ חזרה כמעט לרמות שלפני המלחמה, והשוק חושש היום יותר מעודף נפט מאשר ממחסור. ביום שני התאושש הברנט מעט, ל-85.88 דולר לחבית.",
+   "why": "השוק למד לתמחר את המלחמה כרעש רקע, וזו בשורה לאינפלציה ולריבית. הסיכון: פרמיית הסיכון כמעט נעלמה, ולכן תקרית גדולה באמת תפתיע את השוק בלי כרית. ועודף ההיצע לוחץ על התקציבים של מפיקות המפרץ.",
+   "source": "The National · Bloomberg דרך EnergyConnects · OilPrice",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+   "sources": [
+    {
+     "name": "The National: הנפט מתאושש משפל של ארבעה חודשים",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+    },
+    {
+     "name": "EnergyConnects: חשש מעודף גובר על הורמוז",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-august-low-as-glut-concerns-outweigh-hormuz/"
+    },
+    {
+     "name": "OilPrice: חשש מביקוש חלש מאפיל על הסיכון",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 3,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [],
+   "viz": {
+    "type": "stat",
+    "caption": "ברנט, 14 בדצמבר",
+    "value": "85.88$",
+    "label": "לחבית, אחרי ירידה של 6% ביום שישי"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1598625802173-8ff2d54dde02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Fredrick F. / Unsplash",
+    "link": "https://unsplash.com/photos/red-and-black-ship-on-sea-under-blue-sky-during-daytime-Q0_KJ8Cp_Y4"
+   }
+  },
+  {
+   "id": "geolocated-generation",
+   "section": "psych",
+   "kind": "קריאה ארוכה",
+   "title": "הדור שתמיד יודעים איפה הוא: מה המעקב עושה לילדים",
+   "summary": "איירטאג תפור לתיק של פעוט, מצלמת הדלת שמראה מתי הילד חזר, ציונים שקופצים לטלפון של ההורה ברגע שהמורה מקלידה. בכתבת השער של ה-Atlantic לדצמבר טוענת שרה ג׳אנג שהמעקב, מהעריסה החכמה ועד אפליקציות המיקום, לא מרגיע את ההורים אלא מגביר את החרדה שלהם. את הילדים הוא מונע ממה שהם צריכים כדי לגדול: עצמאות, טעויות והתמודדות לבד. לפי הפסיכולוגיה ההתפתחותית, היא כותבת, ניטור מתמיד הופך בשלב מסוים ללא בריא. הטיעון הנגדי החזק: דווקא המעקב מאפשר להורים חרדים לשחרר, ולתת לילד ללכת לבד כי הוא בטלפון.",
+   "why": "זה ניסוי חברתי בלי קבוצת ביקורת: דור שלם גדל כשמישהו תמיד רואה איפה הוא. בישראל, עם קבוצות ההורים והתרעות הטלפון, המעקב עמוק במיוחד. הטרייד-אוף: שקט נפשי להורה היום, מול חוסן של הילד מחר.",
+   "source": "The Atlantic · KERA Think · Let Grow",
+   "url": "https://www.magzter.com/stories/news/The-Atlantic/THE-GEOLOCATED-GENERATION",
+   "sources": [
+    {
+     "name": "The Atlantic: The Geo-Located Generation",
+     "url": "https://www.magzter.com/stories/news/The-Atlantic/THE-GEOLOCATED-GENERATION"
+    },
+    {
+     "name": "KERA Think: ילדות תחת מעקב, ראיון עם הכותבת",
+     "url": "https://think.kera.org/2026/12/07/childhood-under-surveillance/"
+    },
+    {
+     "name": "Let Grow: על הכתבה ועל עצמאות בילדות",
+     "url": "https://letgrow.org/childhood-independence-parental-surveillance/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "Think: Childhood under surveillance",
+     "source": "KERA",
+     "url": "https://think.kera.org/2026/12/07/childhood-under-surveillance/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "שרשרת המעקב, מהלידה ועד התיכון",
+    "data": [
+     "עריסה חכמה",
+     "איירטאג בתיק",
+     "אפליקציית מיקום",
+     "מצלמת הדלת",
+     "ציונים בזמן אמת"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1505964639749-f1e390f4c4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Austin Nicomedez / Unsplash",
+    "link": "https://unsplash.com/photos/boy-with-backpack-walking-on-pathway-between-trees-aBcA_65NVsc"
+   }
+  },
+  {
+   "id": "wisse-preface",
+   "section": "jewish",
+   "kind": "רעיונות",
+   "title": "למה מחבלי 7 באוקטובר צילמו את עצמם? רות ויס עונה",
+   "summary": "ב-1992 פרסמה רות ויס, חוקרת ספרות יידיש מהרווארד, ספר שכותרתו לקוחה מפרקי אבות: \"אם אין אני לי\". הטענה שלה: הליברליזם המערבי, שהיהודים היו בין בוניו, יפקיר אותם. השנה יצא הספר במהדורה חדשה, עם הקדמה שנכתבה אחרי 7 באוקטובר. ויס שואלת בה למה המחבלים תיעדו את מעשיהם, ועונה: הם הניחו שליברלים במערב יציגו את האכזריות כהתנגדות ויאשימו את ישראל. מבקרים יטענו שהתיעוד נועד קודם כול לקהל בבית, לגיוס ולהפחדה, ושבמערב הוא דווקא חשף רבים לזוועה.",
+   "why": "השאלה של ויס איננה היסטורית: האם הברית בין יהודים לליברליזם עוד מחזיקה. התשובה משפיעה על איך קהילות בתפוצות מצביעות ומחנכות, ועל השפה שבה ישראל מדברת עם המערב.",
+   "source": "Jewish Journal · Free Beacon",
+   "url": "https://jewishjournal.com/culture/arts/books/395089/the-book-that-saw-it-coming/",
+   "sources": [
+    {
+     "name": "Jewish Journal: הספר שראה את זה מגיע",
+     "url": "https://jewishjournal.com/culture/arts/books/395089/the-book-that-saw-it-coming/"
+    },
+    {
+     "name": "Free Beacon: רות צדקה",
+     "url": "https://freebeacon.com/culture/ruth-was-right/"
+    },
+    {
+     "name": "Simon & Schuster: המהדורה החדשה",
+     "url": "https://www.simonandschuster.com/books/If-I-Am-Not-for-Myself/Ruth-R-Wisse/9798895654583"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [],
+   "viz": {
+    "type": "contrast",
+    "caption": "ספר אחד, שתי הקדמות",
+    "a": {
+     "t": "1992",
+     "s": "\"אם אין אני לי\" יוצא לאור"
+    },
+    "op": "→",
+    "b": {
+     "t": "2026",
+     "s": "הקדמה חדשה אחרי 7 באוקטובר"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1534289907116-888fe70c4806?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Danika Perkinson / Unsplash",
+    "link": "https://unsplash.com/photos/open-book-ZGFveFhBZ6c"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "NBA",
+   "note": "ליל רביעי–חמישי; ויקטור וומבניאמה: 26 נקודות, 16 ריבאונדים ו-8 חסימות, ניצחון שישי ברציפות לסן אנטוניו",
+   "games": [
+    {
+     "home": "טורונטו",
+     "away": "סן אנטוניו",
+     "hs": 93,
+     "as": 106,
+     "date": "17.12"
+    },
+    {
+     "home": "ממפיס",
+     "away": "מיאמי",
+     "hs": 113,
+     "as": 106,
+     "date": "17.12"
+    }
+   ]
+  },
+  {
+   "league": "גביע הליגה האנגלית",
+   "note": "רבע הגמר באנפילד; ליברפול בחצי הגמר",
+   "games": [
+    {
+     "home": "ליברפול",
+     "away": "בורנמות׳",
+     "hs": 4,
+     "as": 2,
+     "date": "16.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "17.12 06:00",
+ "watchToday": [
+  {
+   "time": "20:00",
+   "comp": "יורוליג",
+   "match": "הפועל תל אביב – ז׳לגיריס",
+   "channel": "ערוץ לא אומת",
+   "why": "הפועל מול אחת הקבוצות החמות באירופה"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "note": "ללא שינוי · המחזור הבא מתחיל מחר, 18.12 · עודכנה לפי משחקי 14.12",
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "14",
+      "+9",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "14",
+      "+16",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "14",
+      "+4",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי נתניה",
+     "vals": [
+      "14",
+      "+10",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "14",
+      "+1",
+      "19"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "14",
+      "-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "14",
+      "-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "14",
+      "-10",
+      "11"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "14",
+      "-16",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה",
+     "vals": [
+      "14",
+      "-5",
+      "9"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "14",
+      "-11",
+      "9"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "14",
+      "-14",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי משחקי 13.12 · חלק מהמאזנים לא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "15",
+      "10-4-1",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "15",
+      "8-4-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "15",
+      "8-3-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "15",
+      "7-5-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ברנטפורד",
+     "vals": [
+      "15",
+      "6-7-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "צ'לסי",
+     "vals": [
+      "15",
+      "7-2-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בורנמות'",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "15",
+      "6-4-5",
+      "22"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אסטון וילה",
+     "vals": [
+      "15",
+      "5-7-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "לידס",
+     "vals": [
+      "14",
+      "5-6-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "15",
+      "4-6-5",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "14",
+      "3-5-6",
+      "14"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "איפסוויץ'",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "קובנטרי",
+     "vals": [
+      "13",
+      "4-0-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "14",
+      "3-1-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "14",
+      "1-5-8",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי משחקי 13.12 · חלק מהמאזנים לא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "17",
+      "16-0-1",
+      "48"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "17",
+      "13-1-3",
+      "40"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "17",
+      "11-2-4",
+      "35"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "16",
+      "8-1-7",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "16",
+      "7-3-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "15",
+      "5-6-4",
+      "21"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אלאבס",
+     "vals": [
+      "16",
+      "5-6-5",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "16",
+      "5-4-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "16",
+      "4-5-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "15",
+      "3-7-5",
+      "16"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "14",
+      "4-3-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "16",
+      "3-4-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "16",
+      "0-5-11",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "לא עודכנה לפי משחקי הלילה · ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "בוסטון",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "9"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "11",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "13",
+      "11"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "14"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "9",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "לא עודכנה לפי משחקי הלילה · ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "20",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "13",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "12",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
