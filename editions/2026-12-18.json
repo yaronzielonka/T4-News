@@ -1,0 +1,1611 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T04:56:19Z",
+ "no": 40,
+ "title": "ארבע מדינות תובעות לעצור את ה-AI, בעזרת אזהרות המנכ״לים",
+ "art": {
+  "style": "story",
+  "motif": "ai"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1788784507206-ad27424a2480?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Chris Bischoff / Unsplash",
+  "link": "https://unsplash.com/photos/stone-building-with-arched-windows-B6caZzkaI-0"
+ },
+ "singles": [
+  {
+   "text": "הצרכן הסיני עדיין לא חזר: המכירות הקמעונאיות עלו בנובמבר ב-0.5% בלבד, והתפוקה התעשייתית האטה ל-4.6%. במקביל בייג׳ינג מכפילה את האכיפה על עסקים קטנים שלא מפרישים לביטוח סוציאלי.",
+   "why": "אם האכיפה תימשך, היא תכווץ בדיוק את הצריכה שבייג׳ינג צריכה, ודווקא כשהפסקת האש במכסים מול ארה״ב פוקעת ב-10 בינואר."
+  },
+  {
+   "text": "הממשלה צפויה להחליט ביום ראשון להפסיק לעצור עריקים חרדים עד שיעבור חוק גיוס חדש. לפי ההסכם הקואליציוני, הישיבות יקבלו 1.4 מיליארד ש״ח בשנה ב-2027 וב-2028.",
+   "why": "אחרי מעצר העריק הראשון שדווח כאן אתמול, זה המבחן: האם האכיפה נעצרת עוד לפני שהחוק נכתב."
+  },
+  {
+   "text": "WestJet, חברת התעופה השנייה בגודלה בקנדה, תקצץ 4.5% מהטיסות בין ינואר לאפריל. היא מאשימה את מחירי הדלק ואת 626 מיליון הדולר שהממשלה הלוותה השנה למתחרות קטנות.",
+   "why": "סבסוד בזמן משבר אנרגיה מעוות את התחרות: הממשלה מצילה את החלשות, והחזקה מקצצת."
+  },
+  {
+   "text": "בלומברג אקונומיקס מונה שמונה סיכונים לכלכלה העולמית ב-2027. בראש הרשימה: קריסה בהשקעות ה-AI, שעלולות לעבור טריליון דולר בשנה אחת, וסייבר שהופך ממטרד לשיבוש מערכתי. תחזית הבסיס: צמיחה של 3.1%.",
+   "why": "גם הסיכון ההפוך ברשימה: נפט ב-50 דולר אם לא תהיה הפרעה נוספת. הזינוק של אתמול מזכיר כמה רחוק זה עדיין."
+  }
+ ],
+ "polymarket": {
+  "question": "האם הפד יעלה שוב את הריבית בינואר?",
+  "statement": "שהפד יעלה שוב את הריבית בינואר",
+  "prob": 79,
+  "change": 4,
+  "changeLabel": "מאז 12.12",
+  "points": [
+   {
+    "l": "12.12",
+    "v": 75
+   },
+   {
+    "l": "17.12",
+    "v": 79
+   }
+  ],
+  "related": "central-banks-split",
+  "url": "https://rg.org/news/prediction-markets/polymarket-daily-avengers-doomsday-record-openai-ipo-nfl-december-17-2026",
+  "source": "Polymarket · לפי rg.org, 12.12 ו-17.12 · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "states-sue-frontier-ai",
+   "section": "ai",
+   "kind": "מאחורי הקלעים",
+   "title": "ארבע מדינות בארה״ב תובעות לעצור את אימון ה-AI המתקדם",
+   "summary": "התובעים הכלליים של ארבע מדינות בארה״ב מצאו עד מפתיע נגד מעבדות הבינה המלאכותית: המנכ״לים שלהן, שמזהירים בעצמם מהסכנות. רוד איילנד, ניו מקסיקו, קנטקי וניו המפשייר, שתיים רפובליקניות ושתיים דמוקרטיות, הגישו ביום רביעי תביעה לבית משפט פדרלי נגד OpenAI, אנתרופיק, גוגל, מטא ו-SpaceX. הן מגדירות אימון של מודלי חזית ״פעילות מסוכנת במיוחד״, הקטגוריה המשפטית של פסולת ביולוגית מסוכנת. הן מבקשות להקפיא אימון ושחרור של מודלים חדשים עד שבדיקה עצמאית תוכיח שהם בטוחים, למנות מפקחים מטעם בית המשפט ולהקדיש 10% מכוח המחשוב למחקר בטיחות. כסף הן לא מבקשות.",
+   "why": "ההגדרה היא הפצצה: בפעילות ״מסוכנת במיוחד״ החברה אחראית לנזק גם בלי רשלנות. אם בית המשפט יקבל אותה, כל מודל חדש יהפוך לסיכון משפטי. המחיר: האטה במעבדות האמריקאיות, בזמן שהמתחרות הסיניות רחוקות מהישג ידו של שופט ברוד איילנד. גילוי נאות: אנתרופיק, אחת הנתבעות, היא החברה שמפתחת את Claude.",
+   "source": "The Record / AP",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "sources": [
+    {
+     "name": "The Record: מדינות תובעות לעצור פיתוח מודלים",
+     "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+    },
+    {
+     "name": "Yahoo News (AP): ארבע מדינות נגד המעבדות",
+     "url": "https://www.yahoo.com/news/politics/articles/states-sue-openai-anthropic-other-120033540.html"
+    },
+    {
+     "name": "Latin Times: התביעה מצטטת את אזהרות המנכ״לים",
+     "url": "https://www.latintimes.com/four-states-sue-ai-firms-halt-frontier-models-602919"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "עושים טכנולוגיה",
+     "source": "רשת עושים היסטוריה",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "הדרישה המספרית בתביעה",
+    "value": "10%",
+    "label": "מכוח המחשוב שהמדינות רוצות להקדיש למחקר בטיחות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1788784507206-ad27424a2480?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Chris Bischoff / Unsplash",
+    "link": "https://unsplash.com/photos/stone-building-with-arched-windows-B6caZzkaI-0"
+   }
+  },
+  {
+   "id": "iran-eight-tankers-oil",
+   "section": "energy",
+   "kind": "ניתוח",
+   "title": "שמונה מכליות נפגעו ביום אחד, והנפט התעורר מהשפל",
+   "summary": "ביום שלישי נסגר הברנט בשפל של ארבעה חודשים, 83.17 דולר לחבית. יומיים ושמונה מכליות פגועות אחר כך, הוא נסגר מעט מתחת ל-90 דולר, זינוק של כ-4% ביום אחד. לפי דיווחים שמצטטים את רויטרס, איראן פגעה ביממה אחת בשמונה מכליות לפחות, שש מהן עמוסות נפט גולמי. זה המספר היומי הגבוה ביותר מאז פרצה המלחמה בפברואר. כטב״מים פגעו גם בשתי מכליות ליד נמל בצרה, ומשמרות המהפכה טוענים שארבע מכליות בוערות במצר הורמוז, טענה שלא אומתה. שר החוץ עראקצ׳י הודיע שהמצר יישאר ״בניהול מלא של איראן״ ב-30 הימים הקרובים.",
+   "why": "ההיגיון הפוך ממה שמצפים: ככל שהמצור האמריקאי מייבש את הכנסות הנפט של איראן, יש לה פחות מה להפסיד מהסלמה. הנפט עדיין זול ב-29% מהשיא של אפריל, אבל כל זינוק כזה מגיע ישר למחירי הדלק ולאינפלציה, ומשם להחלטות הריבית.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/",
+   "sources": [
+    {
+     "name": "investingLive: הנפט זינק כ-4% אחרי שמונה תקיפות",
+     "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
+    },
+    {
+     "name": "CNBC: הנפט מזנק עם הסלמת התקיפות",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
+    {
+     "name": "FinanceFeeds: הברנט 6.8% מעל השפל",
+     "url": "https://financefeeds.com/oil-price-today-brent-89-thursday-tankers-hit-near-fujairah-basra-bull-93-bear-83/"
+    },
+    {
+     "name": "ג׳רוזלם פוסט: שמונה מכליות ביום",
+     "url": "https://jpost.com/middle-east/iran-news/article-918577"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מחיר חבית ברנט",
+    "unit": "$",
+    "data": [
+     {
+      "l": "שיא, 30 באפריל",
+      "v": 126.41
+     },
+     {
+      "l": "שפל, 15 בדצמבר",
+      "v": 83.17
+     },
+     {
+      "l": "17 בדצמבר",
+      "v": 89.66
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1598408745613-178751e2ccde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Fredrick F. / Unsplash",
+    "link": "https://unsplash.com/photos/red-and-white-ship-on-sea-under-cloudy-sky-during-daytime-U9_pRASawlc"
+   }
+  },
+  {
+   "id": "ft-samsung-stake",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "הפייננשל טיימס: וושינגטון ביקשה 15% מסמסונג. כולם מכחישים",
+   "summary": "שיחת טלפון אחת, רגע לפני טיסה לוושינגטון, כמעט ביטלה פסגה. כך לפחות לפי הפייננשל טיימס: שר המסחר האמריקאי הווארד לוטניק התקשר באוגוסט 2025 לנשיא קוריאה הדרומית לי ג׳ה-מיונג, ודרש לקבל 15% ממניות סמסונג אלקטרוניקס, מעבר להתחייבות ההשקעה של 350 מיליארד דולר. לפי הדיווח, לי זעם ושקל לבטל את הנסיעה. לוטניק כינה את הכתבה חסרת בסיס ודרש מהעיתון לחזור בו ולהתנצל, שר המסחר הקוריאני קרא לה ״פייק ניוז מגוחך״, ולשכת הנשיא בסיאול הכחישה. במסמך המשותף שפורסם אין סעיף כזה.",
+   "why": "גם אם הסיפור לא מדויק, הוא חושף את השאלה שכל בעלת ברית שואלת עכשיו: האם הכרטיס לשוק האמריקאי עולה רק השקעה, או גם בעלות? ומאחורי הקלעים יש עימות נוסף, בין הממשל לעיתון הכלכלי החשוב בעולם.",
+   "source": "Financial Times (לפי Korea Times)",
+   "url": "https://www.koreatimes.co.kr/world/20261217/lutnick-seoul-deny-report-of-us-request-for-15-samsung-stake",
+   "sources": [
+    {
+     "name": "Korea Times: לוטניק וסיאול מכחישים את דיווח ה-FT",
+     "url": "https://www.koreatimes.co.kr/world/20261217/lutnick-seoul-deny-report-of-us-request-for-15-samsung-stake"
+    },
+    {
+     "name": "Korea JoongAng Daily: לוטניק מכחיש",
+     "url": "https://www.koreajoongangdaily.com/korea/lutnick-denies-seeking-stake-in-samsung/13027281"
+    },
+    {
+     "name": "Chip Dispatch: דרישה מה-FT לחזור בו",
+     "url": "https://chipdispatch.com/articles/lutnick-and-seoul-demand-ft-retract-15-samsung-equity-claim"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 3,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה שה-FT מדווח",
+    "a": {
+     "t": "350 מיליארד $",
+     "s": "התחייבות ההשקעה של קוריאה"
+    },
+    "op": "+",
+    "b": {
+     "t": "15%",
+     "s": "מסמסונג, לפי הדיווח, בנוסף"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1672307613484-3254a04651fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Maxence Pira / Unsplash",
+    "link": "https://unsplash.com/photos/a-close-up-of-a-pattern-of-small-squares-7hR3FrFs4Q0"
+   }
+  },
+  {
+   "id": "central-banks-split",
+   "section": "economy",
+   "kind": "כסף וריבית",
+   "title": "בנק אנגליה הפתיע ועצר. אירופה וארה״ב ממשיכות להעלות",
+   "summary": "ביום רביעי תמחר השוק בפולימרקט סיכוי של 78% להעלאת ריבית בלונדון, וזה היה גם ״הימור היום״ שלנו אתמול. ביום חמישי הצביעה הוועדה המוניטרית 5 מול 4, והשאירה את הריבית על 4%. ארבעת המתנגדים רצו 4.25%. הנגיד אנדרו ביילי דיבר על ״החלטה צמודה״, והבנק הוריד את תחזית שיא האינפלציה בשנה הבאה מ-5% ל-4%. באותו יום העלה הבנק המרכזי האירופי את הריבית בפעם השלישית השנה, ל-2.75%, בישיבה האחרונה של כריסטין לגארד. הפד כבר העלה ב-9 בדצמבר.",
+   "why": "שלושה בנקים מרכזיים מול אותו הלם אנרגיה, ושתי תשובות שונות. מי שמעלה מסכן צמיחה, מי שעוצר מסכן אינפלציה. וזינוק הנפט של אתמול מזכיר שההחלטה האמיתית לא נמצאת בלונדון ובפרנקפורט, אלא במצר הורמוז.",
+   "source": "בנק אנגליה",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "sources": [
+    {
+     "name": "בנק אנגליה: סיכום ההחלטה והפרוטוקול",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "name": "Newshub: ריבית נשארת ברוב של קול אחד",
+     "url": "https://www.newshub.co.uk/economy/2026/12/17/bank-of-england-holds-rates-at-4-by-a-single-vote/"
+    },
+    {
+     "name": "CNBC: אירופה מעלה אחרי ההפתעה הבריטית",
+     "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+     "name": "Eastern Herald: לגארד לא מתחייבת להעלאה נוספת",
+     "url": "https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 3,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "קטע כלכלי",
+     "source": "גלובס",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הריבית אחרי ההחלטות האחרונות",
+    "unit": "%",
+    "data": [
+     {
+      "l": "ארה״ב (העלאה, 9.12)",
+      "v": 4.25,
+      "t": "4%-4.25%"
+     },
+     {
+      "l": "בריטניה (ללא שינוי)",
+      "v": 4
+     },
+     {
+      "l": "גוש האירו (העלאה)",
+      "v": 2.75
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1669251921941-ae3645715017?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Alicja z / Unsplash",
+    "link": "https://unsplash.com/photos/a-building-with-columns-and-a-flag-AOjmfr3ofSY"
+   }
+  },
+  {
+   "id": "alzheimer-blood-tests",
+   "section": "tech",
+   "kind": "רפואה",
+   "title": "בדיקת דם לאלצהיימר כבשה את המרפאות. האישור שאחריה לא הגיע",
+   "summary": "שישית מהמטופלים שעברו בדיקת דם לאלצהיימר קיבלו אבחנה בתוך שלושה חודשים. רק אחד מכל עשרים עבר סריקת PET שתאשר אותה. הנתונים מגיעים ממחקר של אוניברסיטת ייל שפורסם ב-JAMA, על כמעט 36 מיליון אמריקאים בני 50 ומעלה. בתוך שנה וחצי זינקו הזמנות הבדיקה פי שש, מ-28 ל-180 לכל 100 אלף איש. מאז 2025 אישר מינהל המזון והתרופות ארבע בדיקות כאלה, שמודדות שני חלבונים הקשורים למחלה. החוקרים לא ראו את התוצאות עצמן, ולכן אינם יודעים כמה רופאים אבחנו על סמך בדיקת הדם בלבד.",
+   "why": "בדיקה זולה מנגישה אבחון, אבל גם מייצרת אבחנות בלי אישור. ולבדיקות הדם נוטות יותר לתוצאות חיוביות שגויות. קופות החולים בישראל יעמדו בקרוב מול אותה דילמה: מה עושים עם אדם בריא שבדיקת דם אומרת לו שהוא בדרך לאלצהיימר?",
+   "source": "JAMA / News-Medical",
+   "url": "https://news-medical.net/news/20261208/Doctors-increasingly-order-simple-blood-tests-to-detect-Alzheimers-disease.aspx",
+   "sources": [
+    {
+     "name": "News-Medical: רופאים מזמינים יותר בדיקות דם",
+     "url": "https://news-medical.net/news/20261208/Doctors-increasingly-order-simple-blood-tests-to-detect-Alzheimers-disease.aspx"
+    },
+    {
+     "name": "Medical Xpress: השימוש בבדיקות עולה במהירות",
+     "url": "https://medicalxpress.com/news/2026-12-alzheimer-blood-rapidly-states.html"
+    },
+    {
+     "name": "כלכליסט: המלחמה באלצהיימר מתקרבת לנקודת מפנה",
+     "url": "https://www.calcalist.co.il/magazine/article/ryxppllkh"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הזמנות בדיקת דם לאלצהיימר, לכל 100 אלף בני 50+",
+    "unit": "",
+    "data": [
+     {
+      "l": "תחילת 2025",
+      "v": 28
+     },
+     {
+      "l": "אמצע 2026",
+      "v": 180
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1606206591513-adbfbdd7a177?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Testalize.me / Unsplash",
+    "link": "https://unsplash.com/photos/blood-collection-tubes-in-laboratory-rack-0jE8ynV4mis"
+   }
+  },
+  {
+   "id": "midrash-hebrew-manuscripts",
+   "section": "jewish",
+   "kind": "יהדות וטכנולוגיה",
+   "spicy": true,
+   "title": "אלף חיבורים יהודיים שלא ראו דפוס, פתוחים עכשיו לחיפוש",
+   "summary": "בספריית הוותיקן, בספרייה הבודליאנית באוקספורד ובספרייה הלאומית של צרפת חיכו מאות שנים כאלף חיבורים יהודיים שאיש לא הדפיס. עכשיו אפשר לחפש בהם מהטלפון. פרויקט MiDRASH, במימון מועצת המחקר האירופית, פענח בבינה מלאכותית יותר מ-3,000 כתבי יד מימי הביניים: יותר ממיליון עמודים ו-300 מיליון מילים בעברית, בארמית ובערבית-יהודית. החוקרים זיהו בהם יותר מ-4,000 טקסטים שונים, ובהם מדע, פילוסופיה, קבלה, פרשנות, דקדוק והלכה. התעתיק עדיין צריך עין אנושית: חוקרים בודקים את הקטעים הקשים, וכל תיקון מאמן את המודל.",
+   "why": "צוואר הבקבוק של המחקר היהודי עובר מהגישה אל הקריאה. אברך בישיבה ודוקטורנט בירושלים מחפשים עכשיו באותו ארכיון. השאלה הבאה היא מי יערוך, יבקר ויוציא לאור את אלף החיבורים, ומי יחליט איזה מהם ראוי ללימוד.",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/new-ai-tool-makes-3000-hebrew-manuscripts-searchable-online/",
+   "sources": [
+    {
+     "name": "Times of Israel: כלי AI הופך 3,000 כתבי יד לנגישים",
+     "url": "https://www.timesofisrael.com/new-ai-tool-makes-3000-hebrew-manuscripts-searchable-online/"
+    },
+    {
+     "name": "ג׳רוזלם פוסט: כתבי היד של MiDRASH",
+     "url": "https://jpost.com/history/article-918305"
+    },
+    {
+     "name": "Magica: חיפוש AI בכתבי יד עבריים",
+     "url": "https://magica.com/news/midrash-ai-search-medieval-hebrew-manuscripts"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות בכאן 11",
+     "source": "כאן",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "מתוך יותר מ-4,000 טקסטים שזוהו",
+    "value": "1,000",
+    "label": "חיבורים משמעותיים שמעולם לא פורסמו"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1522442676585-c751dab71864?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Tanner Mardis / Unsplash",
+    "link": "https://unsplash.com/photos/ancient-hebrew-text-on-parchment-xUXGHzhIbN4"
+   }
+  },
+  {
+   "id": "economist-putin-russia",
+   "section": "geo",
+   "kind": "קריאה ארוכה",
+   "title": "האקונומיסט: פוטין מנסה להשמיד את אוקראינה, ומחריב את רוסיה",
+   "summary": "שלוש שנים הרוויח העובד הרוסי מהמלחמה: השכר הריאלי עלה ב-6% ויותר בכל שנה. השנה הוא יעלה בפחות מאחוז. זו נקודת הפתיחה של מאמר המערכת והתחקיר של האקונומיסט: כלכלת המלחמה הגיעה לקיפאון, הממשלה מקצצת בבריאות ובחינוך כדי לממן את הצבא, והקרמלין עונה על המצוקה ביותר דיכוי. התקיפות האוקראיניות השביתו כ-27% מכושר זיקוק הנפט, ושר אוצר לשעבר מזהיר ממשבר בתוך שנתיים-שלוש. הטענה המרכזית: מלחמה כזו לא יכולה להימשך לנצח. הטענה הנגדית החזקה: כבר שלוש שנים חוזים לכלכלה הרוסית קריסה שלא מגיעה, ומשטר אוטוריטרי יכול לחיות עם קיפאון הרבה זמן.",
+   "why": "אם המשבר אמיתי, לוח הזמנים של המשא ומתן על אוקראינה ייקבע באוצר במוסקבה ולא בחזית. ורוסיה חלשה היא שותפה פחות שימושית לאיראן, בדיוק כשטהרן מסלימה במפרץ.",
+   "source": "The Economist (לפי Der Standard)",
+   "url": "https://www.derstandard.at/story/3000000353563/russia-is-responding-to-a-souring-economy-with-greater-repression",
+   "sources": [
+    {
+     "name": "Der Standard: רוסיה עונה על הכלכלה המידרדרת בדיכוי (האקונומיסט)",
+     "url": "https://www.derstandard.at/story/3000000353563/russia-is-responding-to-a-souring-economy-with-greater-repression"
+    },
+    {
+     "name": "Charter 97: פוטין מחריב את רוסיה",
+     "url": "https://charter97.org/en/news/2026/12/10/708542/"
+    },
+    {
+     "name": "Gordon: האקונומיסט על המלחמה",
+     "url": "https://gordonua.com/section-war/news-namahayuchys-znyshchyty-ukrayinu-putin-ruynuye-rosiyu-viyna-ne-mozhe-tryvaty-vichno-the-economist-10-12-2026.html"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 3,
+    "link": 3,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "source": "הארץ",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "צמיחת השכר הריאלי ברוסיה",
+    "unit": "%",
+    "data": [
+     {
+      "l": "שלוש שנות המלחמה הראשונות, בשנה",
+      "v": 6,
+      "t": "6% ויותר"
+     },
+     {
+      "l": "2026",
+      "v": 1,
+      "t": "פחות מ-1%"
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1547448415-e9f5b28e570d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Michael Parulava / Unsplash",
+    "link": "https://unsplash.com/photos/saint-basils-cathedral-in-moscow-L4jrg4c7928"
+   }
+  },
+  {
+   "id": "aws-brand-for-agents",
+   "section": "design",
+   "kind": "מיתוג",
+   "title": "AWS עיצבה מחדש את המותג. קהל היעד החדש: גם סוכני AI",
+   "summary": "בפרסומות החדשות של אמזון לעסקים יש שתי שכבות: תמונה לעין האנושית, וטקסט שנועד לסוכני בינה מלאכותית שיקראו אותו. זה ההיגיון מאחורי המיתוג החדש של AWS, זרוע הענן של אמזון, שעיצב הסטודיו הלונדוני Koto. הלוגו לא השתנה: האותיות aws והחיוך הכתום נשארו. סביבו נבנתה מערכת של קוביות צבעוניות קטנות שמתחברות, סביב רעיון ״יש בונה בכל אחד״. Koto בנה גם כלי שמאפשר לכל צוות פנימי להרכיב את האלמנטים לבד. לפי Adweek, המטרה היא לפנות מעבר למפתחים, לעובדי ידע ואפילו לסוכנים, בדרך ליעד של טריליון דולר הכנסות.",
+   "why": "כשהקונה הוא אלגוריתם, מותג צריך להיות קריא למודל ולא רק זכיר לאדם. הטרייד-אוף של AWS: לשמור על החיוך המוכר, ולהפוך את כל השאר לערכת כלים.",
+   "source": "Design Compass",
+   "url": "https://designcompass.org/en/2026/12/11/aws-rebrand-koto-building-blocks/",
+   "sources": [
+    {
+     "name": "Design Compass: המותג החדש של AWS עשוי מקוביות",
+     "url": "https://designcompass.org/en/2026/12/11/aws-rebrand-koto-building-blocks/"
+    },
+    {
+     "name": "1000logos: אותו חיוך, צעצועים חדשים",
+     "url": "https://1000logos.net/news/same-smile-new-toys-aws-rebuilds-its-look-from-colored-blocks/"
+    },
+    {
+     "name": "Adweek: מותג לכולם, כולל סוכני AI",
+     "url": "https://www.adweek.com/brand-marketing/inside-awss-bid-to-be-a-brand-for-everyone-including-ai-agents/"
+    },
+    {
+     "name": "Brand New",
+     "url": "https://www.underconsideration.com/brandnew/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה השתנה ומה לא",
+    "a": {
+     "t": "הלוגו",
+     "s": "נשאר: aws והחיוך הכתום"
+    },
+    "op": "→",
+    "b": {
+     "t": "המערכת",
+     "s": "חדשה: קוביות שכל צוות מרכיב לבד"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1541692641319-981cc79ee10a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "La-Rel Easter / Unsplash",
+    "link": "https://unsplash.com/photos/person-piling-blocks-KuCGlBXjH_o"
+   }
+  },
+  {
+   "id": "saudi-league-privatisation",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "סעודיה מוכרת קבוצות כדורגל, והקונים מתמחרים את התלות במדינה",
+   "summary": "ליגה שמשלמת לכוכבים משכורות של פרמייר ליג מוכרת את זכויות השידור המקומיות שלה בכ-80 מיליון דולר בשנה. הפרמייר ליג מחלקת לקבוצות 4.5 מיליארד. שר הספורט הסעודי, הנסיך עבדולעזיז בן תורכי, סיפר בכנס סגור בריאד ש-80 גופים מאירופה, מארה״ב ומהמפרץ מתעניינים בקבוצות, וחמש מהן פתוחות להשקעה. שמות הוא לא נתן. עד היום קבוצת Harburg קנתה את אל-ח׳לוד, ההשתלטות הזרה הראשונה, וקינגדום הולדינג השלימה רכישה של 70% מאל-הילאל. לפי ניתוח אחד, קבוצה רווחית החליפה ידיים בכ-1.1 פעמים ההכנסות.",
+   "why": "זה המבחן של ״ספורטוושינג״: האם השקעה של מדינה הופכת לעסק שמישהו אחר מוכן לקנות. מכפיל נמוך כזה אומר שהשוק מתמחר את התלות בכסף המדינה, ושואל מה יקרה ביום שהברז ייסגר.",
+   "source": "Inside World Football",
+   "url": "https://www.insideworldfootball.com/2026/12/15/investors-circle-for-saudi-pro-league-clubs",
+   "sources": [
+    {
+     "name": "Inside World Football: משקיעים מקיפים את הליגה הסעודית",
+     "url": "https://www.insideworldfootball.com/2026/12/15/investors-circle-for-saudi-pro-league-clubs"
+    },
+    {
+     "name": "AGBI: ההפרטה פוגשת את המציאות המסחרית",
+     "url": "https://www.agbi.com/analysis/business-of-sport/2026/10/saudi-football-privatisation-faces-commercial-reality-check/"
+    },
+    {
+     "name": "The ESK: הון ריבוני בספורט",
+     "url": "https://theesk.org/2026/09/22/the-analysis-series-sovereign-capital-in-professional-sport/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מנועי הכסף",
+     "source": "כלכליסט",
+     "note": "הפודקאסט הכלכלי השבועי",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הכנסות מזכויות שידור, עונת 2024-25",
+    "unit": "מיליון $",
+    "data": [
+     {
+      "l": "הליגה הסעודית (מקומי)",
+      "v": 80,
+      "t": "80 מיליון $"
+     },
+     {
+      "l": "הפרמייר ליג (חלוקה לקבוצות)",
+      "v": 4500,
+      "t": "4.5 מיליארד $"
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1679391029864-d46f366a456b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Howard Bouchevereau / Unsplash",
+    "link": "https://unsplash.com/photos/a-soccer-stadium-filled-with-lots-of-people-yKHZ65nuEtE"
+   }
+  },
+  {
+   "id": "sapir-prize-shortlist",
+   "section": "culture",
+   "kind": "ספרים",
+   "title": "רב עומד בראש פרס ספיר, והרשימה הקצרה עוסקת באמהות ובבריחות",
+   "summary": "בראש ועדת השיפוט של פרס הספרות העשיר בישראל עומד השנה רב, הרב ד״ר בני לאו. הרשימה הקצרה שבחרה הוועדה כוללת גם רומן וידויי שמבקר את הקהילה הגאה בתל אביב. חמשת הספרים: ״השתיקה של אימא״ של מיכל גוברין, על זיכרון השואה שעובר מדור לדור; ״מצעד הבהמות״ של דולב מור; ״סיום מדומה״ של נועה סוזנה מורג, על רילוקיישן שהתפרק ועל הורים מזדקנים; ״אי״ של ערן שגיא, ממואר על אבהות ועל בריחה לאיסלנד; ו״דיוקן עצמי של אימי״ של יערה שחורי. כל מועמד יקבל 60 אלף ש״ח, והזוכה, שיוכרז ב-12 בינואר, יקבל 180 אלף ש״ח ותרגום לערבית.",
+   "why": "שתי אמהות, רילוקיישן שקרס ובריחה לאיסלנד: הספרות הישראלית של 2026 כותבת על משפחה ועל עזיבה. ורב שמוביל ועדה שבוחרת ספר כזה מזכיר שהגבול התרבותי בין דתיים לחילונים דק יותר ממה שהפוליטיקה מספרת.",
+   "source": "מעריב",
+   "url": "https://www.maariv.co.il/culture/literature/article-1398470",
+   "sources": [
+    {
+     "name": "מעריב: חמשת המועמדים לפרס ספיר",
+     "url": "https://www.maariv.co.il/culture/literature/article-1398470"
+    },
+    {
+     "name": "דבר: המועמדים הסופיים לפרס ספיר 2026",
+     "url": "https://www.davar1.co.il/712519/"
+    },
+    {
+     "name": "כיפה: הרשימה הקצרה נחשפת",
+     "url": "https://kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1238785-0"
+    },
+    {
+     "name": "i24NEWS: הרשימה הקצרה",
+     "url": "https://www.i24news.tv/he/news/culture/sapir-prize-literature-shortlist"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 1,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 3,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "מפלגת המחשבות",
+     "source": "בית אבי חי",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "הדרך לפרס",
+    "data": [
+     "12 ספרים ברשימה הארוכה",
+     "5 ברשימה הקצרה, 60 אלף ש״ח לכל אחד",
+     "12 בינואר: 180 אלף ש״ח ותרגום לערבית"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Kimberly Farmer / Unsplash",
+    "link": "https://unsplash.com/photos/shallow-focus-photography-of-books-lUaaKCUANVI"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "יורוליג",
+   "note": "לראשונה: שתי הישראליות הפסידו בכל ארבעת משחקיהן השבוע · הפועל 10-8, מכבי 4-14",
+   "games": [
+    {
+     "home": "ז׳לגיריס",
+     "away": "הפועל תל אביב",
+     "hs": 110,
+     "as": 109,
+     "date": "17.12"
+    },
+    {
+     "home": "פנרבחצ׳ה",
+     "away": "מכבי תל אביב",
+     "hs": 98,
+     "as": 85,
+     "date": "17.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "טיירס מקסי 31 וג׳ואל אמביד 30 קלעו בניצחון של פילדלפיה, שקלקל לקופר פלאג את הטריפל-דאבל הראשון בקריירה",
+   "games": [
+    {
+     "home": "פילדלפיה",
+     "away": "דאלאס",
+     "hs": 111,
+     "as": 108,
+     "date": "18.12"
+    },
+    {
+     "home": "יוסטון",
+     "away": "מילווקי",
+     "hs": 122,
+     "as": 111,
+     "date": "17.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "18.12 06:00",
+ "watchToday": [
+  {
+   "time": "14:00",
+   "comp": "ליגת העל",
+   "match": "הפועל ירושלים – הפועל פתח תקווה",
+   "channel": "ספורט 1",
+   "why": "קרב תחתית: המקום ה-10 מול ה-14"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "note": "ללא שינוי · המחזור ה-15 נפתח היום, 18.12 · עודכנה לפי משחקי 14.12",
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "14",
+      "+9",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "14",
+      "+16",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "14",
+      "+4",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי נתניה",
+     "vals": [
+      "14",
+      "+10",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "14",
+      "+1",
+      "19"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "14",
+      "-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "14",
+      "-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "14",
+      "-10",
+      "11"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "14",
+      "-16",
+      "10"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני טבריה",
+     "vals": [
+      "14",
+      "-5",
+      "9"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "14",
+      "-11",
+      "9"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "14",
+      "-14",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי משחקי 13.12 · חלק מהמאזנים לא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "15",
+      "10-4-1",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "15",
+      "8-4-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "15",
+      "8-3-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "15",
+      "7-5-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ברנטפורד",
+     "vals": [
+      "15",
+      "6-7-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "צ'לסי",
+     "vals": [
+      "15",
+      "7-2-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בורנמות'",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "15",
+      "6-4-5",
+      "22"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אסטון וילה",
+     "vals": [
+      "15",
+      "5-7-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "לידס",
+     "vals": [
+      "14",
+      "5-6-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "15",
+      "4-6-5",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "14",
+      "3-5-6",
+      "14"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "איפסוויץ'",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "קובנטרי",
+     "vals": [
+      "13",
+      "4-0-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "14",
+      "3-1-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "14",
+      "1-5-8",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי משחקי 13.12 · חלק מהמאזנים לא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "17",
+      "16-0-1",
+      "48"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "17",
+      "13-1-3",
+      "40"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "17",
+      "11-2-4",
+      "35"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "16",
+      "8-1-7",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "16",
+      "7-3-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "15",
+      "5-6-4",
+      "21"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אלאבס",
+     "vals": [
+      "16",
+      "5-6-5",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "16",
+      "5-4-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "16",
+      "4-5-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "15",
+      "3-7-5",
+      "16"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "14",
+      "4-3-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "16",
+      "3-4-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "16",
+      "0-5-11",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "לא עודכנה לפי משחקי הלילות האחרונים · ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "בוסטון",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "9"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "11",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "13",
+      "11"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "14"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "9",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "לא עודכנה לפי משחקי הלילות האחרונים · ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "20",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "13",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "12",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
