@@ -1,0 +1,1617 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T04:55:50Z",
+ "no": 41,
+ "title": "הפנטגון שולח חיילים לגואנטנמו. קובה: נילחם בכל הכוחות",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1783173690552-f3d16e6160ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Alex G / Unsplash",
+  "link": "https://unsplash.com/photos/historic-street-with-colorful-buildings-classic-car-and-walking-couple-oihHKoWwzvQ"
+ },
+ "singles": [
+  {
+   "text": "וול סטריט סגרה שבוע חזק: ה-S&P 500 עלה ביום שישי ב-1.46%, ל-7,301 נקודות, וב-3.33% בשבוע כולו. מניית אנתרופיק זינקה ביום אחד ב-12.8%, ביום פקיעה של אופציות בהיקף של כ-7.6 טריליון דולר.",
+   "why": "אם הראלי נשען על מניות ה-AI ועל פקיעת ענק, התנודתיות תחזור עם הנתונים הבאים. גילוי נאות: אנתרופיק מפתחת את Claude."
+  },
+  {
+   "text": "אנבידיה מבקשת מספקי הענן שמשכירים את השבבים שלה לדווח לה על חשד להפרת מגבלות הייצוא. יום קודם, בשימוע בסנאט, האשים שר המסחר לוטניק את ״צוות הסחר״ בכשלי האכיפה.",
+   "why": "כשיצרנית השבבים הופכת לשוטרת, האחריות המשפטית מתגלגלת לאורך כל השרשרת, עד הלקוח האחרון."
+  },
+  {
+   "text": "בניסוי של סטנפורד עם 625 משתמשי ChatGPT, מי שקיבלו תשלום כדי לוותר עליו לשבועיים דיווחו על מעט פחות בדידות ועל יותר מפגשים פנים אל פנים. האפקט קטן, והמחקר עוד לא עבר ביקורת עמיתים.",
+   "why": "אם הממצא יחזור, ״צום AI״ יצטרף לצום הרשתות החברתיות כהמלצה לבריאות הנפש."
+  }
+ ],
+ "polymarket": {
+  "question": "האם ארה״ב תפעל צבאית נגד קובה עד סוף השנה?",
+  "statement": "שארה״ב תפעל צבאית נגד קובה עד 31 בדצמבר",
+  "prob": 11.5,
+  "change": 0.4,
+  "changeLabel": "ביום שישי",
+  "points": [
+   {
+    "l": "18.12 בוקר",
+    "v": 11.1
+   },
+   {
+    "l": "18.12 ערב",
+    "v": 11.5
+   }
+  ],
+  "related": "cuba-pentagon-plans",
+  "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+  "source": "Polymarket · לפי riotimesonline.com, 18.12 · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "cuba-pentagon-plans",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "הפנטגון מעדכן תוכניות לקובה, ושולח מאות חיילים לגואנטנמו",
+   "summary": "גואנטנמו, הבסיס האמריקאי היחיד על אדמת קובה, עומד לקלוט בשבועות הקרובים מאות חיילים לאימונים, ובהם כוחות מיוחדים ואנשי המשמר הלאומי. במקביל ישבו השבוע בכירים בפנטגון לעדכן את התוכניות למבצע אפשרי נגד האי, לפי ABC. פקודה עוד לא ניתנה, ופקיד אחד הדגיש שהפגישה אינה סימן לפעולה קרובה. האספה הלאומית בהוואנה הגיבה ב-17 בדצמבר בהצהרה חריגה: מבצע יגבה ״אבדות כבדות משני הצדדים״, וקובה תשיב ״בכל כוחותיה״. טראמפ אמר שבקובה ״משהו יקרה בשנתיים הקרובות״.",
+   "why": "וושינגטון מרוויחה מהאיום עצמו, בלי לירות כדור. אבל תוכניות שמתעדכנות וחיילים שנוחתים מייצרים מומנטום משלהם, וקשה לעצור אותו. לישראל זה עוד סימן שהקשב הצבאי של ארה״ב נודד לחצי הכדור המערבי.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743",
+   "sources": [
+    {
+     "name": "NBC: חיילים לגואנטנמו",
+     "url": "https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743"
+    },
+    {
+     "name": "ABC: הפנטגון מעדכן תוכניות",
+     "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930"
+    },
+    {
+     "name": "CBS: אימונים בגואנטנמו",
+     "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/"
+    },
+    {
+     "name": "CiberCuba: הצהרת הפרלמנט הקובני",
+     "url": "https://en.cibercuba.com/noticias/2026-12-17-u1-e208933-s27061-nid348474-parlamento-cubano-advierte-cuantiosas-perdidas-vidas"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "איך מתקרבים לעימות, בלי להכריז עליו",
+    "data": [
+     "תוכניות מבצע מתעדכנות בפנטגון",
+     "מאות חיילים לגואנטנמו, ״לאימונים״",
+     "הוואנה: נשיב בכל הכוחות",
+     "פקודה עדיין אין"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1783173690552-f3d16e6160ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Alex G / Unsplash",
+    "link": "https://unsplash.com/photos/historic-street-with-colorful-buildings-classic-car-and-walking-couple-oihHKoWwzvQ"
+   }
+  },
+  {
+   "id": "zaluzhnyi-resigns",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "זלנסקי הציע לזלוז׳ני את וושינגטון. הגנרל בחר בבחירות",
+   "summary": "״כל תפקיד שתרצה, גם שגריר בוושינגטון״. כך, לפי הפייננשל טיימס, ניסה זלנסקי בקיץ לשכנע את ולרי זלוז׳ני, המפקד לשעבר של צבא אוקראינה, לא להתמודד מולו. זלוז׳ני סירב והבהיר שירוץ. השבוע הגיש את התפטרותו משגרירות אוקראינה בלונדון, לפי יועצו, ולפי העיתון לא תיאם את הצעד עם לשכת הנשיא. בלשכת זלנסקי טוענים שהמכתב לא הגיע אליהם. מועד לבחירות עוד לא נקבע: הן אמורות להתקיים רק אחרי סוף המלחמה.",
+   "why": "הגנרל הפופולרי מוציא את המאבק על השלטון בקייב מהחדרים הסגורים, בדיוק כשטראמפ לוחץ על הסדר עם רוסיה. מי ינהל את המשא ומתן, ובאיזה מנדט, הופך לשאלה פתוחה.",
+   "source": "Financial Times (דרך RFE/RL ו-Kyiv Post)",
+   "url": "https://rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html",
+   "sources": [
+    {
+     "name": "RFE/RL: זלוז׳ני הגיש התפטרות",
+     "url": "https://rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html"
+    },
+    {
+     "name": "NV: ההצעה של זלנסקי, לפי ה-FT",
+     "url": "https://english.nv.ua/nation/zelenskyy-offered-zaluzhnyi-u-s-ambassador-post-in-2026-50669446.html"
+    },
+    {
+     "name": "Kyiv Post: ההתפטרות",
+     "url": "https://www.kyivpost.com/post/93398"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "ההצעה והתשובה, לפי הפייננשל טיימס",
+    "a": {
+     "t": "זלנסקי",
+     "s": "כל תפקיד, גם שגריר בארה״ב"
+    },
+    "op": "≠",
+    "b": {
+     "t": "זלוז׳ני",
+     "s": "סירב, ומתכוון לרוץ"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1777824492916-37737786e595?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Nadin Nandin / Unsplash",
+    "link": "https://unsplash.com/photos/large-ornate-building-with-columns-and-curved-facade-OhhUx53aIys"
+   }
+  },
+  {
+   "id": "boi-defense-vat",
+   "section": "israel",
+   "kind": "כסף וריבית",
+   "title": "הנגיד: 185 מיליארד לביטחון שווים מע״מ של 25%",
+   "summary": "18% מע״מ היום, 25% מחר: זה המחיר שהציג נגיד בנק ישראל אמיר ירון לתקציב הביטחון שהבטיחה הממשלה החדשה. בכנס של EY ב-15 בדצמבר הציג ירון סימולציה של הבנק: 185 מיליארד שקל בשנה לביטחון ידחפו את החוב ל-93% מהתוצר עד 2035. כדי להחזיק את החוב סביב 70%, נדרשות הכנסות נוספות בהיקף של שבע נקודות מע״מ. הגירעון יטפס לכ-6% מהתוצר, לעומת 3.3% בשנה האחרונה. מסלול קרוב להמלצות ועדת נגל היה מוריד את החוב לכ-65%.",
+   "why": "הנגיד תרגם למספר אחד את מה שההסכמים הקואליציוניים לא אמרו: ביטחון גדול ממומן במסים, בחוב או בקיצוץ. שרת האוצר אביסר בן חורין כבר הזהירה מתקציב ״לא אחראי״. הקרב על תקציב 2027 יכריע מי משלם.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/central-bank-chief-warns-defense-spending-surge-could-push-value-added-tax-to-25",
+   "sources": [
+    {
+     "name": "Times of Israel: מע״מ של 25%",
+     "url": "https://www.timesofisrael.com/central-bank-chief-warns-defense-spending-surge-could-push-value-added-tax-to-25"
+    },
+    {
+     "name": "IntelliNews: חוב של 93% ב-2035",
+     "url": "https://www.intellinews.com/bank-of-israel-governor-warns-new-government-against-defence-budget-hike/"
+    },
+    {
+     "name": "The Arab Weekly: גירעון של 6%",
+     "url": "https://thearabweekly.com/israels-military-ambitions-collide-pressure-rein-public-debt"
+    },
+    {
+     "name": "JFeed: תגובת שרת האוצר",
+     "url": "https://www.jfeed.com/business-and-economy/bank-of-israel-chief-warns-defense-budget"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "יחס החוב לתוצר ב-2035, לפי סימולציית בנק ישראל",
+    "unit": "%",
+    "data": [
+     {
+      "l": "מסלול קרוב לוועדת נגל",
+      "v": 65
+     },
+     {
+      "l": "185 מיליארד ש״ח לביטחון",
+      "v": 93
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1628238289610-b3e59297c303?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Kanchanara / Unsplash",
+    "link": "https://unsplash.com/photos/silver-round-coins-on-brown-textile-L2S3oygdtAU"
+   }
+  },
+  {
+   "id": "google-ftc-ai-free-search",
+   "section": "policy",
+   "kind": "רגולציה",
+   "title": "גוגל תשלם מיליארד דולר, ותיתן לילדים חיפוש בלי בינה מלאכותית",
+   "summary": "לחפש בגוגל בלי שצ׳טבוט יענה לך: עד השבוע זה נשמע כמו נוסטלגיה, ועכשיו זו דרישה של רגולטור. גוגל הסכימה לשלם מיליארד דולר כדי לסגור את טענות רשות הסחר הפדרלית (FTC), שלפיהן הפעילה את Gemini לילדים מתחת לגיל 13 בלי הסכמת הורים. זה הקנס הגבוה אי-פעם לפי חוק פרטיות הילדים האמריקאי, יותר מכפול מ-400 מיליון הדולר של טיקטוק באוגוסט. בתוך שבעה חודשים תצטרך גוגל להציע לילדים חיפוש שמחזיר קישורים וקטעי טקסט, בלי צ׳אט ובלי סיכומי AI. ההסדר עוד צריך אישור של שופט.",
+   "why": "לראשונה רגולטור מחייב ענקית טכנולוגיה לשמר את הגרסה ״הישנה״ של המוצר כזכות. אם המודל יתפשט מילדים למבוגרים, ״בלי AI״ יהפוך לפיצ׳ר, והמרוץ לדחוס בינה מלאכותית לכל מוצר יקבל בלם.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+   "sources": [
+    {
+     "name": "Fortune: מה כולל ההסדר",
+     "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+     "name": "The Next Web: בתי ספר יוכלו לכבות את ה-AI",
+     "url": "https://thenextweb.com/news/google-1b-ftc-coppa-settlement-schools-ai-search-gemini"
+    },
+    {
+     "name": "GovTech: קנס שיא",
+     "url": "https://www.govtech.com/education/k-12/google-to-pay-record-1b-settlement-over-ai-in-schools"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "הקנסות הגדולים לפי חוק פרטיות הילדים האמריקאי",
+    "unit": " מיליון $",
+    "data": [
+     {
+      "l": "טיקטוק, אוגוסט",
+      "v": 400
+     },
+     {
+      "l": "גוגל, דצמבר",
+      "v": 1000,
+      "t": "1 מיליארד $"
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1597933471507-1ca5765185d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Thomas Park / Unsplash",
+    "link": "https://unsplash.com/photos/boy-in-gray-shirt-using-black-laptop-computer-6MePtA9EVDA"
+   }
+  },
+  {
+   "id": "claude-conjectures",
+   "section": "ai",
+   "kind": "מדע ו-AI",
+   "title": "אנתרופיק מפרסמת מאות השערות ביולוגיות, ומשלמת למי שיבדוק אותן",
+   "summary": "גן שאיש לא שם לב אליו, פעיל במוח האדם, הוא אחת ההשערות שמכונה מציעה עכשיו למדענים. אנתרופיק פרסמה ב-17 בדצמבר את Claude Conjectures, קטלוג פתוח של מאות השערות שיצרו צוותים של סוכני Claude מתוך נתוני גנומיקה ציבוריים. החברה מקצה עד 100 מיליון דולר למעבדות שיבדקו אותן: כל פרויקט מקבל 120 אלף דולר במזומן ועוד 100 אלף דולר בקרדיטים. במעבדה של אנתרופיק עצמה נמצאה כבר תמיכה ראשונית לארבע השערות. החברה מודה שחלקן יופרכו, ושאחרות כבר תוארו בעבר.",
+   "why": "הבינה המלאכותית עוברת מתפקיד העוזר לתפקיד מי ששואל את השאלות, וצוואר הבקבוק עובר למעבדה. ב-Nature כבר שואלים אם החברה מעבירה לאחרים את עבודת האימות. גילוי נאות: אנתרופיק היא החברה שמפתחת את Claude.",
+   "source": "Nature",
+   "url": "https://www.nature.com/articles/d41586-026-04156-y",
+   "sources": [
+    {
+     "name": "Nature: מאות ״השערות״ ו-100 מיליון דולר",
+     "url": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+     "name": "Fortune: עשרות אלפי פריצות דרך אפשריות",
+     "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+    },
+    {
+     "name": "R&D World: פרטי המענקים",
+     "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מהנתונים למעבדה",
+    "data": [
+     "סוכני Claude סורקים נתוני גנומיקה",
+     "מאות השערות בקטלוג פתוח",
+     "מעבדות חיצוניות בודקות",
+     "4 כבר קיבלו תמיכה ראשונית"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1579165466741-7f35e4755660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "CDC / Unsplash",
+    "link": "https://unsplash.com/photos/pipette-dripping-liquid-into-glass-vial-IFpQtennlj8"
+   }
+  },
+  {
+   "id": "economist-post-work",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "מה נעשה כשה-AI לא יצטרך אותנו? האקונומיסט מחפש בקטאר ובסן פרנסיסקו",
+   "summary": "בקטאר רוב האזרחים לא צריכים לעבוד, ובסן פרנסיסקו אנשים שיכולים לפרוש מחר עובדים 12 שעות ביום, שישה ימים בשבוע. גיליון החגים של האקונומיסט הופך את שתי הערים למעבדה של עתיד שבו הבינה המלאכותית מספקת כל צורך. בקטאר, עושר הגז מבטיח לאזרחים משרה נוחה והכנסה, רבים פשוט מדשדשים, ומהגרים עושים את העבודה הקשה. בסן פרנסיסקו העושר לא כיבה את הדחף. הטענה המרכזית: בעולם בלי עבודה הבעיה הקשה היא משמעות, לא כסף. הטענה הנגדית החזקה: הכלכלן אלכס טברוק טען השנה שה-AI עד כה רק הוסיף משרות, ושיותר פנאי הוא בשורה, לא משבר.",
+   "why": "הוויכוח על AI תקוע בשאלה כמה משרות ייעלמו. המאמר מזיז אותו לשאלה מה עושים עם הזמן שמתפנה, ולה אין תשובה טכנולוגית. התשובה תלויה בתרבות: חברה שמקדשת עבודה תמציא לעצמה עבודה גם כשאין בה צורך.",
+   "source": "The Economist",
+   "url": "https://ai.lounge.ai/news/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+   "sources": [
+    {
+     "name": "תקציר המאמר: אם ה-AI ייקח את כל המשרות",
+     "url": "https://ai.lounge.ai/news/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
+    },
+    {
+     "name": "תוכן גיליון החגים, 19 בדצמבר",
+     "url": "https://intellicurious.com/2026/12/17/the-economist-magazine-december-19-2026/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שני מודלים לעולם בלי עבודה הכרחית",
+    "a": {
+     "t": "קטאר",
+     "s": "הכנסה מובטחת, רבים מדשדשים"
+    },
+    "op": "או",
+    "b": {
+     "t": "סן פרנסיסקו",
+     "s": "עשירים שעובדים 12 שעות ביום"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1685113872064-de4180a0ea93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Kenny / Unsplash",
+    "link": "https://unsplash.com/photos/a-group-of-tall-buildings-in-a-city-rsMfEFFrgqc"
+   }
+  },
+  {
+   "id": "ai-gratitude-asymmetry",
+   "section": "psych",
+   "kind": "פסיכולוגיה",
+   "spicy": true,
+   "title": "תודה שכתב צ׳טבוט נשמעת מזויפת. כעס של צ׳טבוט כואב באותה מידה",
+   "summary": "גיליתם שמכתב התודה שקיבלתם נכתב בעזרת בינה מלאכותית? הוא איבד חלק מהקסם. גיליתם שמייל זועם נכתב כך? הוא יכאב בדיוק אותו דבר. זו המסקנה של חוקרים מאוניברסיטת מישיגן, שהריצו שני ניסויים עם 1,022 אמריקאים. הודעות חיוביות, כמו הכרת תודה וחברות, נתפסו כפחות כנות ברגע שנחשף שה-AI כתב אותן. הודעות שליליות, כמו ביקורת וכעס, נתפסו אמינות באותה מידה, בלי קשר לכותב. המחקר פורסם ב-Computers in Human Behavior Reports.",
+   "why": "המחיר של קיצור הדרך לא סימטרי: חוסכים זמן בתודה ומאבדים את ערכה, אבל ביקורת שכתבה מכונה פוגעת במלואה. בעולם שבו AI מנסח חלק גדל מההודעות, המחמאות עלולות להתרוקן והעלבונות להישאר.",
+   "source": "University of Michigan / Digital Information World",
+   "url": "https://www.digitalinformationworld.com/2026/12/blog-post.html",
+   "sources": [
+    {
+     "name": "Digital Information World: תודה מול ביקורת",
+     "url": "https://www.digitalinformationworld.com/2026/12/blog-post.html"
+    },
+    {
+     "name": "אוניברסיטת מישיגן: מחקר קודם על הודעות AI",
+     "url": "https://prod.lsa.umich.edu/psych/news-events/all-news/faculty-news/most-people-do-not-realize-when-a-personal-message-they-receive-.html"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה קורה כשמתגלה שה-AI כתב את ההודעה",
+    "a": {
+     "t": "תודה",
+     "s": "נתפסת פחות כנה"
+    },
+    "op": "≠",
+    "b": {
+     "t": "כעס",
+     "s": "נתפס אמין באותה מידה"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1487712010531-65e9aa8b4b1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Aaron Burden / Unsplash",
+    "link": "https://unsplash.com/photos/fountain-pen-next-to-red-thank-you-journal-zunGugEsJCE"
+   }
+  },
+  {
+   "id": "youtube-marquee-font",
+   "section": "design",
+   "kind": "עיצוב",
+   "title": "יוטיוב החליפה את גופן הכותרות, והצופים מתלוננים שקשה לקרוא",
+   "summary": "סביב 8 בדצמבר פתחו צופים רבים את יוטיוב ותהו אם המסך שלהם התכווץ. הכותרות מתחת לסרטונים עברו לגופן צר ומודגש, גרסה של YouTube Marquee, הגופן שנגזר מהלוגו של החברה. לפי ניתוח אחד, הכותרות מוצגות במשקל 600 וברוחב מצומצם, כך שיותר אותיות נדחסות לשורה. ברדיט התלוננו שקשה לסרוק כותרות ארוכות, עצומה ב-Change.org דורשת להחזיר את YouTube Sans, ותוספים לכרום כבר מחזירים אותו. יוטיוב לא אישרה את שם הגופן ולא אמרה אם תחזור בה.",
+   "why": "כשהמותג הופך לגופן של כל הממשק, הזהות מנצחת את הקריאוּת. בפלטפורמה שבה כותרת מכריעה אם ללחוץ, כל אות שנדחסת משנה התנהגות. גם עיצוב ״שקוף״ הוא החלטה עסקית.",
+   "source": "Creative Bloq",
+   "url": "https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it",
+   "sources": [
+    {
+     "name": "Creative Bloq: כן, יש גופן חדש",
+     "url": "https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it"
+    },
+    {
+     "name": "9to5Google: שינוי גופן בדסקטופ ובנייד",
+     "url": "https://9to5google.com/2026/12/10/youtube-just-made-a-substantial-font-change-on-desktop-and-mobile/"
+    },
+    {
+     "name": "1000logos: ״קלסטרופובי ומכוער״",
+     "url": "https://1000logos.net/news/claustrophobic-and-ugly-youtube-quietly-gives-every-video-title-a-font-built-from-its-logo/"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 1,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "הגופן של כותרות הסרטונים",
+    "a": {
+     "t": "YouTube Sans",
+     "s": "הגופן הקודם, פתוח וקריא"
+    },
+    "op": "→",
+    "b": {
+     "t": "YouTube Marquee",
+     "s": "צר ומודגש, נגזר מהלוגו"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1679094837433-32484a621c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "ilgmyzin / Unsplash",
+    "link": "https://unsplash.com/photos/a-red-and-white-play-button-on-a-red-background-GDJjoTSC7M4"
+   }
+  },
+  {
+   "id": "schenectady-last-shul",
+   "section": "jewish",
+   "kind": "קהילות",
+   "title": "בית הכנסת האורתודוקסי האחרון בסקנקטדי נסגר. נשארו 40 משפחות",
+   "summary": "פעם התפללו בבית הכנסת ״בית ישראל״ בסקנקטדי שבמדינת ניו יורק כ-200 משפחות. היום נשארו כ-40, ובקרוב הוא ייסגר. לפי הטיימס אוף ישראל, הרב קבר את הספרים העבריים של הקהילה בבית הקברות שלה. אחרי הסגירה לא תישאר בעיר קהילה אורתודוקסית, וחלק מהמתפללים יעברו ל״אגודת אחים״ הקונסרבטיבית שמעבר לכביש. גם היא הייתה אורתודוקסית, עד 1927. הסגירה היא חלק ממגמה רחבה: קהילות יהודיות בחגורת החלודה האמריקאית מתכווצות.",
+   "why": "המפה היהודית בארה״ב מתרכזת בכמה מוקדים גדולים, והשוליים מתרוקנים. כשהאורתודוקסים האחרונים מצטרפים לקהילה קונסרבטיבית, הגבול בין הזרמים נשחק מתוך הכרח דמוגרפי, לא מאידיאולוגיה.",
+   "source": "The Times of Israel",
+   "url": "https://www.timesofisrael.com/last-orthodox-synagogue-in-new-yorks-schenectady-to-close-after-communitys-decline/",
+   "sources": [
+    {
+     "name": "Times of Israel: בית הכנסת האחרון נסגר",
+     "url": "https://www.timesofisrael.com/last-orthodox-synagogue-in-new-yorks-schenectady-to-close-after-communitys-decline/"
+    },
+    {
+     "name": "WAMC: נשיא הקהילה לשעבר על הסגירה",
+     "url": "https://www.wamc.org/news/2026-11-30/former-congregation-beth-israel-president-discusses-schenectady-synagogues-coming-closure"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "המשפחות בקהילה",
+    "unit": " משפחות",
+    "data": [
+     {
+      "l": "בשיא",
+      "v": 200
+     },
+     {
+      "l": "היום",
+      "v": 40
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1779448270735-e90c0626d699?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Yura Timoshenko / Unsplash",
+    "link": "https://unsplash.com/photos/ornate-interior-of-a-historic-synagogue-with-benches-and-balconies-DBRhdjR7hMo"
+   }
+  },
+  {
+   "id": "ngogo-chimp-war",
+   "section": "tech",
+   "kind": "מדע",
+   "title": "מלחמת אזרחים בין שימפנזים: הקבוצה הגדולה בעולם התפרקה",
+   "summary": "באותו יער באוגנדה, שימפנזים שגדלו יחד מסיירים היום לאורך גבול, יוצאים לפשיטות והורגים זה את זה. קבוצת נגוגו בפארק הלאומי קיבאלה, הגדולה הידועה בטבע, התפצלה לשני מחנות יריבים. לפי המחקר שפורסם ב-Science, נהרגו בסכסוך לפחות שבעה בוגרים ו-17 גורים. החוקרים מעריכים שעימות כזה קורה פעם ב-500 שנה, והמקרה המתועד היחיד לפניו הוא ״מלחמת גומבה״ שתיארה ג׳יין גודול. המלחמה עדיין נמשכת, והאקונומיסט צירף אותה לסיפורי גיליון החגים שלו.",
+   "why": "החוקר הראשי אהרון סנדל נזהר מהשוואות לבני אדם, ומציע שהקבוצה פשוט גדלה מדי. זו בדיוק השאלה המטרידה: האם יש גודל שמעליו חברה מתפרקת, גם בלי אידיאולוגיה, דת או כסף.",
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/two-hundred-chimpanzees-are-embroiled-in-a-civil-war/",
+   "sources": [
+    {
+     "name": "Scientific American: 200 שימפנזים במלחמת אזרחים",
+     "url": "https://www.scientificamerican.com/article/two-hundred-chimpanzees-are-embroiled-in-a-civil-war/"
+    },
+    {
+     "name": "NPR: מה מלמדת מלחמת השימפנזים על התפרקות חברות",
+     "url": "https://www.npr.org/2026/04/09/nx-s1-5775783/what-a-chimpanzee-civil-war-can-teach-us-about-how-societies-fall-apart"
+    },
+    {
+     "name": "Live Science: החוקרים לא יודעים למה",
+     "url": "https://www.livescience.com/animals/primates/chimpanzees-in-uganda-are-locked-in-a-deadly-civil-war-after-their-group-split-apart-and-scientists-dont-know-why"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "כמה נדיר העימות, לפי הערכת החוקרים",
+    "value": "500",
+    "label": "שנים בממוצע בין ״מלחמות אזרחים״ כאלה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1559629304-47a70c8c042e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Satya deep / Unsplash",
+    "link": "https://unsplash.com/photos/two-black-monkeys-xttQG4YyJ6I"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "המחזור ה-15 נפתח · הפועל פתח תקווה ניצחה בטדי ועלתה למקום ה-10",
+   "games": [
+    {
+     "home": "הפועל ירושלים",
+     "away": "הפועל פתח תקווה",
+     "hs": 0,
+     "as": 1,
+     "date": "18.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "לוקה דונצ׳יץ׳ קלע 42 ואוסטין ריבס 35 בניצחון הלייקרס במינסוטה · בוסטון ניצחה שמיני ברציפות",
+   "games": [
+    {
+     "home": "מינסוטה",
+     "away": "הלייקרס",
+     "hs": 116,
+     "as": 131,
+     "date": "19.12"
+    },
+    {
+     "home": "יוטה",
+     "away": "בוסטון",
+     "hs": 129,
+     "as": 144,
+     "date": "19.12"
+    },
+    {
+     "home": "טורונטו",
+     "away": "גולדן סטייט",
+     "hs": 115,
+     "as": 112,
+     "date": "19.12"
+    },
+    {
+     "home": "דטרויט",
+     "away": "קליבלנד",
+     "hs": 118,
+     "as": 109,
+     "date": "19.12"
+    },
+    {
+     "home": "סן אנטוניו",
+     "away": "שיקגו",
+     "hs": 107,
+     "as": 111,
+     "date": "19.12"
+    },
+    {
+     "home": "וושינגטון",
+     "away": "ניו יורק",
+     "hs": 108,
+     "as": 105,
+     "date": "19.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "19.12 06:30",
+ "watchToday": [
+  {
+   "time": "15:00",
+   "comp": "ליגת העל",
+   "match": "הפועל תל אביב – הפועל חיפה",
+   "channel": "ספורט 4",
+   "why": "המקום השלישי רוצה להדביק את הצמרת"
+  },
+  {
+   "time": "18:00",
+   "comp": "ליגת העל",
+   "match": "מכבי פתח תקווה – בני סכנין",
+   "channel": "ערוץ לא אומת",
+   "why": "קרב על אמצע הטבלה"
+  },
+  {
+   "time": "18:00",
+   "comp": "ליגת העל",
+   "match": "עירוני טבריה – עירוני קריית שמונה",
+   "channel": "ערוץ לא אומת",
+   "why": "קרב תחתית: שתיהן עם 9 נקודות"
+  },
+  {
+   "time": "19:30",
+   "comp": "ליגת העל",
+   "match": "מכבי נתניה – בית״ר ירושלים",
+   "channel": "ספורט 2",
+   "why": "מאבק ישיר על המקום החמישי"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "note": "עודכנה לפי משחק הפתיחה של המחזור ה-15 (18.12) · שאר משחקי המחזור היום ומחר",
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "14",
+      "+9",
+      "29"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "14",
+      "+16",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "14",
+      "+4",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי נתניה",
+     "vals": [
+      "14",
+      "+10",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "14",
+      "+1",
+      "19"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "14",
+      "-6",
+      "16"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "14",
+      "-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "14",
+      "-16",
+      "10"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "עירוני טבריה",
+     "vals": [
+      "14",
+      "-5",
+      "9"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "14",
+      "-11",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "פרמייר ליג",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי משחקי 13.12 · חלק מהמאזנים לא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "15",
+      "10-4-1",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "15",
+      "8-4-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "15",
+      "8-3-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "15",
+      "7-5-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ברנטפורד",
+     "vals": [
+      "15",
+      "6-7-2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "צ'לסי",
+     "vals": [
+      "15",
+      "7-2-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בורנמות'",
+     "vals": [
+      "14",
+      "6-4-4",
+      "22"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "15",
+      "6-4-5",
+      "22"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אסטון וילה",
+     "vals": [
+      "15",
+      "5-7-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "לידס",
+     "vals": [
+      "14",
+      "5-6-3",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "14",
+      "5-5-4",
+      "20"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "13",
+      "4-6-3",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "15",
+      "4-6-5",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "14",
+      "3-5-6",
+      "14"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "פולהאם",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "איפסוויץ'",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "קובנטרי",
+     "vals": [
+      "13",
+      "4-0-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "14",
+      "3-1-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "14",
+      "1-5-8",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "ללא שינוי מאז המהדורה הקודמת · עודכנה לפי משחקי 13.12 · חלק מהמאזנים לא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "17",
+      "16-0-1",
+      "48"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "17",
+      "13-1-3",
+      "40"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "17",
+      "11-2-4",
+      "35"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "16",
+      "8-1-7",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "16",
+      "7-3-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "15",
+      "5-6-4",
+      "21"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אלאבס",
+     "vals": [
+      "16",
+      "5-6-5",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "16",
+      "5-4-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "16",
+      "4-5-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "15",
+      "3-7-5",
+      "16"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "14",
+      "4-3-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "16",
+      "3-4-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "16",
+      "0-5-11",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "לא עודכנה לפי משחקי הלילות האחרונים · ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "בוסטון",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "9"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "11",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "13",
+      "11"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "14"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "9",
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "לא עודכנה לפי משחקי הלילות האחרונים · ייתכנו פערים מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "20",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "14",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "13",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "12",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
