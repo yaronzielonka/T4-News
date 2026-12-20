@@ -1,0 +1,1709 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T04:57:13Z",
+ "no": 42,
+ "title": "טראמפ לסיאול: תמחקו את העודף המסחרי, או שהחיילים חוזרים",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1522735856-4f1dc00fb0f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Chuanchai Pundej / Unsplash",
+  "link": "https://unsplash.com/photos/soldiers-on-top-of-battle-tanks-0imZsFe41zM"
+ },
+ "singles": [
+  {
+   "text": "הסנאט בפיליפינים הדיח את סגנית הנשיאה שרה דוטרטה, ברוב של 15 מול 4, באישום של עושר בלתי מוסבר. היא נפסלה לכל משרה ציבורית לכל חייה, וזו הפעם הראשונה שסגן נשיא מודח במשפט כזה.",
+   "why": "שושלת דוטרטה, שנטתה לבייג׳ינג, מאבדת את המועמדת שנחשבה מובילה ל-2028, ומנילה נשארת קרובה לוושינגטון."
+  },
+  {
+   "text": "הנפט התעורר: ברנט עלה בכ-3.5% לכ-86 דולר לחבית, אחרי פגיעות במכליות ליד הורמוז וירידה מפתיעה במלאי בארה״ב. רק ימים קודם נגע בשפל של ארבעה חודשים, 82.6 דולר.",
+   "why": "אם פרמיית הסיכון חוזרת לשוק, האינפלציה שהבנקים המרכזיים נלחמים בה תקבל דחיפה מכיוון האנרגיה."
+  },
+  {
+   "text": "לפי ניתוח של הפייננשל טיימס, תשעה בנקים בוול סטריט צופים בממוצע שה-S&P 500 יגיע ל-8,500 נקודות בסוף 2027, כ-16% מעל סגירת יום שישי. אחד האנליסטים מעריך שהפד יפסיק להעלות ריבית במרץ.",
+   "why": "קונצנזוס כזה אופטימי מניח שה-AI ימשיך להחזיק את השוק. כשכולם מסכימים, ההפתעה מגיעה בדרך כלל מהצד השני."
+  },
+  {
+   "text": "צה״ל סגר בשבת יותר מ-50 מחסומים ברחבי הגדה המערבית, בהם ברמאללה, שכם וקלקיליה. לפי הארץ, בשבוע האחרון נעצרו יותר מ-230 פלסטינים במבצע נגד חמאס והג׳יהאד האסלאמי.",
+   "why": "הסגר פוגע בפרנסה של מאות אלפים בגדה, והמחיר הכלכלי עלול להזין את האלימות שהמבצע נועד לבלום."
+  }
+ ],
+ "polymarket": {
+  "question": "האם ״הנוקמים: יום הדין״ ירשום את סוף שבוע הפתיחה הגדול של 2026?",
+  "statement": "ש״הנוקמים: יום הדין״ ירשום את פתיחת השנה הגדולה בקופות",
+  "prob": 56,
+  "change": -40,
+  "changeLabel": "בשבוע",
+  "points": [
+   {
+    "l": "לפני שבוע",
+    "v": 96
+   },
+   {
+    "l": "17.12",
+    "v": 37
+   },
+   {
+    "l": "18.12",
+    "v": 56
+   }
+  ],
+  "related": "doomsday-box-office",
+  "url": "https://unusualwhales.com/news/polymarket-avengers-doomsday-best-opening-weekend-odds-2026-12-18",
+  "source": "Polymarket · לפי Unusual Whales, 18.12, לפני נתוני יום שישי · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "korea-troops-trade",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "טראמפ ללי: תמחקו את העודף המסחרי, או שהחיילים חוזרים הביתה",
+   "summary": "בארוחה במאר-א-לאגו ביום חמישי הניח טראמפ על השולחן מול נשיא דרום קוריאה, לי ג׳ה-מיונג, משוואה פשוטה: 28,500 חיילים אמריקאים מול גירעון סחר של 90 מיליארד דולר. ״אנחנו לא מקבלים כלום״, אמר, ואיים להוציא את הכוחות אם סיאול לא תשלם יותר ולא תמחק את העודף שלה. סיאול משלמת השנה 1.52 טריליון וון, כ-1.1 מיליארד דולר, על החזקת הכוחות. לי השיב שתקציב הביטחון יעלה בהדרגה ל-3.5% מהתוצר, ופקידים בסיאול הרגיעו שאין נסיגה קרובה. ברקע: איום במכסים והתחייבות קוריאנית להשקיע 350 מיליארד דולר בארה״ב.",
+   "why": "ברית הופכת לחשבונית: ההגנה האמריקאית מתומחרת מול מאזן הסחר, וכל בעלת ברית תקבל בסוף הצעת מחיר. ישראל, שנשענת על סיוע וחימוש אמריקאי, צריכה להניח שהשאלה ״מה אנחנו מקבלים?״ תגיע גם אליה.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+   "sources": [
+    {
+     "name": "SCMP: ״אנחנו לא מקבלים כלום״",
+     "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit"
+    },
+    {
+     "name": "Reuters: האיום לפני השיחות עם לי",
+     "url": "https://x.com/Reuters/status/2134082534367711253"
+    },
+    {
+     "name": "אל-ג׳זירה: האיום והגירעון",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+    },
+    {
+     "name": "Fox News: סחר ועלויות צבאיות",
+     "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "המשוואה שטראמפ הציב בפני סיאול",
+    "a": {
+     "t": "28,500",
+     "s": "חיילים אמריקאים בקוריאה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "90 מיליארד $",
+     "s": "גירעון הסחר של ארה״ב עם סיאול"
+    },
+    "label": "סיאול משלמת כ-1.1 מיליארד דולר בשנה על החזקת הכוחות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1522735856-4f1dc00fb0f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Chuanchai Pundej / Unsplash",
+    "link": "https://unsplash.com/photos/soldiers-on-top-of-battle-tanks-0imZsFe41zM"
+   }
+  },
+  {
+   "id": "iran-backchannel-srivastava",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "איש עסקים שנתבע על הונאה העביר מסרים בין וושינגטון לטהרן",
+   "summary": "גאוראב סריווסטאווה, איש עסקים בן 36 שנולד בהודו, הציג למקורביו מכתב של משרד האוצר האמריקאי שנראה כאילו הוא מכיר בו כמתווך לא רשמי מול איראן. לפי הפייננשל טיימס, הוא שימש ערוץ בין וושינגטון לטהרן לפחות מספטמבר, ולפי Axios נפגש עם סגן הנשיא ונס ועם שר האוצר בסנט. הוא טען לקשר ליו״ר הפרלמנט האיראני קאליבאף, דרך איש עסקים סיני. בעבר שימש מודיע של ה-FBI, שהטיל ספק באמינותו, ושותפים לשעבר טוענים שהתחזה לאיש CIA. קטאר, פקיסטן ואיחוד האמירויות, המתווכות הרשמיות, התנגדו לערוץ, ואפילו וויטקוף הסכים בסוף שזה רעיון רע.",
+   "why": "כשהמגעים עם איראן עוברים דרך מתווכים פרטיים, מי שמחזיק בטלפון קובע מה נשמע בכל צד. לישראל זה מזכיר שחלק מההחלטות על איראן נולדות בערוצים שאיש לא בודק.",
+   "source": "Financial Times · Axios",
+   "url": "https://axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump",
+   "sources": [
+    {
+     "name": "Axios: נפגש עם ונס ובסנט",
+     "url": "https://axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump"
+    },
+    {
+     "name": "אל-ג׳זירה: איך ״נוכל״ לכאורה הפך למתווך",
+     "url": "https://aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks"
+    },
+    {
+     "name": "Outlook India: מי הוא סריווסטאווה",
+     "url": "https://www.outlookindia.com/international/who-is-gaurav-srivastava-the-india-born-businessman-in-trumps-iran-backchannel"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "איך מגיע מסר מהאוצר האמריקאי לטהרן",
+    "data": [
+     "פקידי האוצר בוושינגטון",
+     "גאוראב סריווסטאווה",
+     "איש עסקים סיני",
+     "סביבת יו״ר הפרלמנט קאליבאף"
+    ],
+    "label": "לפי FT ו-Axios. המתווכות הרשמיות התנגדו"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1523292562811-8fa7962a78c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Katie Moum / Unsplash",
+    "link": "https://unsplash.com/photos/white-concrete-building-under-sky-o0kbc907i20"
+   }
+  },
+  {
+   "id": "draft-arrests-freeze",
+   "section": "jewish",
+   "kind": "דת ומדינה",
+   "title": "הממשלה מקפיאה היום את מעצרי העריקים. הפצ״ר: אי אפשר לפטור מגזר אחד",
+   "summary": "״אין שום דרך לפטור מגזר אחד ולא אחר ממעצרים״, אמר הפרקליט הצבאי הראשי בדיון פנימי, בנוכחות הרמטכ״ל. היום תצביע הממשלה בדיוק על זה: מדיניות אכיפה חדשה מול עריקים ומשתמטים, שתקפיא בפועל את המעצרים עד שיעבור חוק גיוס. שר הביטחון ימנה בתוך שבעה ימים ועדה לניסוח החוק, אבל אין בהחלטה יעדי גיוס, גיל פטור או סנקציות. לפי ישראל היום, המעצרים הכריעו את המשא ומתן בין יהדות התורה למפלגת ״ישר!״ של איזנקוט. אמש נאם נתניהו בווידאו בהפגנת ימין בקפלן, הבטיח ״רק התחלנו״, ושישה שוטרים נפצעו בעימותים.",
+   "why": "חובת הגיוס נשארת על הנייר, והאכיפה נעלמת בשטח. הממשלה קונה יציבות קואליציונית, ומשלמת במחלוקת על שוויון בנטל, ואולי גם בבג״ץ.",
+   "source": "מעריב · וואלה · מאקו",
+   "url": "https://www.maariv.co.il/news/politics/article-1400385",
+   "sources": [
+    {
+     "name": "מעריב: מבחן הגיוס הראשון של איזנקוט",
+     "url": "https://www.maariv.co.il/news/politics/article-1400385"
+    },
+    {
+     "name": "וואלה: ההחלטה שתובא לממשלה",
+     "url": "https://www.walla.co.il/news/politics/383966541"
+    },
+    {
+     "name": "מאקו: האזהרה בצה״ל",
+     "url": "https://www.mako.co.il/news-military/2026_q4/Article-1bd6a6863b572a1034.htm"
+    },
+    {
+     "name": "ישראל היום: המעצרים הכריעו",
+     "url": "https://www.israelhayom.co.il/news/politics/article/22088492"
+    },
+    {
+     "name": "כלכליסט: העימותים בקפלן",
+     "url": "https://www.calcalist.co.il/local_news/article/rj9scivbmx"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "מה יש בהחלטה, ומה אין בה",
+    "data": [
+     {
+      "l": "יש: ועדה לחוק גיוס בתוך 7 ימים",
+      "v": 1
+     },
+     {
+      "l": "יש: מדיניות אכיפה חדשה",
+      "v": 1
+     },
+     {
+      "l": "אין: יעדי גיוס",
+      "v": 1
+     },
+     {
+      "l": "אין: גיל פטור וסנקציות",
+      "v": 1
+     }
+    ],
+    "label": "לפי וואלה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1766537642779-77309d4dfdd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Aharon Luria / Unsplash",
+    "link": "https://unsplash.com/photos/men-stand-near-wall-of-lit-lanterns-at-night-ZUmfnEbtZfg"
+   }
+  },
+  {
+   "id": "economist-hungary",
+   "section": "geo",
+   "kind": "קריאה ארוכה",
+   "title": "האקונומיסט בחר בהונגריה: כך מדינה מתאוששת מ-16 שנות אורבן",
+   "summary": "בשנה שעברה קיבלה סוריה את התואר. השנה גברה הונגריה על ונצואלה, נפאל, קנדה וסרביה, והפכה ל״מדינת השנה״ של האקונומיסט. הטענה המרכזית: הבוחרים סיימו באפריל 16 שנים של ויקטור אורבן, וממשלת פטר מאג׳אר מחזירה מהר את המוסדות הדמוקרטיים. היא מגבירה את המאבק בשחיתות, פותחת את המכרזים הציבוריים לשקיפות ומשיבה כספים מהאיחוד האירופי. הטענה הנגדית החזקה באה מהימין ההונגרי: מאג׳אר דומה לאורבן ביחסו לכוח, והפרס משקף הטיה פוליטית. גם המגזין עצמו מודה שמאג׳אר ״רחוק משלמות״.",
+   "why": "הונגריה הייתה הדגם של ״הדמוקרטיה הבלתי-ליברלית״, ועכשיו היא מבחן הפוך: האם אפשר לשקם מוסדות בלי להשתמש באותם כלים שפירקו אותם. התשובה תשפיע על אירופה כולה, וגם על ויכוחים מקבילים בישראל.",
+   "source": "The Economist",
+   "url": "https://x.com/TheEconomist/status/2134242353992835449",
+   "sources": [
+    {
+     "name": "האקונומיסט: למה הונגריה",
+     "url": "https://x.com/TheEconomist/status/2134242353992835449"
+    },
+    {
+     "name": "Kyiv Post: התפנית הדמוקרטית",
+     "url": "https://www.kyivpost.com/post/93427"
+    },
+    {
+     "name": "444.hu: הדיווח ההונגרי",
+     "url": "https://444.hu/2026/12/17/az-economist-magyarorszagot-valasztotta-az-ev-orszaganak"
+    },
+    {
+     "name": "Hungarian Conservative: הביקורת",
+     "url": "https://www.hungarianconservative.com/articles/current/the-economist-hungary-country-of-the-year/"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "הוויכוח על הבחירה",
+    "a": {
+     "t": "שיקום",
+     "s": "שקיפות במכרזים, כספי האיחוד חוזרים"
+    },
+    "op": "מול",
+    "b": {
+     "t": "אותו סגנון",
+     "s": "המבקרים: מאג׳אר דומה לאורבן ביחסו לכוח"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1616432902940-b7a1acbc60b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Ervin Lukacs / Unsplash",
+    "link": "https://unsplash.com/photos/hungarian-parliament-building-in-budapest-sMyQb3i9bNA"
+   }
+  },
+  {
+   "id": "epstein-veto-override",
+   "section": "policy",
+   "kind": "מאחורי הקלעים",
+   "title": "415 מול 5: הקונגרס עקף לראשונה וטו של טראמפ, בגלל אפשטיין",
+   "summary": "פחות מ-12 שעות עברו מהרגע שהגיע לקונגרס מכתב הווטו של טראמפ ועד שהבית הצביע לעקוף אותו, 415 מול 5. גם יו״ר הבית מייק ג׳ונסון, מבעלי בריתו הקרובים, הצביע בעד. הסנאט הצטרף ברוב של 98 מול 1. זו הפעם הראשונה בכהונה השנייה שהקונגרס עוקף וטו של טראמפ, ימים לפני סיום כהונת הקונגרס ה-119. החוק מאפשר לחברי קונגרס, לתובעים במדינות ולנפגעות אפשטיין לתבוע את משרד המשפטים כדי לחייב אותו לפרסם עוד מסמכים. משרד המשפטים טוען שהחוק אינו חוקתי ומתכוון להיאבק בו, ותובע המדינה של אוקלהומה כבר הגיש תביעה.",
+   "why": "המפלגה הרפובליקנית הוכיחה שיש נושא אחד שבו היא לא מצייתת לנשיא. השאלה הבאה היא אם הסדק יישאר מוגבל לאפשטיין, או שיתרחב למכסים, לאוקראינה ולתקציב בקונגרס החדש.",
+   "source": "NBC News",
+   "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+   "sources": [
+    {
+     "name": "NBC: הקונגרס עוקף את הווטו",
+     "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+    },
+    {
+     "name": "CBS: הבית והסנאט",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+     "name": "Yahoo: למה המאבק המשפטי לא נגמר",
+     "url": "https://www.yahoo.com/news/politics/article/congress-overrode-trumps-epstein-bill-veto-heres-why-the-legal-fight-is-not-over-191410904.html"
+    },
+    {
+     "name": "WTTW/AP: החוק נכנס לתוקף",
+     "url": "https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "גלובס",
+     "title": "קטע כלכלי",
+     "type": "podcast",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "ההצבעות על עקיפת הווטו",
+    "unit": "קולות",
+    "data": [
+     {
+      "l": "בית הנבחרים: בעד",
+      "v": 415
+     },
+     {
+      "l": "בית הנבחרים: נגד",
+      "v": 5
+     },
+     {
+      "l": "סנאט: בעד",
+      "v": 98
+     },
+     {
+      "l": "סנאט: נגד",
+      "v": 1
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1775147514417-b9b6d50c7b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Alexandra Tran / Unsplash",
+    "link": "https://unsplash.com/photos/the-united-states-capitol-building-under-a-clear-blue-sky-4hlTbLU70Cc"
+   }
+  },
+  {
+   "id": "atlantic-shortcut",
+   "section": "tech",
+   "kind": "מדע",
+   "title": "מים מאנטארקטיקה מטפסים 2 ק״מ בסדק בקרקעית האוקיינוס",
+   "summary": "בקרקעית האוקיינוס האטלנטי, מול חופי ברזיל, עובר סדק בשם אזור השבר של ריו דה ז׳ניירו, ודרכו מים קרים מאנטארקטיקה עושים קיצור דרך. מחקר חדש ב-Nature, שנשען על 22 שנים של מדידות זרמים, מראה שחלק מהמים האלה מטפסים יותר מ-2,000 מטר וחוצים מזרחה לאגן אנגולה. עד היום הניחו המודלים שהם ממשיכים צפונה, עד קו המשווה. מדובר בכ-130 אלף מטרים מעוקבים בשנייה. החוקרים מאוניברסיטת אקסטר מדגישים שהממצא אינו תחזית חדשה לקריסת זרם הגולף, אלא תיקון למפה.",
+   "why": "זרם ההיפוך האטלנטי מווסת את האקלים של אירופה ואת מחזור הגשמים בעולם. אם המודלים מפספסים מסלולים כאלה, גם התחזיות על היחלשותו, ועל מחיר האנרגיה והחקלאות, פחות מדויקות ממה שחשבנו.",
+   "source": "Nature · EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1156164",
+   "sources": [
+    {
+     "name": "אוניברסיטת אקסטר: קיצור דרך באטלנטי",
+     "url": "https://www.eurekalert.org/news-releases/1156164"
+    },
+    {
+     "name": "ECO Magazine: ״הארובה״ האנטארקטית",
+     "url": "https://ecomagazine.com/news/research/scientists-discover-antarctic-water-chimney-rising-in-the-atlantic-ocean"
+    },
+    {
+     "name": "Karmactive: עלייה של 2,000 מטר",
+     "url": "https://www.karmactive.com/antarctic-bottom-water-rising-atlantic-ridge-study/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "המסלול שהתגלה",
+    "data": [
+     "מים קרים יוצאים מאנטארקטיקה",
+     "זורמים לאורך קרקעית אגן ברזיל",
+     "מטפסים 2,000 מטר בסדק ריו דה ז׳ניירו",
+     "חוצים מזרחה לאגן אנגולה"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1530053969600-caed2596d242?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Cristian Palmer / Unsplash",
+    "link": "https://unsplash.com/photos/clear-blue-body-of-water-XexawgzYOBc"
+   }
+  },
+  {
+   "id": "doomsday-box-office",
+   "section": "culture",
+   "kind": "קולנוע וכסף",
+   "title": "הנוקמים שברו שיא של 180 מיליון ביום. הקהל נתן להם B",
+   "summary": "75 מיליון דולר מהקרנות של חמישי בלילה, ועוד 105 מיליון ביום שישי: ״הנוקמים: יום הדין״ הפך לסרט הראשון שגורף יותר מ-100 מיליון דולר ביום שישי של הבכורה. ההערכות לסוף השבוע נעות סביב 370 עד 388 מיליון דולר, מעל השיא של 360 מיליון שקבע ספיידרמן בקיץ. בעולם כולו הצטברו כבר 533 מיליון. אבל הקהל פחות התלהב: ציון CinemaScore של B, אחרי A או A+ לכל ארבעת סרטי הנוקמים הקודמים. בסין הסרט עלה כבר ב-16 בדצמבר, ו״חולית 3״ נדחה שם ל-31 בדצמבר כדי לפנות לו את מסכי ה-IMAX.",
+   "why": "הוליווד לומדת שאפשר למכור כרטיסים בעוצמה של מותג גם כשהמוצר מאכזב, אבל ציון B מנבא ירידה חדה בשבוע השני. ובסין, מי שמחליט איזה סרט יקבל את המסכים הגדולים הוא הרגולטור, לא השוק.",
+   "source": "The Hollywood Reporter",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
+   "sources": [
+    {
+     "name": "Hollywood Reporter: שיא של 180 מיליון",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/"
+    },
+    {
+     "name": "TheWrap: יום שישי ראשון מעל 100 מיליון",
+     "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-first-100-million-plus-box-office-friday/"
+    },
+    {
+     "name": "Yahoo: השיאים וציון הקהל",
+     "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-box-office-numbers-232728717.html"
+    },
+    {
+     "name": "Axios: סין מתחמקת מהעימות עם ״חולית״",
+     "url": "https://www.axios.com/2026/12/15/imax-china-dunesday-avengers-dune"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "פתיחות סוף שבוע בצפון אמריקה",
+    "unit": "מיליון $",
+    "data": [
+     {
+      "l": "ספיידרמן (השיא הנוכחי)",
+      "v": 360
+     },
+     {
+      "l": "יום הדין: הערכה נמוכה",
+      "v": 370
+     },
+     {
+      "l": "יום הדין: הערכה גבוהה",
+      "v": 388
+     }
+    ],
+    "label": "הערכות לפי נתוני יום שישי"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1608170825938-a8ea0305d46c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Felipe Bustillo / Unsplash",
+    "link": "https://unsplash.com/photos/2-women-sitting-on-blue-leather-chair-holding-white-and-red-plastic-cups-4VDRCoNuvE0"
+   }
+  },
+  {
+   "id": "car-screen-fonts",
+   "section": "design",
+   "kind": "טיפוגרפיה",
+   "spicy": true,
+   "title": "גופן אחד על מסך הרכב, ו-60% יותר טעויות בקריאה",
+   "summary": "במהירות של 105 קמ״ש, מכונית עוברת יותר מ-18 מטר בזמן שהנהג מציץ במסך. חוקרי אוניברסיטת סנטרל פלורידה הושיבו נהגים בסימולטור והחליפו רק את הגופן על המסך. עם Eurostile, הגופן העתידני והמרובע שאוהבים בתעשיית הרכב, טעו הנהגים ב-60% יותר, הגיבו לאט יותר ב-18% והביטו במסך זמן ארוך יותר ב-9.1%, לעומת Neue Frutiger. כל הגופנים הותאמו לאותו גובה אותיות, כך שההבדל הוא בצורה בלבד. המדגם קטן, 30 צעירים, אבל הוא מתיישב עם מחקר קודם של MIT.",
+   "why": "המעבר למסכי מגע ברכב הפך את הטיפוגרפיה לשאלה בטיחותית. יצרנים בוחרים גופן לפי תדמית, והמחיר נמדד במטרים של נסיעה בלי עיניים על הכביש.",
+   "source": "UCF News",
+   "url": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/",
+   "sources": [
+    {
+     "name": "UCF: הגופן משפיע על מהירות ודיוק",
+     "url": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/"
+    },
+    {
+     "name": "PR Newswire: ההודעה על המחקר",
+     "url": "https://prnewswire.com/news-releases/typeface-choice-affects-how-quickly-and-accurately-drivers-read-in-car-screens-302971029.html"
+    },
+    {
+     "name": "The Autopian: הגופן הגרוע ביותר",
+     "url": "https://theautopian.com/bad-typography-makes-driving-more-dangerous-according-to-study-and-also-duh"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "Eurostile לעומת Neue Frutiger",
+    "unit": "%",
+    "signed": true,
+    "data": [
+     {
+      "l": "טעויות קריאה",
+      "v": 60,
+      "t": "+60%"
+     },
+     {
+      "l": "זמן תגובה",
+      "v": 18,
+      "t": "+18%"
+     },
+     {
+      "l": "זמן מבט במסך",
+      "v": 9.1,
+      "t": "+9.1%"
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1597386601945-8980df52c3dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "McCarthy Beckan / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-yellow-analog-speedometer-BKM4T2BLlFE"
+   }
+  },
+  {
+   "id": "teens-homework-ai",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "בני נוער עם צ׳טבוט לשיעורי בית: 9 נקודות פחות במבחן קוגניטיבי",
+   "summary": "החוקרים לא שאלו את בני הנוער אם הם משתמשים בבינה מלאכותית. הם בדקו אילו אפליקציות מותקנות להם בטלפון. מחקר שפורסם ב-15 בדצמבר ב-BMC Medicine מצא שבני נוער אמריקאים עם אפליקציות לשיעורי בית, כמו Brainly ו-Gauth, קיבלו בממוצע 8.83 נקודות פחות במדד קוגניטיבי משולב, גם אחרי שקלול הרקע המשפחתי. דווקא צ׳טבוטים כלליים ובני לוויה וירטואליים לא הראו קשר מובהק. החוקר הראשי מזהיר: המחקר לא מוכיח שה-AI מוריד אינטליגנציה. ייתכן שבני נוער שמתקשים הם אלה שמחפשים את העזרה.",
+   "why": "אם ההשפעה אמיתית, הבעיה איננה הבינה המלאכותית אלא כלי שנותן תשובה במקום ללמד. מחקר אחר מצא שמורה AI שמסרב לגלות תשובות לא פגע בציונים, וזו בדיוק ההכרעה שמערכות החינוך יצטרכו לקבל.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+   "sources": [
+    {
+     "name": "PsyPost: פער של כמעט 9 נקודות",
+     "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/"
+    },
+    {
+     "name": "EdSource: סימנים לעיכוב קוגניטיבי",
+     "url": "https://edsource.org/ai-chatbot-use-by-children-shows-signs-of-cognitive-stunting-researchers-say"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "הפער במדד הקוגניטיבי המשולב",
+    "value": "8.83-",
+    "label": "נקודות, למשתמשי אפליקציות לשיעורי בית"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1637580724561-ee200f66dae3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Standsome Worklifestyle / Unsplash",
+    "link": "https://unsplash.com/photos/a-woman-sitting-at-a-desk-writing-on-a-piece-of-paper-n69F9zXJ8bk"
+   }
+  },
+  {
+   "id": "adobe-ai-off-switch",
+   "section": "ai",
+   "kind": "אסטרטגיה",
+   "title": "אדובי הוסיפה כפתור חדש לפוטושופ: כיבוי הבינה המלאכותית",
+   "summary": "שנים שכנעה אדובי את המעצבים שהם צריכים בינה מלאכותית גנרטיבית. השבוע היא נתנה להם דרך להיפטר ממנה. ב-16 בדצמבר הוסיפה החברה לפוטושופ וללייטרום הגדרה אחת שמכבה את כל התכונות הגנרטיביות, בעוד שכלי AI ותיקים, כמו בחירת אובייקט ומיסוך, ממשיכים לעבוד. אילוסטרייטור ואינדיזיין יקבלו את המתג בינואר, ופרימייר בהמשך. קנבה עשתה מהלך דומה חודש קודם. אבל ברירת המחדל נשארת ״פועל״, והמבקרים אומרים שתיבת סימון לא מבטלת שנים של דחיפה.",
+   "why": "עייפות מ-AI הפכה לטיעון מכירה: כשהלקוחות המקצועיים דורשים שליטה, החברות מוותרות על חלק מהשימוש כדי לשמור עליהם. מי שבונה מוצר על ״AI בכל מקום״ צריך לתמחר גם את הלקוח שרוצה לכבות.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "sources": [
+    {
+     "name": "TechCrunch: אפשר לכבות",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+     "name": "הבלוג של אדובי",
+     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+     "name": "Creative Boom: מתג כיבוי למקצוענים",
+     "url": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/"
+    },
+    {
+     "name": "PCWorld: הביקורת",
+     "url": "https://www.pcworld.com/article/3315310/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "לוח הזמנים של המתג",
+    "data": [
+     "דצמבר: פוטושופ ולייטרום",
+     "ינואר: אילוסטרייטור ואינדיזיין",
+     "אביב: פרימייר ואפטר אפקטס",
+     "אחר כך: ווב ומובייל"
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1511385348-a52b4a160dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "James McKinven / Unsplash",
+    "link": "https://unsplash.com/photos/macbook-pro-tpuAo8gVs58"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "המחזור ה-15 · נתניה ניצחה את בית״ר ועלתה למקום הרביעי · היום: באר שבע–רמת גן, מחר: מכבי חיפה–מכבי ת״א",
+   "games": [
+    {
+     "home": "מכבי נתניה",
+     "away": "בית\"ר ירושלים",
+     "hs": 3,
+     "as": 1,
+     "date": "19.12"
+    },
+    {
+     "home": "מכבי פתח תקווה",
+     "away": "בני סכנין",
+     "hs": 2,
+     "as": 2,
+     "date": "19.12"
+    },
+    {
+     "home": "עירוני טבריה",
+     "away": "עירוני קריית שמונה",
+     "hs": 0,
+     "as": 2,
+     "date": "19.12"
+    },
+    {
+     "home": "הפועל תל אביב",
+     "away": "הפועל חיפה",
+     "hs": 1,
+     "as": 1,
+     "date": "19.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "ניוקאסל ניצחה 1:4 בברנטפורד · ליברפול גברה על טוטנהאם · ארסנל עוד לא שיחקה במחזור",
+   "games": [
+    {
+     "home": "ליברפול",
+     "away": "טוטנהאם",
+     "hs": 2,
+     "as": 1,
+     "date": "19.12"
+    },
+    {
+     "home": "מנצ'סטר סיטי",
+     "away": "האל סיטי",
+     "hs": 2,
+     "as": 1,
+     "date": "19.12"
+    },
+    {
+     "home": "לידס",
+     "away": "פולהאם",
+     "hs": 3,
+     "as": 0,
+     "date": "19.12"
+    },
+    {
+     "home": "בורנמות'",
+     "away": "קובנטרי",
+     "hs": 1,
+     "as": 1,
+     "date": "19.12"
+    },
+    {
+     "home": "ברנטפורד",
+     "away": "ניוקאסל",
+     "hs": 1,
+     "as": 4,
+     "date": "19.12"
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "note": "רפיניה כבש אחרי 34 שניות · ברצלונה ניצחה בעשרה שחקנים ופתחה פער של 11 נקודות",
+   "games": [
+    {
+     "home": "ברצלונה",
+     "away": "ריאל סוסיאדד",
+     "hs": 3,
+     "as": 0,
+     "date": "19.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "קופר פלאג קלע 48 נקודות בניצחון דאלאס · פורטלנד מחקה פיגור של 12 וניצחה בהארכה",
+   "games": [
+    {
+     "home": "דאלאס",
+     "away": "שיקגו",
+     "hs": 128,
+     "as": 107,
+     "date": "20.12"
+    },
+    {
+     "home": "שארלוט",
+     "away": "פורטלנד",
+     "hs": 108,
+     "as": 119,
+     "date": "20.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "20.12 06:00",
+ "watchToday": [
+  {
+   "time": "20:15",
+   "comp": "ליגת העל",
+   "match": "הפועל באר שבע – הפועל רמת גן",
+   "channel": "ספורט 2",
+   "why": "ניצחון יעלה את האלופה למקום השני"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "עודכנה לפי משחקי 18–19.12 · מכבי חיפה ובית״ר שוות בנקודות ובהפרש · באר שבע, רמת גן, מכבי חיפה ומכבי ת״א טרם שיחקו במחזור",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "14",
+      "+9",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "14",
+      "-16",
+      "10"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "note": "עודכנה לפי משחקי 19.12 על בסיס הטבלה הקודמת · לא אומתה מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "15",
+      "10-4-1",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ליברפול",
+     "vals": [
+      "16",
+      "8-5-3",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ברייטון",
+     "vals": [
+      "15",
+      "8-3-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ניוקאסל",
+     "vals": [
+      "16",
+      "7-4-5",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "16",
+      "6-7-3",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "לידס",
+     "vals": [
+      "15",
+      "6-6-3",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "צ'לסי",
+     "vals": [
+      "15",
+      "7-2-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "בורנמות'",
+     "vals": [
+      "15",
+      "6-5-4",
+      "23"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אסטון וילה",
+     "vals": [
+      "15",
+      "5-7-3",
+      "22"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "15",
+      "5-5-5",
+      "20"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "האל סיטי",
+     "vals": [
+      "14",
+      "4-6-4",
+      "18"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "15",
+      "4-6-5",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "14",
+      "3-5-6",
+      "14"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "קובנטרי",
+     "vals": [
+      "14",
+      "4-1-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "פולהאם",
+     "vals": [
+      "16",
+      "2-7-7",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סנדרלנד",
+     "vals": [
+      "15",
+      "3-4-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "איפסוויץ'",
+     "vals": [
+      "13",
+      "3-3-7",
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "14",
+      "3-1-10",
+      "10"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "14",
+      "1-5-8",
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "league": "לה ליגה",
+   "note": "ברצלונה וריאל סוסיאדד עודכנו לפי 19.12 · שאר המאזנים לפי 13.12 ולא אומתו מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "18",
+      "17-0-1",
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "17",
+      "13-1-3",
+      "40"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "17",
+      "11-2-4",
+      "35"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "16",
+      "9-4-3",
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "16",
+      "7-5-4",
+      "26"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "17",
+      "8-1-8",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "16",
+      "7-3-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "רסינג סנטנדר",
+     "vals": [
+      "15",
+      "6-3-6",
+      "21"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "15",
+      "5-6-4",
+      "21"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אלאבס",
+     "vals": [
+      "16",
+      "5-6-5",
+      "21"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אוססונה",
+     "vals": [
+      "16",
+      "5-4-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "אספניול",
+     "vals": [
+      "15",
+      "4-5-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "ולנסיה",
+     "vals": [
+      "16",
+      "4-5-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "דפורטיבו לה קורוניה",
+     "vals": [
+      "15",
+      "3-7-5",
+      "16"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ראיו וייקאנו",
+     "vals": [
+      "14",
+      "4-3-7",
+      "15"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14",
+      "2-7-5",
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "לבאנטה",
+     "vals": [
+      "15",
+      "2-7-6",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "חטאפה",
+     "vals": [
+      "16",
+      "3-4-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "16",
+      "2-6-8",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מלאגה",
+     "vals": [
+      "16",
+      "0-5-11",
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מזרח",
+   "note": "דאלאס, שיקגו ופורטלנד עודכנו לפי משחקי הלילה · שאר המאזנים לא עודכנו וייתכנו פערים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "פילדלפיה",
+     "vals": [
+      "18",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "בוסטון",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "14",
+      "9"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "13",
+      "8"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "11",
+      "10"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "13",
+      "11"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "10",
+      "14"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "טורונטו",
+     "vals": [
+      "9",
+      "13"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "שיקגו",
+     "vals": [
+      "9",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "league": "NBA · מערב",
+   "note": "דאלאס, שיקגו ופורטלנד עודכנו לפי משחקי הלילה · שאר המאזנים לא עודכנו וייתכנו פערים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "20",
+      "5"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לייקרס",
+     "vals": [
+      "17",
+      "5"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "17",
+      "7"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "15",
+      "6"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "פורטלנד",
+     "vals": [
+      "15",
+      "7"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ממפיס",
+     "vals": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "דאלאס",
+     "vals": [
+      "14",
+      "9"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "12",
+      "10"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "דנבר",
+     "vals": [
+      "11",
+      "9"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "12",
+      "11"
+     ]
+    }
+   ]
+  }
+ ]
+}
