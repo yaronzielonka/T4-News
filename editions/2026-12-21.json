@@ -1,0 +1,1420 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T04:58:02Z",
+ "no": 43,
+ "title": "הבנקים מקשיחים תנאים ל-OpenAI: פחות זמן להוכיח הכנסות",
+ "art": {
+  "style": "story",
+  "motif": "economy"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Taylor Vick / Unsplash",
+  "link": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+ },
+ "singles": [
+  {
+   "text": "הסנאט העביר בלילה שבין שבת לראשון, בלי התנגדות, חבילת פיקוח על יצוא שבבי AI: איסור על השבבים החזקים ליריבות כמו סין ואיראן, וחובה לעקוב אחרי מיקום השבבים שנמכרים. הבית הלבן עוד לא אמר אם טראמפ יחתום.",
+   "why": "אם החוק יעבור, יצרניות שבבים, גם ישראליות, יצטרכו לדעת כל הזמן איפה המוצר שלהן נמצא."
+  },
+  {
+   "text": "ארה״ב כמעט הפסיקה לגדול: ההגירה נטו הייתה שלילית בשנה שהסתיימה ביולי, לראשונה מאז 1954. האוכלוסייה עלתה ב-0.15% בלבד, הקצב הנמוך שנמדד אי פעם, ו-17 מדינות איבדו תושבים.",
+   "why": "פחות מהגרים ופריון של 1.6 ילדים לאישה פירושם פחות עובדים ולחץ על השכר, בדיוק כשהפד מעלה ריבית."
+  },
+  {
+   "text": "הציבור החרדי עבר לראשונה 1.5 מיליון איש, 14.6% מהאוכלוסייה, לפי שנתון המכון הישראלי לדמוקרטיה. הפריון ירד מ-6.64 ל-6.04 ילדים לאישה, ו-4,298 בוגרי מוסדות חרדיים התגייסו בשנת הגיוס 2025.",
+   "why": "השינוי מתחיל מלמטה, לפני כל חוק, וזה עשוי לשנות את המשק יותר מכל ועדה."
+  },
+  {
+   "text": "45% מהאמריקאים צופים שה-AI יזיק לחברה בעשרים השנים הבאות, לעומת 40% בפברואר, לפי סקר של Pew. הצעירים מובילים את המגמה: הם המשתמשים הכבדים ביותר, וגם הספקנים ביותר.",
+   "why": "אם דעת הקהל תתהפך, הרגולציה תגיע מהר יותר, וזה כבר קורה בבתי המשפט ובקונגרס."
+  }
+ ],
+ "polymarket": {
+  "question": "האם הפד יעלה שוב את הריבית בינואר?",
+  "statement": "שהפד יעלה את הריבית בינואר",
+  "prob": 83,
+  "change": 9,
+  "changeLabel": "בשבוע",
+  "points": [
+   {
+    "l": "2.12",
+    "v": 36
+   },
+   {
+    "l": "11.12",
+    "v": 74
+   },
+   {
+    "l": "17.12",
+    "v": 83
+   }
+  ],
+  "related": "openai-lenders",
+  "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+  "source": "Polymarket · לפי FinanceFeeds ו-Unusual Whales, 17.12 · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "openai-lenders",
+   "section": "economy",
+   "kind": "מאחורי הקלעים",
+   "title": "הבנקים מקשיחים תנאים ל-OpenAI: פחות זמן להוכיח הכנסות",
+   "summary": "משקיע אחד סיכם את המצב במשפט: OpenAI צריכה להראות זינוק בהכנסות, או למכור כוח מחשוב. לפי הפייננשל טיימס, המלווים של החברה דורשים עכשיו תנאים נוקשים יותר, וההלוואות המגובות בשבבים מתקצרות לכ-3 שנים. רויטרס דיווחה שחלק מהבנקים מסרבים להגדיל את מסגרת האשראי לפני ההנפקה. לפי The Information, החברה צפויה לשרוף השנה כ-45 מיליארד דולר, כמעט פי שניים מההערכה הקודמת. ובמקביל Nscale הקפיאה קמפוס דאטה סנטר שנבנה בשביל אנתרופיק.",
+   "why": "מבחן הבום של ה-AI עובר מהמעבדה לבנק. כשהפד מעלה ריבית והמלווים מקצרים את הזמן, מי שאין לו הכנסות ישלם יותר. המחיר יגיע לאנבידיה, לספקיות הענן ולחברות ישראליות שרוכבות על אותו גל השקעות.",
+   "source": "Financial Times, לפי SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+   "sources": [
+    {
+     "name": "SiliconANGLE: הדיווח של הפייננשל טיימס",
+     "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/"
+    },
+    {
+     "name": "רויטרס: בנקים מתנגדים להרחבת האשראי",
+     "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say"
+    },
+    {
+     "name": "וושינגטון פוסט: הפד חושש מבועה",
+     "url": "https://washingtonpost.com/technology/2026/12/20/economists-fed-are-worried-ai-boom-is-bubble-set-burst"
+    },
+    {
+     "name": "TNW: Nscale עוצרת את קמפוס Monarch",
+     "url": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "גלובס",
+     "title": "קטע כלכלי",
+     "type": "podcast",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "השריפה התזרימית הצפויה של OpenAI ב-2026",
+    "a": {
+     "t": "25 מיליארד $",
+     "s": "ההערכה הקודמת"
+    },
+    "op": "→",
+    "b": {
+     "t": "45 מיליארד $",
+     "s": "ההערכה העדכנית"
+    },
+    "label": "לפי The Information"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Taylor Vick / Unsplash",
+    "link": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+   }
+  },
+  {
+   "id": "draft-freeze-dropped",
+   "section": "jewish",
+   "kind": "דת ומדינה",
+   "title": "הקפאת מעצרי העריקים נמחקה ברגע האחרון. היועמ״שית קבעה את הגבול",
+   "summary": "הסעיף שיהדות התורה רצתה יותר מכל נעלם מנוסח ההחלטה בשעות שלפני ההצבעה. הממשלה אישרה ביום ראשון פה אחד מתווה לחוק גיוס, אבל בלי הקפאת מעצרים, אחרי התנגדות של היועצת המשפטית לממשלה. במקום ההקפאה: 21 יום ליועמ״שית, למפכ״ל ולפצ״ר כדי לקבוע ״סדרי עדיפויות באכיפה״. שר הביטחון ימנה בתוך שבוע ועדה בראשות האלוף (במיל׳) אליעזר שקדי, שתמליץ בתוך כחודשיים על יעדים ועל תעסוקת חרדים. אין בהחלטה יעדי גיוס מספריים, והאוצר הזהיר שהיא מחלישה את התמריץ לשרת.",
+   "why": "אתמול דיווחנו שהממשלה תקפיא היום את המעצרים. בפועל ההקפאה ירדה, וזה שיעור במבנה הכוח: הממשלה מבטיחה, והייעוץ המשפטי קובע מה אפשר לבצע. ולכיס שלנו: תקציב 2027 לא יעבור לפני חוק יסוד השירות, כך שגם הכסף תלוי עכשיו בוועדת שקדי.",
+   "source": "Times of Israel",
+   "url": "https://www.timesofisrael.com/eisenkots-cabinet-approves-framework-for-advancing-ultra-orthodox-draft-exemptions/",
+   "sources": [
+    {
+     "name": "Times of Israel: הממשלה אישרה את המתווה",
+     "url": "https://www.timesofisrael.com/eisenkots-cabinet-approves-framework-for-advancing-ultra-orthodox-draft-exemptions/"
+    },
+    {
+     "name": "ערוץ 7: ההקפאה הוסרה ברגע האחרון",
+     "url": "https://www.inn.co.il/news/713585"
+    },
+    {
+     "name": "JTA: המסגרת החדשה לגיוס החרדים",
+     "url": "https://www.jta.org/2026/12/20/israel/eisenkot-government-advances-new-framework-for-ultra-orthodox-military-draft"
+    },
+    {
+     "name": "כיפה: תגובות לאישור ההחלטה",
+     "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239233-0/"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "לוח הזמנים שנקבע בהחלטה",
+    "data": [
+     "החלטת ממשלה, 20.12",
+     "7 ימים: מינוי ועדת שקדי",
+     "21 יום: סדרי עדיפויות באכיפה",
+     "כחודשיים: המלצות הוועדה",
+     "30 יום: הצעת חוק"
+    ],
+    "label": "עד שיעבור חוק, האכיפה נמשכת"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1533797387460-5bb8e7985b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Timon Studler / Unsplash",
+    "link": "https://unsplash.com/photos/three-men-and-one-woman-soldiers-standing-on-rock-during-daytime-sjynUnr9ikA"
+   }
+  },
+  {
+   "id": "founders-abroad",
+   "section": "israel",
+   "kind": "הייטק",
+   "title": "יותר מרבע מהמייסדים הישראלים כבר גרים בחו״ל",
+   "summary": "71% מהסטארט-אפים שכל מייסדיהם עברו לחו״ל לא מעסיקים אף עובד בישראל. הנתון מגיע ממחקר של הכלכלנית הראשית ברשות החדשנות, רחל קופר-באר, שבדקה פרופילי לינקדאין. בקרב חברות שנוסדו ב-2022, 17.5% מהמייסדים עברו לחו״ל. בחברות של 2024 השיעור קפץ ל-27.7%, ושיעור החברות שכל מייסדיהן עזבו הוכפל לכ-30%. וזה קורה בשנת שיא של אקזיטים, כ-33 מיליארד דולר, כשהגיוסים נמוכים בכ-40% מהשיא של 2021.",
+   "why": "האקזיטים מודדים את העבר. הכתובת של המייסדים מודדת את העתיד: מסים, משרות ומחקר זזים איתם. הטרייד-אוף ברור: קרבה להון ולקוחות אמריקאיים מול בסיס המס של ישראל.",
+   "source": "גלובס",
+   "url": "https://en.globes.co.il/en/article-study-277-of-israeli-startup-founders-move-abroad-1001567727",
+   "sources": [
+    {
+     "name": "גלובס: 27.7% מהמייסדים עוברים לחו״ל",
+     "url": "https://en.globes.co.il/en/article-study-277-of-israeli-startup-founders-move-abroad-1001567727"
+    },
+    {
+     "name": "גלובס: נתוני האקזיטים והגיוסים",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001567406"
+    },
+    {
+     "name": "i24NEWS: הנתונים המדאיגים",
+     "url": "https://www.i24news.tv/en/news/israel/technology-science/artc-troubling-figures-more-than-25-of-israeli-high-tech-entrepreneurs-who-founded-companies-in-2024-moved"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "שיעור המייסדים שעברו לחו״ל, לפי שנת הקמת החברה",
+    "unit": "%",
+    "data": [
+     {
+      "l": "2022",
+      "v": 17.5
+     },
+     {
+      "l": "2024",
+      "v": 27.7
+     }
+    ],
+    "label": "מקור: רשות החדשנות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1695510757259-643081efedf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Pim de Boer / Unsplash",
+    "link": "https://unsplash.com/photos/a-group-of-people-walking-through-an-airport-CRFeQSGKDfU"
+   }
+  },
+  {
+   "id": "death-bets",
+   "section": "policy",
+   "kind": "רגולציה",
+   "title": "בית הנבחרים מצביע היום: לא מהמרים על מלחמה ומוות",
+   "summary": "בפולימרקט כבר עברו יותר מ-70 מיליון דולר על השאלה אם ישראל ואיראן יגיעו להפסקת אש. היום מצביע בית הנבחרים על חוק שיאסור הימורים כאלה. החוק, שעבר בסנאט בנובמבר בלי התנגדות, יאסור על בורסות מפוקחות כמו קלשי ופולימרקט ארה״ב להציע חוזים על טרור, התנקשות, מלחמה, פעולות צבאיות ומותו של אדם. הבית הלבן דוחף מסלול מהיר, שדורש רוב של שני שלישים. ההתנגדות מגיעה דווקא מתעשיית ההימורים ומהשבטים האינדיאניים, שכועסים שהחוק לא נוגע בחוזי הספורט.",
+   "why": "זו תהיה המגבלה הפדרלית הראשונה על שוקי התחזיות. הטרייד-אוף: מחיר שמסכם את מה שהשוק יודע, מול תמריץ להרוויח ממלחמה, ואולי גם להדליף עליה.",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/danielwallach/2026/12/18/white-house-push-to-fast-track-death-bets-act-could-have-unintended-consequences-in-sports-prediction-markets-fight/",
+   "sources": [
+    {
+     "name": "Forbes: המסלול המהיר וההשלכות על הספורט",
+     "url": "https://www.forbes.com/sites/danielwallach/2026/12/18/white-house-push-to-fast-track-death-bets-act-could-have-unintended-consequences-in-sports-prediction-markets-fight/"
+    },
+    {
+     "name": "Fortune: ״אף אחד לא צריך להרוויח ממלחמה״",
+     "url": "https://fortune.com/2026/12/20/roughead-death-bets-act-prediction-markets-war-death-ban/"
+    },
+    {
+     "name": "rg.org: ההצבעה בבית הנבחרים",
+     "url": "https://rg.org/news/prediction-markets/white-house-schiff-fast-track-house-vote-death-bets-act-s4035"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "גלובס",
+     "title": "קטע כלכלי",
+     "type": "podcast",
+     "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "הרוב הדרוש היום בבית הנבחרים",
+    "value": "2/3",
+    "label": "מסלול מהיר: 40 דקות דיון, בלי תיקונים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1594581979864-36977b15d0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Andy Feliciotti / Unsplash",
+    "link": "https://unsplash.com/photos/united-states-capitol-in-washington-dc-6kA9FjqUxhM"
+   }
+  },
+  {
+   "id": "end-of-empathy",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "איך האמפתיה הפכה לחשודה",
+   "summary": "מיליארדרים מעמק הסיליקון, פוליטיקאים וכמרים אומרים היום בגלוי שאמפתיה היא חולשה, ויש מי שמכנים אותה פגם של ציוויליזציה. במסה ארוכה ב-Noema מתחקה העיתונאי ג׳ייקוב ביינהם אחרי ההיפוך: מידה אזרחית בסיסית הפכה לחשודה, בעיקר בימין הנוצרי בארה״ב. הוא נשען על מחקרים שמראים שאנשים נמנעים מאמפתיה בכוונה, כי היא עולה להם. הטענה המרכזית: הבריאות המוסרית של דמוקרטיה תלויה ביכולת לדמיין את החוויה של האחר. הטענה הנגדית החזקה: אמפתיה היא זרקור מוטה, שמאיר את הקרוב והדומה ונוח לתמרון, ומדיניות טובה צריכה חמלה קרה ומספרים.",
+   "why": "השאלה כבר לא תאורטית. מחקר חדש מצא שאנשים מנחמים פחות את מי שסיפר שהתייעץ עם צ׳טבוט, כאילו המכונה כבר עשתה את העבודה. אם האמפתיה עוברת למיקור חוץ, החברה צריכה להחליט מה היא שומרת לעצמה.",
+   "source": "Noema",
+   "url": "https://www.noemamag.com/the-end-of-empathy/",
+   "sources": [
+    {
+     "name": "Noema: The End of Empathy",
+     "url": "https://www.noemamag.com/the-end-of-empathy/"
+    },
+    {
+     "name": "PsyPost: המחיר החברתי של שיחה עם צ׳טבוט",
+     "url": "https://www.psypost.org/confiding-in-an-ai-chatbot-during-a-tough-week-comes-with-a-hidden-social-cost-new-psychology-research-suggests/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי תפיסות של אמפתיה",
+    "a": {
+     "t": "תשתית",
+     "s": "מה שמחזיק דמוקרטיה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "פגם",
+     "s": "חולשה שמנצלים"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1520857014576-2c4f4c972b57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Rosie Sun / Unsplash",
+    "link": "https://unsplash.com/photos/four-women-looking-down-rTwhmFSoXC8"
+   }
+  },
+  {
+   "id": "wfh-task-match",
+   "section": "mgmt",
+   "kind": "עבודה",
+   "title": "לא כמה ימים במשרד, אלא איזו משימה עושים איפה",
+   "summary": "29% מהעובדים פחות יעילים בבית, ובכל זאת העבודה מהבית מעלה את התפוקה הממוצעת בכ-8%. כך מצאו הכלכלנים פניזיה וקירכמאייר במאמר של NBER, שבדק עובדים שמתחלפים בין הבית למשרד. כשהמנהלים התאימו כל משימה למקום שבו היא נעשית הכי טוב, התוספת קפצה ל-18%. בינתיים התפוסה במשרדים בארה״ב הגיעה ל-50%, הגבוהה מאז 2020. אבל רבים מגיעים למשרד, נכנסים לתא טלפון ועובדים כאילו הם בבית.",
+   "why": "הוויכוח על ״שלושה או ארבעה ימים״ מחמיץ את העיקר. התפקיד של המנהל הוא לשבץ משימות למקומות, לא לספור ימים, וזה בדיוק התפקיד שה-AI עוד לא לוקח ממנו.",
+   "source": "NBER",
+   "url": "https://www.nber.org/papers/w36132",
+   "sources": [
+    {
+     "name": "NBER: המאמר המלא",
+     "url": "https://www.nber.org/papers/w36132"
+    },
+    {
+     "name": "Fast Company: לא מספר הימים",
+     "url": "https://www.fastcompany.com/91657944/rto-should-focus-less-on-number-of-in-office-days-and-more-on-this-research-says"
+    },
+    {
+     "name": "Fast Company: באים למשרד ועובדים מהבית",
+     "url": "https://www.fastcompany.com/91659880/nearly-half-of-employees-go-to-the-office-and-still-work-like-theyre-at-home"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "תוספת הפרודוקטיביות מעבודה מהבית",
+    "unit": "%",
+    "data": [
+     {
+      "l": "בממוצע",
+      "v": 8
+     },
+     {
+      "l": "כשהמשימה מותאמת למקום",
+      "v": 18
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1591382696684-38c427c7547a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Mikey Harris / Unsplash",
+    "link": "https://unsplash.com/photos/macbook-pro-on-brown-wooden-table-kw0z6RyvC0s"
+   }
+  },
+  {
+   "id": "zombie-cells-pet",
+   "section": "tech",
+   "kind": "רפואה",
+   "title": "לראשונה: סריקה שמאירה תאי ״זומבי״ בגוף של אדם חי",
+   "summary": "המולקולה הרדיואקטיבית נדלקת רק כשאנזים מסוים חותך אותה, והאנזים הזה מאפיין תאים שהזדקנו ומסרבים למות. צוות מבית החולים האוניברסיטאי בטובינגן פרסם בכתב העת Cell סריקת PET ראשונה שמראה תאים כאלה בגוף של מטופלים. במחקר נבדקו 13 מטופלים עם גידולים במערכת העיכול ובלבלב. האות בסריקה התאים לצביעת הרקמה שהוצאה בניתוח. החוקרים מדגישים שהשיטה עוד לא מתאימה להכוונת טיפול.",
+   "why": "תעשיית תרופות האנטי-אייג׳ינג נתקעה בבעיה פשוטה: אי אפשר היה למדוד את התאים האלה באדם חי. אם יש מדידה, אפשר לבחור מטופלים ולבדוק אם התרופה עובדת, וזה משנה את כלכלת המחקר כולו.",
+   "source": "Science",
+   "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+   "sources": [
+    {
+     "name": "Science: סריקות PET מזהות תאי זומבי",
+     "url": "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer"
+    },
+    {
+     "name": "Archyde: הצוות מטובינגן",
+     "url": "https://www.archyde.com/tubingen-team-develops-first-pet-imaging-identify-senescent-cells/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "מטופלים שנבדקו בניסוי הראשון",
+    "value": "13",
+    "label": "האות בסריקה התאים לבדיקת הרקמה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1666214280352-db292c05fd80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Accuray / Unsplash",
+    "link": "https://unsplash.com/photos/medical-radiation-therapy-machine-in-clinic-QTP8UKW_PgI"
+   }
+  },
+  {
+   "id": "fielder-holmes",
+   "section": "watch",
+   "kind": "מה לראות",
+   "title": "סרט השנה של המבקרים: נתן פילדר מצלם את אליזבת הולמס",
+   "summary": "שבועות ספורים לפני שנכנסה לכלא, הסכימה אליזבת הולמס, מייסדת תרנוס, שנתן פילדר ילווה אותה במצלמה. התוצאה, ״You Can See Everything״, שביים יחד עם לאנס אופנהיים, נמשכת כמעט שלוש שעות ומתהפכת במחציתה השנייה. הסרט ניצח בסקר של IndieWire בקרב 94 מבקרים, וגם בפרסי איגודי המבקרים בניו יורק, בשיקגו ובבוסטון. בסקר של Sight & Sound הוא הגיע למקום השלישי. הוא יצא לסטרימינג בסוף נובמבר.",
+   "why": "סיפור תרנוס הוא משל על הייפ, וקשה שלא לחשוב על ה-AI. פילדר, שמטשטש בין תיעוד להופעה, משאיר את הצופה עם שאלה לא נוחה: מי כאן מתמרן את מי.",
+   "source": "IndieWire",
+   "url": "https://www.indiewire.com/features/best-of/best-movies-of-2026-critics-poll-best-films-performances-1235235627/",
+   "sources": [
+    {
+     "name": "IndieWire: סקר המבקרים",
+     "url": "https://www.indiewire.com/features/best-of/best-movies-of-2026-critics-poll-best-films-performances-1235235627/"
+    },
+    {
+     "name": "The Hollywood Reporter: על הסרט",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/you-can-see-everything-nathan-fielder-lance-oppenheim-1236741967/"
+    },
+    {
+     "name": "Sight & Sound: 50 הסרטים של 2026",
+     "url": "https://www.yearendlists.com/2026/sight-sound-poll-the-50-best-films-of-2026"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "סקר המבקרים של IndieWire",
+    "value": "1",
+    "label": "המקום של הסרט מבין כל סרטי השנה, לפי 94 מבקרים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1497015289639-54688650d173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Sam McGhee / Unsplash",
+    "link": "https://unsplash.com/photos/person-sitting-in-front-bookshelf-KieCLNzKoBo"
+   }
+  },
+  {
+   "id": "ev-battery-brexit",
+   "section": "energy",
+   "kind": "שרשראות אספקה",
+   "title": "לאירופה חסרות סוללות, אז היא דוחה את הכללים של עצמה",
+   "summary": "מינואר היה אמור להיכנס מכס של 10% על כל רכב חשמלי שעובר בין בריטניה לאיחוד האירופי בלי מספיק חלקים מקומיים. עכשיו, לפי רויטרס, שני הצדדים צפויים לדחות את הכלל בשנתיים, עד 2029. הסיבה פשוטה: אירופה לא מייצרת מספיק סוללות. יצרניות הרכב לא עומדות בדרישת התוכן המקומי, כי רוב הסוללות עדיין מגיעות מאסיה, ובעיקר מסין.",
+   "why": "הכלל נועד לבנות תעשיית סוללות אירופית, ונדחה שוב כי התעשייה לא הגיעה. הצרכן נהנה מרכב זול יותר עכשיו, והתלות בסין נמשכת. זו מדיניות תעשייתית שמתנגשת במציאות.",
+   "source": "Automotive News Europe, לפי רויטרס",
+   "url": "https://www.autonews.com/europe/ane-eu-uk-brexit-ev-tariffs-delay-2029-1220/",
+   "sources": [
+    {
+     "name": "Automotive News Europe: הדחייה ל-2029",
+     "url": "https://www.autonews.com/europe/ane-eu-uk-brexit-ev-tariffs-delay-2029-1220/"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מתי ייכנס המכס על רכב חשמלי",
+    "a": {
+     "t": "2027",
+     "s": "המועד המקורי"
+    },
+    "op": "→",
+    "b": {
+     "t": "2029",
+     "s": "הדחייה הצפויה"
+    },
+    "label": "מכס של 10% בלי מספיק חלקים מקומיים"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1593941707882-a5bba14938c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "CHUTTERSNAP / Unsplash",
+    "link": "https://unsplash.com/photos/electric-vehicle-charger-plugged-into-car-xfaYAsMV1p8"
+   }
+  },
+  {
+   "id": "unpoppable-bubbles",
+   "section": "tech",
+   "kind": "מדע",
+   "spicy": true,
+   "title": "ניסו להיפטר מבועות, ויצרו בועות שמחט לא מפוצצת",
+   "summary": "החוקרים רצו להעלים בועות. במקום זה קיבלו בועות ששרדו 72 שעות, ואפילו מחט שננעצה בהן. צוות מהונג קונג, מצינגחואה וממכון אוקספורד גילה שמשטח רוטט שואב נוזל בחזרה אל דופן הבועה, נגד כוח הכבידה. הבועות גדולות פי 10 מבועות על משטח שקט, וחיות יותר מפי 10,000. הן מתפוצצות רק כשמכבים את הרטט. התופעה עובדת במים, בגליצרול, בשמן סיליקון ואפילו בתרחיף עמילן.",
+   "why": "חלק גדול מהמדע מתחיל בניסוי שנכשל. בועה שלא מתפוצצת יכולה להפוך לתא תגובה זעיר וסגור, לכלי להובלת תרופות או לחלק ברובוט רך.",
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-accidental-discovery-days.html",
+   "sources": [
+    {
+     "name": "Phys.org: התגלית המקרית",
+     "url": "https://phys.org/news/2026-12-accidental-discovery-days.html"
+    },
+    {
+     "name": "ScienceAlert: בועות ששורדות מחט",
+     "url": "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle"
+    },
+    {
+     "name": "TechSpot: מהנדסים יצרו בטעות",
+     "url": "https://www.techspot.com/news/114941-engineers-accidentally-create-bubbles-even-needle-cant-pop.html"
+    }
+   ],
+   "score": {
+    "total": 13,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "כמה זמן שרדו הבועות",
+    "value": "72 שעות",
+    "label": "בבועה רגילה: שניות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/flagged/photo-1553355150-aa46cd5ff57e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Lanju Fotografie / Unsplash",
+    "link": "https://unsplash.com/photos/blue-purple-bubble-muy0ywmdsPY"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "economy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "mgmt": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "policy": [
+   {
+    "source": "גלובס",
+    "title": "קטע כלכלי",
+    "type": "podcast",
+    "url": "https://open.spotify.com/show/5hgV8DCEyzhzQR7mAastOu"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "watch": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "NBA",
+   "note": "גולדן סטייט ניצחה במילווקי עם 31 של קרי · ומבניאמה: 27 נקודות ו-4 חסימות · טורונטו מחקה פיגור של 16",
+   "games": [
+    {
+     "home": "בוסטון",
+     "away": "דטרויט",
+     "hs": 118,
+     "as": 115,
+     "date": "21.12"
+    },
+    {
+     "home": "מילווקי",
+     "away": "גולדן סטייט",
+     "hs": 101,
+     "as": 116,
+     "date": "21.12"
+    },
+    {
+     "home": "ניו אורלינס",
+     "away": "סן אנטוניו",
+     "hs": 96,
+     "as": 109,
+     "date": "21.12"
+    },
+    {
+     "home": "מיאמי",
+     "away": "סקרמנטו",
+     "hs": 119,
+     "as": 107,
+     "date": "21.12"
+    },
+    {
+     "home": "טורונטו",
+     "away": "יוסטון",
+     "hs": 108,
+     "as": 106,
+     "date": "21.12"
+    },
+    {
+     "home": "אטלנטה",
+     "away": "אוקלהומה סיטי",
+     "hs": 110,
+     "as": 120,
+     "date": "21.12"
+    }
+   ]
+  },
+  {
+   "league": "ליגת העל",
+   "note": "הסנסציה של העונה: רמת גן ניצחה לראשונה בטרנר · באר שבע נשארה עם 29 נקודות · הערב: מכבי חיפה–מכבי ת״א",
+   "games": [
+    {
+     "home": "הפועל באר שבע",
+     "away": "הפועל רמת גן",
+     "hs": 1,
+     "as": 3,
+     "date": "20.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "ארסנל ניצחה 2:3 ופתחה פער של 6 נקודות · מנצ׳סטר יונייטד תחגוג את חג המולד במקום האחרון · הערב: צ׳לסי–אסטון וילה",
+   "games": [
+    {
+     "home": "ארסנל",
+     "away": "מנצ'סטר יונייטד",
+     "hs": 3,
+     "as": 2,
+     "date": "20.12"
+    },
+    {
+     "home": "ברייטון",
+     "away": "איפסוויץ'",
+     "hs": 4,
+     "as": 0,
+     "date": "20.12"
+    },
+    {
+     "home": "נוטינגהאם פורסט",
+     "away": "אברטון",
+     "hs": 2,
+     "as": 1,
+     "date": "20.12"
+    },
+    {
+     "home": "סנדרלנד",
+     "away": "קריסטל פאלאס",
+     "hs": 2,
+     "as": 2,
+     "date": "20.12"
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "note": "אמבפה כבש צמד בלה קורוניה · ריאל מדריד יוצאת לפגרה 8 נקודות אחרי ברצלונה · הערב: אתלטיק בילבאו–בטיס",
+   "games": [
+    {
+     "home": "דפורטיבו לה קורוניה",
+     "away": "ריאל מדריד",
+     "hs": 0,
+     "as": 3,
+     "date": "20.12"
+    },
+    {
+     "home": "סלטה ויגו",
+     "away": "אתלטיקו מדריד",
+     "hs": 0,
+     "as": 2,
+     "date": "20.12"
+    },
+    {
+     "home": "סביליה",
+     "away": "רסינג סנטנדר",
+     "hs": 4,
+     "as": 0,
+     "date": "20.12"
+    },
+    {
+     "home": "אוססונה",
+     "away": "ויאריאל",
+     "hs": 1,
+     "as": 3,
+     "date": "20.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "21.12 07:00",
+ "watchToday": [
+  {
+   "time": "20:30",
+   "comp": "ליגת העל",
+   "match": "מכבי חיפה – מכבי תל אביב",
+   "channel": "ערוץ לא אומת",
+   "why": "המוליכה יכולה לברוח אחרי מעידת באר שבע"
+  },
+  {
+   "time": "22:00",
+   "comp": "פרמייר ליג",
+   "match": "צ'לסי – אסטון וילה",
+   "channel": "ערוץ לא אומת",
+   "why": "שתיהן במרדף אחרי הרביעייה הראשונה"
+  },
+  {
+   "time": "22:00",
+   "comp": "לה ליגה",
+   "match": "אתלטיק בילבאו – בטיס",
+   "channel": "ערוץ לא אומת",
+   "why": "בטיס מגינה על המקום הרביעי"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "עודכנה לפי באר שבע–רמת גן (20.12) · מכבי חיפה ומכבי ת״א טרם שיחקו במחזור · לא אומתה מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "14",
+      "+27",
+      "34"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "14",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "נקודות בלבד, לפי VAVEL אחרי משחקי 20.12 · מקומות 15–19 לא אומתו · צ׳לסי ואסטון וילה עם משחק חסר",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "30"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "לידס",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניוקאסל",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "האל סיטי",
+     "vals": [
+      "24"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "צ'לסי",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "בורנמות'",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "אסטון וילה",
+     "vals": [
+      "22"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "20"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "אברטון",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית לפי דיווחים מ-20.12 · מקומות 7–9 ו-11–14 חסרים · בילבאו ובטיס משחקות הערב",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "לפי nba.com לפני משחקי הלילה · מקומות 6–8 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "20",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "פילדלפיה",
+     "vals": [
+      "19",
+      "9"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "18",
+      "9"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "17",
+      "10"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דטרויט",
+     "vals": [
+      "16",
+      "11"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "אינדיאנה",
+     "vals": [
+      "11",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "טורונטו",
+     "vals": [
+      "11",
+      "16"
+     ]
+    }
+   ]
+  }
+ ]
+}
