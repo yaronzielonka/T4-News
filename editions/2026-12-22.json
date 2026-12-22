@@ -1,0 +1,1393 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T04:53:17Z",
+ "no": 44,
+ "title": "המודיעין האמריקאי חושד: הביון הרוסי פוצץ מפעל נפץ בסרביה",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1558985819-a7c3fbf3d45a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Alex Blokstra / Unsplash",
+  "link": "https://unsplash.com/photos/aerial-photography-of-buildings-during-daytime-UUBctovhljY"
+ },
+ "singles": [
+  {
+   "text": "150 עד 200 אלף תומכי חיזבאללה מילאו ביום ראשון את מרכז ביירות נגד תוכנית הפירוק מנשק. שניים נהרגו בירי בסיום. קאסם מבטיח מחאה ״בלי גבולות״, וראש הממשלה סלאם לא נסוג.",
+   "why": "אם הממשלה תעמוד בלחץ, לבנון תתקרב למדינה עם צבא אחד. אם תתקפל, ישראל תקבל חזית פתוחה בלי כתובת."
+  },
+  {
+   "text": "פטריק דרהי בדרך לאבד את HOT: לפי דה מרקר היא תעבור לנושי אלטיס. נדונה מחיקה של כ-40% מהחוב, והוא ושותפיו צפויים להישאר עם כ-4%. ההסדר עוד לא נחתם.",
+   "why": "אחת מחברות התקשורת הגדולות בישראל עשויה להישלט בידי קרנות חוב, שבדרך כלל קונות כדי למכור."
+  },
+  {
+   "text": "הפייננשל טיימס: שלד פלדה קרס ברוח באתר ש-Nscale בונה לאנתרופיק במערב וירג׳יניה, ימים לפני שהחברה האטה את העבודות. היא לא פרסמה זאת. יש לה עד פברואר לסגור מימון.",
+   "why": "המרוץ ל-AI נתקע פחות בשבבים ויותר בברזל, במזג אוויר ובבנקאים."
+  },
+  {
+   "text": "הקונגרס אישר אתמול את החוק הראשון שלו על שוקי תחזיות: איסור על הימורים על מלחמה, טרור ומוות. החוק ממתין לטראמפ, שבנו משקיע בפולימרקט ומייעץ לקלשי.",
+   "why": "אם ייחתם, שווקים כמו זה שמופיע כאן ב״הימור היום״ עשויים להיעלם מהפלטפורמות המפוקחות בארה״ב."
+  }
+ ],
+ "polymarket": {
+  "question": "האם ארה״ב תימנע מתקיפה באיראן עד אמצע ינואר?",
+  "statement": "שארה״ב לא תתקוף באיראן עד 15 בינואר",
+  "prob": 49,
+  "change": 15,
+  "changeLabel": "בשבוע",
+  "points": [
+   {
+    "l": "לפני שבוע",
+    "v": 34
+   },
+   {
+    "l": "21.12",
+    "v": 49
+   }
+  ],
+  "related": "new-mad",
+  "url": "https://www.riotimesonline.com/iran-ceasefire-odds-rise-to-49-percent-jan-15",
+  "source": "Polymarket · לפי Rio Times, 21.12 · מסחר דל, כ-15 אלף דולר ביממה · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "serbia-gru-blast",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "המודיעין האמריקאי חושד בחבלה רוסית בסרביה. בלגרד לא מוצאת ראיות",
+   "summary": "במפעל Prva Iskra ליד בלגרד הכינו משלוח של 16 טונות חומר נפץ לחברה צ׳כית שמספקת תחמושת לאוקראינה. ב-12 בדצמבר המפעל התפוצץ: לפחות 14 הרוגים, יותר מ-1,700 פצועים וכ-6,000 מפונים. לפי הניו יורק טיימס, המודיעין האמריקאי מעריך שה-GRU, הביון הצבאי הרוסי, עשה זאת בכוונה. ההערכה ראשונית, ומוסקבה מכחישה ומצביעה על ה-CIA ועל אוקראינה. ראש הביטחון הצבאי של סרביה אמר לחברי הפרלמנט שאין בידיו שום מידע על חבלה.",
+   "why": "סרביה היא ידידה של מוסקבה שמוכרת בשקט נשק שמגיע לקייב. אם ההערכה נכונה, רוסיה מוכנה להכות גם במי שמשחק לשני הצדדים. לבלגרד יש סיבה טובה לא לחפש חזק מדי: תשובה ברורה תחייב אותה לבחור צד.",
+   "source": "RFE/RL, בעקבות הניו יורק טיימס",
+   "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
+   "sources": [
+    {
+     "name": "RFE/RL: המודיעין האמריקאי קושר את ה-GRU לפיצוצים",
+     "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html"
+    },
+    {
+     "name": "IntelliNews: בלגרד לא מצאה ראיות לחבלה",
+     "url": "https://www.intellinews.com/serbias-prva-iskra-whodunnit-us-blames-russias-gru-but-belgrade-has-found-no-evidence-of-sabotage/"
+    },
+    {
+     "name": "סיאטל טיימס: הדיווח המקורי",
+     "url": "https://www.seattletimes.com/nation-world/u-s-is-said-to-blame-russian-spies-for-deadly-serbian-factory-explosions/"
+    },
+    {
+     "name": "יורוניוז",
+     "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מי פוצץ את המפעל? שתי גרסאות",
+    "a": {
+     "t": "חבלה",
+     "s": "הערכה אמריקאית ראשונית: ה-GRU"
+    },
+    "op": "מול",
+    "b": {
+     "t": "אין ראיות",
+     "s": "הביטחון הצבאי של סרביה"
+    },
+    "label": "הסיבה הרשמית עוד לא נקבעה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1558985819-a7c3fbf3d45a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Alex Blokstra / Unsplash",
+    "link": "https://unsplash.com/photos/aerial-photography-of-buildings-during-daytime-UUBctovhljY"
+   }
+  },
+  {
+   "id": "defense-budget-hole",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "שרת האוצר: מערכת הביטחון הוציאה מיליארדים בלי אישור",
+   "summary": "״כאילו אנחנו מדינת עולם שלישי״: כך תיארה שרת האוצר לירן אביסר בן-חורין את מה שגילתה בימיה הראשונים במשרד. במליאת הכנסת סיפרה אתמול על חור של ״מיליארדי שקלים רבים״ בתקציב הביטחון, הוצאות שלטענתה חרגו מחוק התקציב. את הסכום המדויק לא מסרה; ynet מצטט דיווחים על כ-20 מיליארד שקל. תקציב הביטחון המקורי ל-2026 כבר היה שיא, 143 מיליארד. מנכ״ל האוצר יתבקש לברר איך זה קרה.",
+   "why": "התקציב השנתי אמור להיות הרגע שבו הציבור מחליט כמה ביטחון הוא קונה. אם הכסף יצא קודם והאישור מגיע אחר כך, הכנסת רק חותמת. השרה פותחת כך את הקרב מול ליברמן על 2027–2028, והחשבון יגיע במסים, בשירותים או בריבית.",
+   "source": "The Times of Israel · ynet",
+   "url": "https://www.timesofisrael.com/finance-minister-says-she-found-multi-billion-shekel-misuse-in-defense-budget",
+   "sources": [
+    {
+     "name": "Times of Israel: שרת האוצר על הליקויים בתקציב הביטחון",
+     "url": "https://www.timesofisrael.com/finance-minister-says-she-found-multi-billion-shekel-misuse-in-defense-budget"
+    },
+    {
+     "name": "ynet: ״כמו מדינת עולם שלישי״",
+     "url": "https://www.ynetnews.com/business/article/bypoiaibqe"
+    },
+    {
+     "name": "israel.com: מה השרה אמרה ומה לא",
+     "url": "https://www.israel.com/news/finance-minister-tells-knesset-she-found-a-defence-budget-hole-worth-billions"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "החריגה המדווחת מול תקציב הביטחון ל-2026",
+    "unit": " מיליארד ₪",
+    "data": [
+     {
+      "l": "התקציב המקורי",
+      "v": 143
+     },
+     {
+      "l": "החריגה, לפי דיווחים",
+      "v": 20
+     }
+    ],
+    "label": "השרה עצמה לא נקבה בסכום"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1533797387460-5bb8e7985b68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Timon Studler / Unsplash",
+    "link": "https://unsplash.com/photos/three-men-and-one-woman-soldiers-standing-on-rock-during-daytime-sjynUnr9ikA"
+   }
+  },
+  {
+   "id": "new-mad",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "פוריין אפיירס: הרחפן הזול יהפוך את המלחמה ללא משתלמת",
+   "summary": "כטב״ם שאהד עולה עשרות אלפי דולרים. טיל הפטריוט שמפיל אותו עולה מיליונים. מהפער הזה בונים מייקל הורוביץ וקולין קאהל, בכירים לשעבר בפנטגון, תזה הפוכה מהאינטואיציה: הטכנולוגיה מקשה כל כך לתקוף, שמלחמות כיבוש יהפכו לנדירות. הם קוראים לזה ״מניעה הדדית מובטחת״, על משקל ההשמדה ההדדית מהעידן הגרעיני, ומביאים כהוכחה את אוקראינה, שמחזיקה כמעט חמש שנים. את טענת הנגד החזקה מעלה קאהל עצמו: כשמלחמה גדולה לא משתלמת, היריבות גולשת לאזור האפור של חבלה, סייבר ושליחים.",
+   "why": "התזה הזאת יושבת בדיוק על הפיצוץ בסרביה: פחות טנקים, יותר תקלות מסתוריות. לישראל היא חותכת לשני הכיוונים. קשה יותר לכבוש אותה, אבל גם לה קשה יותר להכריע, וכל יירוט יקר משחק לטובת מי ששולח נשק זול.",
+   "source": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl",
+   "sources": [
+    {
+     "name": "Foreign Affairs: The New MAD",
+     "url": "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl"
+    },
+    {
+     "name": "קולין קאהל על הפרדוקס שבלב התזה",
+     "url": "https://colinkahl.substack.com/p/the-old-paradox-at-the-heart-of-the"
+    },
+    {
+     "name": "Stimson Center: ומה אם המנהיגים יקראו לא נכון?",
+     "url": "https://www.stimson.org/2026/mad-to-the-max/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "הכלכלה של היירוט",
+    "a": {
+     "t": "עשרות אלפי $",
+     "s": "כטב״ם שאהד"
+    },
+    "op": "מול",
+    "b": {
+     "t": "מיליוני $",
+     "s": "טיל פטריוט אחד"
+    },
+    "label": "סדרי גודל, לפי המאמר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1520870121499-7dddb6ccbcde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Ian Usher / Unsplash",
+    "link": "https://unsplash.com/photos/black-drone-on-air-over-cloudy-sky-at-daytime-JPAfSd_acI8"
+   }
+  },
+  {
+   "id": "ai-math-breakthrough",
+   "section": "ai",
+   "kind": "מדע ו-AI",
+   "title": "פריצת הדרך של השנה: הוכחה מתמטית שבני אדם מתקשים לקרוא",
+   "summary": "17 מיליון שורות קוד: זה האורך של ההוכחה להשערת רימן, חידה בת 167 שנה, שפרסם בנובמבר המתמטיקאי לבנט אלפוגה מאנתרופיק בעזרת המודל Claude. מומחי Lean, התוכנה שבודקת הוכחות, הודיעו שיש להם ביטחון מלא בנכונותה. כתב העת Science הכתיר את מהפכת ה-AI במתמטיקה לפריצת הדרך של 2026. ועדיין, יותר מ-400 איש חתמו על מכתב נגד אנתרופיק ואופן הפרסום, והמתמטיקאי אנדרו גרנוויל כינה את המסמך ״משובש״. גילוי נאות: Claude משמש גם בעריכת המהדורה הזאת.",
+   "why": "עד היום הוכחה ענתה על שתי שאלות: האם זה נכון, ולמה. המכונה עונה רק על הראשונה. טרנס טאו השווה זאת לטיסה במסוק בלי חלון: מגיעים לפסגה ולא רואים את הדרך. אותה עסקה מחכה לרפואה, למשפט ולהנדסה: תשובה נכונה בלי הסבר.",
+   "source": "Science",
+   "url": "https://www.science.org/doi/10.1126/science.aeo8932",
+   "sources": [
+    {
+     "name": "Science: מאמר המערכת על פריצת הדרך",
+     "url": "https://www.science.org/doi/10.1126/science.aeo8932"
+    },
+    {
+     "name": "Nature: המתמטיקאים נדהמים",
+     "url": "https://www.nature.com/articles/d41586-026-03812-7"
+    },
+    {
+     "name": "Science News",
+     "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai"
+    },
+    {
+     "name": "המכתב הפתוח נגד הפרסום",
+     "url": "https://proofsandprompts.com/2026/12/02/riemanns-hypothesis-and-ai-an-open-letter-to-society/"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "אורך ההוכחה הממוחשבת להשערת רימן",
+    "value": "17 מיליון",
+    "label": "שורות קוד בשפת Lean"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1635372722656-389f87a941b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Thomas T / Unsplash",
+    "link": "https://unsplash.com/photos/a-blackboard-with-a-lot-of-writing-on-it-OPpCbAAKWv8"
+   }
+  },
+  {
+   "id": "end-of-sector",
+   "section": "jewish",
+   "kind": "ציונות דתית",
+   "title": "אחרי הבחירות, בציונות הדתית תוהים: אולי המגזר כבר נגמר",
+   "summary": "בקבוצת יבנה, מהקיבוצים הדתיים הוותיקים, איזנקוט הגיע ראשון בבחירות עם 29.65% מהקולות. לפי הניתוח ב-ynet זה חריג: ככל שהיישוב דתי ואחיד יותר, כך סמוטריץ׳ חזק יותר. אבל מאמר בערוץ 7 מביא הערכה שכ-20% מבני המגזר חצו את הקווים, וקורא להקים מועצה שתאחה את הקרע. מאמר אחר באתר מציע ההפך: לוותר על המגזר, ולבנות מחנה סביב אהבת התורה, העם והארץ, שפתוח גם לחילונים, למסורתיים ולחרדים.",
+   "why": "מאחורי הוויכוח עומדת שאלה ישנה: האם הציונות הדתית היא שבט עם מוסדות ותקציבים, או רעיון שכל אחד יכול לאמץ? שבט יודע להגן על עצמו, רעיון יודע לגדול. קשה לקבל את שני הדברים יחד, גם כשכותבים מתוך אותו מחנה.",
+   "source": "ערוץ 7 · ynet",
+   "url": "https://www.inn.co.il/news/713328",
+   "sources": [
+    {
+     "name": "ערוץ 7: סוף עידן המגזר",
+     "url": "https://www.inn.co.il/news/713328"
+    },
+    {
+     "name": "ערוץ 7: אחרי הקרע",
+     "url": "https://www.inn.co.il/news/713104"
+    },
+    {
+     "name": "ynet: למי הצביעו הדתיים הלאומיים",
+     "url": "https://www.ynet.co.il/judaism/article/rkc6le8pfg"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 1,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי תשובות לאותו קרע",
+    "a": {
+     "t": "לאחד",
+     "s": "מועצה ציבורית לכל הגוונים"
+    },
+    "op": "או",
+    "b": {
+     "t": "לפתוח",
+     "s": "מחנה של רעיון, לא של כיפה"
+    },
+    "label": "שני מאמרי דעה בערוץ 7"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1646995894493-8bb9a1588c76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Marek Studzinski / Unsplash",
+    "link": "https://unsplash.com/photos/a-button-with-the-flag-of-israel-on-it-FSepv7b5N60"
+   }
+  },
+  {
+   "id": "worm-deletes-dna",
+   "section": "tech",
+   "kind": "מדע",
+   "title": "התולעת שמוחקת 61% מה-DNA שלה, וחיה מצוין",
+   "summary": "דמיינו עובר שזורק לפח יותר ממחצית ספר ההוראות שלו, וממשיך לגדול כרגיל. זה מה שעושה Auanema rhodense, תולעת זעירה שחוקרים מוורוויק, ממכון סנגר ומסטנפורד פענחו את הגנום שלה. תאי הגוף חותכים את הכרומוזומים ב-28 נקודות ונפטרים מ-61% מה-DNA. רק התאים שיהפכו לביציות ולזרע שומרים עותק מלא. בחלק שנמחק יש כ-3% מהגנים בלבד, והשאר רצפים שחוזרים על עצמם. למה היא עושה את זה? החוקרים עדיין לא יודעים.",
+   "why": "התרגלנו לחשוב שלכל תא בגוף יש אותו DNA. התולעת מראה שגם זה עניין של החלטה: הגוף הוא עותק מקוצר, והמקור נשמר רק לדור הבא. אצל קרובות משפחה שלה נמחקים אחוז או שניים, כך שמדובר בקפיצה ולא בקוריוז קטן.",
+   "source": "PNAS",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2632821123",
+   "sources": [
+    {
+     "name": "PNAS: המחקר",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2632821123"
+    },
+    {
+     "name": "Phys.org",
+     "url": "https://phys.org/news/2026-12-tiny-worm-deletes-dna-dont.html"
+    },
+    {
+     "name": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "כמה DNA נמחק מתאי הגוף",
+    "unit": "%",
+    "data": [
+     {
+      "l": "Auanema rhodense",
+      "v": 61
+     },
+     {
+      "l": "תולעים קרובות, לכל היותר",
+      "v": 2.3
+     }
+    ]
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1637929476734-bd7f5f78e40a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Warren Umoh / Unsplash",
+    "link": "https://unsplash.com/photos/dna-double-helix-structure--qycBqByWIY"
+   },
+   "spicy": true
+  },
+  {
+   "id": "nba-vegas-price",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "10.5 מיליארד דולר על קבוצה שאין לה שחקנים, שם או אולם",
+   "summary": "אין לה סמל, אין לה מאמן, ועוד לא נבחר מגרש לבנות עליו אולם. ובכל זאת, יורשת וולמארט ננסי וולטון לורי ובעלה מציעים כ-10.5 מיליארד דולר על קבוצת NBA חדשה בלאס וגאס, ועוד 2.5 מיליארד לבניית אולם. הבעלים צפויים להצביע השבוע, ונדרשים 23 קולות מתוך 30. דמי ההצטרפות מתחלקים בין הקבוצות הקיימות, כ-350 מיליון דולר לכל אחת, והשחקנים לא מקבלים מהם דבר: הסכום לא נכלל בעוגת ההכנסות שמשותפת להם.",
+   "why": "הבעלים מוכרים היום נתח מהעתיד. לפי אחת ההערכות, שתי קבוצות חדשות יעלו לכל קבוצה ותיקה כ-14 מיליון דולר בשנה מכספי הטלוויזיה. לפי החישוב שלנו, הצ׳ק מווגאס לבדו מכסה 25 שנה כאלה. מי שמשלם על ההבטחה הוא הקונה, והוא מהמר ששווי הליגה ימשיך לטפס.",
+   "source": "Associated Press · Yahoo Sports",
+   "url": "https://www.thetelegraph.com/sports/article/nba-schedules-vote-on-las-vegas-expansion-22584739.php",
+   "sources": [
+    {
+     "name": "AP: נקבעה הצבעה על לאס וגאס",
+     "url": "https://www.thetelegraph.com/sports/article/nba-schedules-vote-on-las-vegas-expansion-22584739.php"
+    },
+    {
+     "name": "Review-Journal: ההצבעה צפויה השבוע",
+     "url": "https://www.reviewjournal.com/sports/nba/las-vegas-set-for-historic-week-with-nba-expansion-vote-scheduled-3929962/"
+    },
+    {
+     "name": "Yahoo Sports: כמה ירוויח כל בעלים",
+     "url": "https://sports.yahoo.com/articles/current-team-owners-stand-nine-211211326.html"
+    },
+    {
+     "name": "Page Twenty One: למה השחקנים בחוץ",
+     "url": "https://www.pagetwentyone.com/post/nba-las-vegas-expansion-10-billion-economics"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "לאן הולך הכסף",
+    "data": [
+     "10.5 מיליארד $ מהקונים",
+     "30 בעלי קבוצות",
+     "כ-350 מיליון $ לכל אחד",
+     "0 לשחקנים"
+    ],
+    "label": "לפי המחיר המדווח; ההצבעה עוד לא נערכה"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Julian Paefgen / Unsplash",
+    "link": "https://unsplash.com/photos/city-with-lights-turned-on-during-night-time-uxU_jyu9e7U"
+   }
+  },
+  {
+   "id": "guinea-manuscripts",
+   "section": "culture",
+   "kind": "מורשת",
+   "title": "גינאה רוצה להציל כתבי יד עתיקים. המשפחות רוצות שתניח להם",
+   "summary": "איברהימה קילה דיאלו קורא לכתבי היד של משפחתו ״מקדש״. הוא פותח אותם כשהוא מחפש תשובה בהלכה האסלאמית או ברפואה עתיקה. עכשיו ממשלת גינאה מקימה בקונאקרי ״מוזיאון הספר״, ורוצה לרכז בו כתבי יד כאלה מכל הארץ. יועץ לשר התרבות מזהיר מגנבות, מביזה, מהתבלות ומסחר בינלאומי. המשפחות, ששמרו על הדפים לאורך דורות, חוששות לאבד גם את החפץ וגם את השימוש בו.",
+   "why": "בדרך כלל אנחנו מריעים כשאוצר עובר למוזיאון. כאן השאלה מתהפכת: האם טקסט חי יותר מאחורי זכוכית ממוזגת, או בבית שבו עוד קוראים בו? כל קהילה עם גניזה, ארכיון או ספר תורה משפחתי מכירה את הדילמה. שימור מציל את הנייר, ולפעמים מנתק את הקוראים.",
+   "source": "Associated Press",
+   "url": "https://abcnews.com/Technology/wireStory/guinea-plans-museum-preserve-centuries-manuscripts-families-fear-138995020",
+   "sources": [
+    {
+     "name": "AP, דרך ABC News",
+     "url": "https://abcnews.com/Technology/wireStory/guinea-plans-museum-preserve-centuries-manuscripts-families-fear-138995020"
+    },
+    {
+     "name": "Semafor",
+     "url": "https://www.semafor.com/article/12/21/2026/guineas-heirloom-manuscripts-at-risk-of-conakry-museums-centralizing-influence"
+    },
+    {
+     "name": "Africanews",
+     "url": "https://www.africanews.com/2026/12/21/guinea-plans-museum-for-ancient-manuscripts-but-families-fear-losing-heritage/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "איפה כתב יד בטוח יותר?",
+    "a": {
+     "t": "במוזיאון",
+     "s": "מוגן מגנבה ומהתבלות"
+    },
+    "op": "מול",
+    "b": {
+     "t": "בבית",
+     "s": "נקרא, ונשאר של המשפחה"
+    }
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1696513553729-17129c427356?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "The Cleveland Museum of Art / Unsplash",
+    "link": "https://unsplash.com/photos/a-group-of-arabic-writing-on-a-piece-of-paper-Hsyhjjr4mKo"
+   }
+  },
+  {
+   "id": "basel-brand",
+   "section": "design",
+   "kind": "מיתוג",
+   "title": "בזל עיצבה מחדש את האות B, לפי העיקול של הריין",
+   "summary": "הנהר שחוצה את בזל מתעקל במרכז העיר, והעיקול הזה הוא עכשיו אות. סטודיו Made Identity מציריך לקח את קו הריין והפך אותו לבטן של ה-B במותג העירוני החדש, שהושק ב-5 בדצמבר. בית הגופנים השווייצרי Optimo הוסיף את האות לגופן Basel Grotesk, מחווה למקום של העיר בתולדות העיצוב הגרפי. הצבעים הם שחור ולבן בלבד, כמו הדגל. המותג מחליף שורה של סמלים נפרדים, מלשכת התיירות ועד יוזמות של הקנטון.",
+   "why": "ערים מוציאות הון על סמלים שאפשר להדביק על כל עיר אחרת. בזל בחרה בצורה ששייכת רק לה, ובלי צבע אחד מיותר. המחיר: גופים שהיה להם סמל משלהם מוותרים על קצת עצמאות כדי שהעיר תדבר בקול אחד.",
+   "source": "Creative Boom",
+   "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+   "sources": [
+    {
+     "name": "Creative Boom",
+     "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/"
+    },
+    {
+     "name": "קנטון בזל-עיר: ההודעה הרשמית",
+     "url": "https://www.bs.ch/news/2026-eine-neue-dachmarke-fuer-basel"
+    }
+   ],
+   "score": {
+    "total": 12,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "swatch",
+    "caption": "כל הפלטה של בזל",
+    "data": [
+     "#000000",
+     "#ffffff"
+    ],
+    "label": "שחור ולבן, כמו דגל העיר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1627410566847-738061cb6995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Nadine Marfurt / Unsplash",
+    "link": "https://unsplash.com/photos/white-concrete-building-near-body-of-water-during-daytime-BR3PgI31rMA"
+   }
+  },
+  {
+   "id": "self-esteem-aggression",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "לחזק לבריון את הביטחון העצמי? 40 אלף צעירים מראים שזה לא יעזור",
+   "summary": "יש שני הסברים פופולריים לילד אלים: הוא מרגיש אפס, או שהוא חושב שהוא מלך. חוקרים מאוניברסיטת ברן בדקו את שניהם. הם איחדו מחקרים שעקבו לאורך זמן אחרי יותר מ-40 אלף צעירים, ומצאו שגם דימוי עצמי נמוך וגם דימוי עצמי גבוה לא מנבאים תוקפנות בהמשך. מי שתוקפן אמנם נוטה להעריך את עצמו פחות, אבל אולי יש לשני הדברים שורש משותף. רמז קטן מצביע דווקא על הכיוון ההפוך: התוקפנות שוחקת עם הזמן את הדימוי העצמי.",
+   "why": "תוכניות רבות נגד אלימות בבתי ספר מתחילות מחיזוק הביטחון העצמי. אם הקשר אינו סיבתי, הכסף והזמן הולכים למקום הלא נכון. אולי עדיף לטפל בהתנהגות עצמה, והדימוי העצמי ישתפר בעקבותיה.",
+   "source": "Journal of Personality and Social Psychology",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42593999/",
+   "sources": [
+    {
+     "name": "המחקר ב-PubMed",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42593999/"
+    },
+    {
+     "name": "Horizons: אין קשר מנבא",
+     "url": "https://www.horizons-mag.ch/2026/12/03/no-predictive-link-between-self-esteem-and-aggression/"
+    },
+    {
+     "name": "PsyPost",
+     "url": "https://www.psypost.org/aggressive-people-tend-to-have-lower-self-esteem-but-new-research-challenges-what-causes-what/"
+    }
+   ],
+   "score": {
+    "total": 13,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "צעירים במחקרים שאוחדו",
+    "value": "40,000+",
+    "label": "דימוי עצמי לא ניבא תוקפנות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1722261124829-577a2ba0133f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Deny Hill / Unsplash",
+    "link": "https://unsplash.com/photos/a-man-looking-at-himself-in-the-mirror-yoH-EVwxqm4"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "סוקלר הכריע בדקה ה-12 · מכבי ת״א עדיין לא הפסידה, והפער בפסגה גדל ל-7 נקודות",
+   "games": [
+    {
+     "home": "מכבי חיפה",
+     "away": "מכבי תל אביב",
+     "hs": 0,
+     "as": 1,
+     "date": "21.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "בוקר הוביל את פיניקס לניצחון חמישי ברציפות · אבדיה: 12 נקודות ו-0 מ-8 לשלוש · רק תוצאות שאומתו",
+   "games": [
+    {
+     "home": "ברוקלין",
+     "away": "פורטלנד",
+     "hs": 112,
+     "as": 95,
+     "date": "22.12"
+    },
+    {
+     "home": "קליבלנד",
+     "away": "ניו יורק",
+     "hs": 107,
+     "as": 100,
+     "date": "22.12"
+    },
+    {
+     "home": "שארלוט",
+     "away": "פילדלפיה",
+     "hs": 107,
+     "as": 96,
+     "date": "22.12"
+    },
+    {
+     "home": "אורלנדו",
+     "away": "סקרמנטו",
+     "hs": 136,
+     "as": 103,
+     "date": "22.12"
+    },
+    {
+     "home": "מינסוטה",
+     "away": "פיניקס",
+     "hs": 113,
+     "as": 119,
+     "date": "22.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "צמד של אליסון ב-37 דקות · וילה ניצחה בעשרה שחקנים, בלי הפסד ב-12 משחקי ליגה",
+   "games": [
+    {
+     "home": "צ'לסי",
+     "away": "אסטון וילה",
+     "hs": 0,
+     "as": 2,
+     "date": "21.12"
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "note": "בילבאו חזרה מפיגור וסיימה בתשעה שחקנים · המשחק האחרון בליגה ב-2026",
+   "games": [
+    {
+     "home": "אתלטיק בילבאו",
+     "away": "בטיס",
+     "hs": 2,
+     "as": 1,
+     "date": "21.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "22.12 06:53",
+ "watchToday": [
+  {
+   "time": "19:00",
+   "comp": "יורוליג",
+   "match": "בשיקטאש – פנרבחצ'ה",
+   "channel": "ערוץ לא אומת",
+   "why": "דרבי של איסטנבול"
+  },
+  {
+   "time": "20:45",
+   "comp": "יורוליג",
+   "match": "הפועל תל אביב – פרטיזן בלגרד",
+   "channel": "ספורט 5",
+   "why": "הבכורה של סקאריולו על הקווים, בסופיה"
+  },
+  {
+   "time": "21:00",
+   "comp": "יורוליג",
+   "match": "וילרבאן – ברצלונה",
+   "channel": "ערוץ לא אומת",
+   "why": "ברצלונה בחוץ, במחזור ה-19"
+  },
+  {
+   "time": "21:00",
+   "comp": "יורוליג",
+   "match": "באיירן מינכן – אולימפיאקוס",
+   "channel": "ערוץ לא אומת",
+   "why": "אולימפיאקוס במבחן חוץ במינכן"
+  },
+  {
+   "time": "21:30",
+   "comp": "יורוליג",
+   "match": "וירטוס בולוניה – ריאל מדריד",
+   "channel": "ערוץ לא אומת",
+   "why": "ריאל במשחק חוץ קשה באיטליה"
+  },
+  {
+   "time": "22:00",
+   "comp": "הסופר קאפ האיטלקי",
+   "match": "אינטר – לאציו",
+   "channel": "ערוץ לא אומת",
+   "why": "שתי יריבות ותיקות במאבק על הסופר קאפ"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "אחרי מכבי חיפה–מכבי ת״א (21.12), סוף מחזור 15 · חיפה ובית״ר שוות בנקודות · לא אומתה מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "15",
+      "+28",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "15",
+      "+1",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "נקודות בלבד, אחרי צ׳לסי–אסטון וילה (21.12) · מקומות 15–19 לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "30"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "לידס",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אסטון וילה",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "האל סיטי",
+     "vals": [
+      "24"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "צ'לסי",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "בורנמות'",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "20"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "אברטון",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית לפי דיווחים עד 21.12, תחילת הפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חמש הראשונות, אחרי משחקי הלילה שאומתו · השאר לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "21",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "19",
+      "9"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "פילדלפיה",
+     "vals": [
+      "19",
+      "10"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "17",
+      "11"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דטרויט",
+     "vals": [
+      "16",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "שלוש הראשונות לפי nba.com · השאר לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "24",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "22",
+      "6"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "21",
+      "8"
+     ]
+    }
+   ]
+  }
+ ]
+}
