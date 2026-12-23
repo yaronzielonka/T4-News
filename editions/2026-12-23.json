@@ -1,0 +1,1335 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T04:52:25Z",
+ "no": 45,
+ "title": "טראמפ לאיזנקוט: ישראל כבר לא צריכה את הסיוע",
+ "art": {
+  "style": "story",
+  "motif": "israel"
+ },
+ "image": {
+  "url": "https://images.unsplash.com/photo-1690586838249-4b69bd57161d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+  "kind": "unsplash",
+  "credit": "Rafik Wahba / Unsplash",
+  "link": "https://unsplash.com/photos/a-fighter-jet-sitting-on-top-of-an-airport-tarmac-It7OWt8wb5s"
+ },
+ "singles": [
+  {
+   "text": "קושנר הציב לאירופה תנאי: ארה״ב תשקול ערבויות ביטחון לאוקראינה רק אחרי שהיבשת תגבש מסגרת ביטחון חדשה מול רוסיה. בכיר ביטחוני אירופי הגיב: ״אוויר חם״.",
+   "why": "אם זה לא רק לחץ, למוסקבה תהיה מילה בשאלה אם אוקראינה תקבל הגנה."
+  },
+  {
+   "text": "רזא שהראבי פראהאני נהרג ביום ראשון ממטען ברכבו ממערב לטהרן. לפי אקסיוס הוא הוביל את תוכנית הנשק הכימי של איראן. טהרן לא אישרה זאת, וישראל סירבה להגיב.",
+   "why": "אם הדיווח נכון, מלחמת הצללים התרחבה מהגרעין ומהטילים גם לנשק כימי."
+  },
+  {
+   "text": "בית הנבחרים אישר ב-331 מול 0 את חבילת הפיקוח על יצוא שבבי AI, יום אחרי הסנאט. הנאסד״ק ירד אתמול ב-1.1%, והחוק מחכה לחתימת טראמפ.",
+   "why": "שבבים נעשים סחורה ביטחונית, וכל מי שקונה אותם, גם בישראל, יצטרך להוכיח איפה הם נמצאים."
+  },
+  {
+   "text": "הקונגרס אישר חוק שמסדיר תשלום לספורטאי מכללות: תקרה של כ-48.8 מיליון דולר בשנה לכל אוניברסיטה, ועד 20% שחקנים זרים בסגל. החוק מחכה לטראמפ.",
+   "why": "המסלול של כישרונות ישראלים דרך המכללות בארה״ב עלול להצטמצם."
+  }
+ ],
+ "polymarket": {
+  "question": "האם ארה״ב תימנע מתקיפה באיראן עד אמצע ינואר?",
+  "statement": "שארה״ב לא תתקוף באיראן עד 15 בינואר",
+  "prob": 55,
+  "change": 6,
+  "changeLabel": "מאז 21.12",
+  "points": [
+   {
+    "l": "לפני כשבוע",
+    "v": 34
+   },
+   {
+    "l": "21.12",
+    "v": 49
+   },
+   {
+    "l": "דגימה אחרונה",
+    "v": 55
+   }
+  ],
+  "related": "trump-eisenkot-aid",
+  "url": "https://coinstats.app/prediction-markets/odds/politics/us-iran-effective-ceasefire-continues-throughptptpt-20261130/",
+  "source": "Polymarket · לפי CoinStats, שעת הדגימה לא צוינה · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "trump-eisenkot-aid",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "טראמפ לאיזנקוט: ישראל כבר לא צריכה את הסיוע",
+   "summary": "איזנקוט הגיע למאר-א-לאגו כדי להציל 3.8 מיליארד דולר בשנה, ושמע מהמארח שהכסף כבר לא נחוץ. לפי טראמפ, מי שהציע לסיים את הסיוע הצבאי היה נתניהו, והוא רק הסכים. ההסכם הנוכחי נמשך עד 2028, אבל בנובמבר הודיע טראמפ שהתשלום ייפסק כבר בסוף השנה. כשנשאל אתמול אם הסוף יגיע בשבוע הבא או ב-2028, התחמק. על איראן הסכימו השניים שאין תוכנית מיידית לתקוף, שעות אחרי שנתניהו קרא להם לעשות זאת.",
+   "why": "בלי הסיוע, ישראל תקנה נשק אמריקאי מכספי המסים שלה, בדיוק כשהאוצר מחפש מיליארדים לביטחון. מצד שני, מי שמשלם לבד תלוי פחות ברצון הטוב של וושינגטון. זה הטרייד-אוף: עצמאות עולה כסף.",
+   "source": "The Times of Israel · Washington Times",
+   "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran",
+   "sources": [
+    {
+     "name": "Times of Israel: הפגישה הראשונה",
+     "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
+    },
+    {
+     "name": "Washington Times: טראמפ לא זז בעניין הסיוע",
+     "url": "https://www.washingtontimes.com/news/2026/dec/22/eisenkot-cant-sway-trump-ending-us-military-aid-israel-dont-need/"
+    },
+    {
+     "name": "The Hill: אין תוכנית מיידית לתקוף באיראן",
+     "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/"
+    },
+    {
+     "name": "בלומברג: הסיוע על השולחן",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה כל צד רצה מהסיוע",
+    "a": {
+     "t": "עד 2028",
+     "s": "איזנקוט: לכבד את ההסכם הקיים"
+    },
+    "op": "מול",
+    "b": {
+     "t": "לא צריך",
+     "s": "טראמפ: ישראל עשירה מספיק"
+    },
+    "label": "3.8 מיליארד דולר בשנה, ומועד סיום לא ברור"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1690586838249-4b69bd57161d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Rafik Wahba / Unsplash",
+    "link": "https://unsplash.com/photos/a-fighter-jet-sitting-on-top-of-an-airport-tarmac-It7OWt8wb5s"
+   }
+  },
+  {
+   "id": "anthropic-pause",
+   "section": "ai",
+   "kind": "מאחורי הקלעים",
+   "title": "אנתרופיק הבטיחה להאט. מבפנים אומרים: ההשהיה חסרת משמעות",
+   "summary": "״חסרת משמעות״: כך תיאר גורם מבפנים את ההשהיה שעליה הכריזה אנתרופיק. לפי אקסיוס, ששוחח עם כתריסר אנשים שקרובים לחברה, רק שלב אחד נדחה, האימון המקדים של המודל הבא, בשישה שבועות לפחות. הניסויים שלפניו, שלדברי המקורות חשובים יותר, נמשכים. באותו יום דיווח הפייננשל טיימס שהחברה צופה בינה מלאכותית שמשפרת את עצמה כבר באמצע 2027. המנכ״ל דריו אמודיי כתב מראש שהמו״פ הפנימי הקטן לא נעצר.",
+   "why": "אם מי שמציגה את עצמה כחברה הזהירה בענף לא מצליחה לעצור, קשה לצפות שאחרות יעשו זאת מרצון. כל האטה וולונטרית מפנה מקום למתחרים, ולכן הלחץ יעבור לרגולטורים. גילוי נאות: המהדורה הזאת נערכת בעזרת Claude, מודל של אנתרופיק.",
+   "source": "Financial Times · Axios",
+   "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+   "sources": [
+    {
+     "name": "אקסיוס: ההשהיה לא באמת מאטה",
+     "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+    },
+    {
+     "name": "Business Standard: התחזית לאמצע 2027, בעקבות ה-FT",
+     "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-expects-self-improving-ai-to-emerge-by-mid-2027-raising-concerns-126122200365_1.html"
+    },
+    {
+     "name": "Digital Trends: הביקורת מבפנים",
+     "url": "https://www.digitaltrends.com/computing/the-ai-industrys-self-appointed-safety-champion-is-being-called-out-by-its-own-insiders/"
+    }
+   ],
+   "score": {
+    "total": 24,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה נעצר ומה ממשיך",
+    "a": {
+     "t": "נדחה",
+     "s": "האימון המקדים, מנובמבר לינואר"
+    },
+    "op": "מול",
+    "b": {
+     "t": "נמשך",
+     "s": "הניסויים שמכינים אותו"
+    },
+    "label": "לפי מקורות של אקסיוס"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Taylor Vick / Unsplash",
+    "link": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+   }
+  },
+  {
+   "id": "electoral-college",
+   "section": "policy",
+   "kind": "מאחורי הקלעים",
+   "title": "חמש מדינות יכולות לעקוף את שיטת האלקטורים, בלי לגעת בחוקה",
+   "summary": "כדי להחליף את הדרך שבה בוחרים נשיא אמריקאי לא צריך לתקן את החוקה. מספיק חוזה. 18 מדינות ומחוז קולומביה כבר התחייבו לתת את האלקטורים שלהן למנצח בקולות הבוחרים בכל המדינה, והן מחזיקות 222 מתוך 270 האלקטורים הדרושים. אחרי הבחירות בנובמבר, הדמוקרטים יכולים להעביר את החוק גם באריזונה, במישיגן, בנוואדה, בפנסילבניה ובוויסקונסין. יחד זה 283. אקסיוס חשף אתמול ששני ארגונים שמרניים פותחים שם קמפיין כדי לעצור את המהלך.",
+   "why": "אם ההסכם ייכנס לתוקף עד 2028, מועמדים ירדפו אחרי קולות בקליפורניה ובטקסס, ולא רק בקומץ מדינות מתנדנדות. המבקרים טוענים שחוזה כזה טעון אישור של הקונגרס. התוצאה הסבירה היא קרב בבית המשפט העליון, אולי בלב מערכת בחירות.",
+   "source": "Axios · Votebeat",
+   "url": "https://www.votebeat.org/national/2026/11/16/national-popular-vote-interstate-compact-electoral-college-2028-election/",
+   "sources": [
+    {
+     "name": "Votebeat: איך ההסכם יכול להחליף את האלקטורים",
+     "url": "https://www.votebeat.org/national/2026/11/16/national-popular-vote-interstate-compact-electoral-college-2028-election/"
+    },
+    {
+     "name": "Newsmax: הקמפיין השמרני, בעקבות אקסיוס",
+     "url": "https://www.newsmax.com/politics/gop-defend-electoral-college/2026/12/22/id/1280399/"
+    },
+    {
+     "name": "NPR: המכשולים שנשארו",
+     "url": "https://www.npr.org/2026/11/21/nx-s1-6044237/electoral-college-national-popular-vote-interstate-compact"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "source": "IDI",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "כמה אלקטורים מחזיקות מדינות ההסכם",
+    "unit": "",
+    "data": [
+     {
+      "l": "היום",
+      "v": 222
+     },
+     {
+      "l": "הסף",
+      "v": 270
+     },
+     {
+      "l": "עם חמש המדינות",
+      "v": 283
+     }
+    ],
+    "label": "ההסכם תקף רק מעל 270"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1787091331484-6b4b1ab0e28f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Ashley Diane Worsham / Unsplash",
+    "link": "https://unsplash.com/photos/i-voted-sticker-with-american-flag--BU36Vkmd-0"
+   }
+  },
+  {
+   "id": "china-yields",
+   "section": "economy",
+   "kind": "כסף וריבית",
+   "title": "סין מלווה לעצמה ב-1.5%. השוק מתמחר שנים של קיפאון",
+   "summary": "ממשלת ארה״ב משלמת יותר מ-5% על חוב לעשר שנים. ממשלת סין משלמת 1.52%, הנמוך ביותר שנרשם אי פעם. זה נשמע כמו ציון לשבח, אבל המשקיעים רצים לאג״ח כי הם לא מוצאים במה אחר להשקיע. הנדל״ן שקוע, והמכירות הקמעונאיות עלו בנובמבר ב-0.5% בלבד. בשוק כבר מדברים על יפן של שנות ה-90, אם כי בסטנדרד צ׳רטרד מזכירים שהיצוא והתעשייה המתקדמת של סין הם סיפור אחר לגמרי.",
+   "why": "סין שלא קונה בבית תמכור עוד יותר בחוץ: רכבים, פאנלים ושבבים זולים. לצרכן הישראלי זה טוב, ליצרנים שמתחרים בה פחות. והבנקים הסיניים, שעמוסים באג״ח ארוכות, ייפגעו קשה אם התשואות יקפצו.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "sources": [
+    {
+     "name": "CNBC: התשואות בשפל והחשש מקיפאון",
+     "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+    },
+    {
+     "name": "GazeWire: הוויכוח על ההשוואה ליפן",
+     "url": "https://gazewire.com/economy/china-s-record-low-bond-yields-revive-the-japan-stagnation-debate"
+    },
+    {
+     "name": "Babypips: סיכום השווקים, 22.12",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "תשואה על אג״ח ממשלתית לעשר שנים",
+    "unit": "%",
+    "data": [
+     {
+      "l": "ארה״ב",
+      "v": 5.0
+     },
+     {
+      "l": "סין",
+      "v": 1.52
+     }
+    ],
+    "label": "22 בדצמבר"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1760013723733-a44f972d8ab5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Nick Hui / Unsplash",
+    "link": "https://unsplash.com/photos/skyscrapers-partially-obscured-by-low-lying-clouds-A9nykomOgfA"
+   }
+  },
+  {
+   "id": "huang-succession",
+   "section": "mgmt",
+   "kind": "ניהול",
+   "title": "הואנג: לבחור יורש אחד זה להוריד בדרגה 59 אחרים",
+   "summary": "״אם אוטובוס ידרוס אותי, ולאחרונה זה הרגיש כאילו זה קרה״: כך הסביר ג׳נסן הואנג למה לאנבידיה יש סוף סוף תוכנית חירום. בנובמבר הוא פינה את כיסאו ל-11 ימים, וסמנכ״לית הכספים קולט קרס מילאה את מקומו. עכשיו יש צוות שמוכן להיכנס לתפקיד, עם אנשי מכירות, שרשרת אספקה וכספים. יורש הוא עדיין מסרב לסמן. ברגע שבוחרים אחד, אמר בפודקאסט No Priors, לא קידמת אותו, אלא הורדת 59 אחרים. באותו יום הורידה S&P את דירוג האשראי של החברה בדרגה.",
+   "why": "ספרי הניהול ממליצים לסמן יורש מוקדם. הואנג טוען שהסימון עצמו הורס את ההנהלה. לעובדים זה מעורר מוטיבציה, למשקיעים זה סיכון: החברה שמחזיקה את ראלי ה-AI עדיין תלויה באדם אחד.",
+   "source": "Bloomberg · The Next Web",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
+   "sources": [
+    {
+     "name": "בלומברג: תוכנית החירום",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies"
+    },
+    {
+     "name": "The Next Web: התוכנית והורדת הדירוג",
+     "url": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade"
+    },
+    {
+     "name": "כלכליסט CTech: אחרי המשבר",
+     "url": "https://www.calcalistech.com/ctechnews/article/gzpxqplup"
+    },
+    {
+     "name": "Tekedia: הציטוטים מהפודקאסט",
+     "url": "https://www.tekedia.com/nvidias-jensen-huang-creates-emergency-leadership-team-after-succession-planning-concerns/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "החשבון של הואנג",
+    "data": [
+     {
+      "l": "מקודם אחד",
+      "v": 1
+     },
+     {
+      "l": "מנהלים שמרגישים שירדו",
+      "v": 59
+     }
+    ],
+    "label": "לפי דבריו ב-No Priors"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Benjamin Child / Unsplash",
+    "link": "https://unsplash.com/photos/oval-brown-wooden-conference-table-and-chairs-inside-conference-room-GWe0dlVD9e0"
+   }
+  },
+  {
+   "id": "tablet-system-failure",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "מהנדס תוכנה מאבחן את ישראל: המערכת איבדה את המשוב",
+   "summary": "מה קורה כשמהנדס תוכנה בדימוס קורא את הפוליטיקה הישראלית כמו קוד תקול? שאול בורנשטיין מפרסם ב-Tablet מסה שנשענת על הקיברנטיקה, תורת הבקרה של נורברט וינר ורוס אשבי. הכלל של אשבי פשוט: מערכת שורדת רק אם הגמישות שלה גדולה לפחות כמו האיומים עליה. לטענתו, שלושה מנגנוני משוב נשחקים בישראל: הנטל הביטחוני המשותף, ההון האנושי והאחריות של המוסדות. סימפטום אחד בעיניו הוא ממשלה שנשענת על רע״מ ועל הימנעות הרשימה המשותפת. הטענה הנגדית החזקה: צירוף אזרחים ערבים למשחק הוא דווקא תוספת גמישות, לא תקלה.",
+   "why": "המסה מזיזה את השאלה מ״מי צודק״ ל״האם המערכת עוד מסוגלת לתקן את עצמה״. אפשר לדחות את המסקנה הפוליטית ולהישאר עם המבחן: כשהשירות והלימודים נעשים רשות, מי שנושא בנטל יכול פשוט לעזוב.",
+   "source": "Tablet",
+   "url": "https://www.tabletmag.com/sections/israel-middle-east/articles/israel-system-failure",
+   "sources": [
+    {
+     "name": "Tablet: Israel’s System Failure",
+     "url": "https://www.tabletmag.com/sections/israel-middle-east/articles/israel-system-failure"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 0,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "שלושת מנגנוני המשוב שנשחקים, לפי המסה",
+    "data": [
+     "נטל ביטחוני משותף",
+     "הון אנושי",
+     "אחריות המוסדות"
+    ],
+    "label": "כשהמשוב נחלש, התקלה לא מתוקנת"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1768594617612-8ecd702e32ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "George / Unsplash",
+    "link": "https://unsplash.com/photos/cityscape-with-historic-buildings-and-green-trees-G9rh93LBEqI"
+   }
+  },
+  {
+   "id": "failure-gap",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "בכל משחק יש מפסיד. אז למה אנחנו מנחשים שיש פחות?",
+   "summary": "בספורט החשבון סגור: על כל ניצחון יש הפסד. ובכל זאת, כשביקשו מאנשים להעריך כמה פעמים קבוצות ושחקנים מפסידים, הם ניחשו נמוך מדי. חוקרים בהובלת לורן אסקרייס-וינקלר בדקו כ-3,000 משתתפים ביותר מ-30 תחומי חיים, ומצאו אותו עיוורון כמעט בכל מקום. הסיבה היא מה שלא מספרים לנו: סריקה של כ-2.4 מיליון כתבות העלתה שכישלונות מקבלים פחות אזכורים מהצלחות. המאמר התפרסם השנה ב-Journal of Personality and Social Psychology.",
+   "why": "העיוורון הזה מעצב מדיניות. אנשי חינוך שקיבלו את הנתונים האמיתיים תמכו פחות בהשעיית תלמידים, ובוחרים תמכו פחות בכליאה המונית. מי שחושב שכולם מצליחים נוטה להעניש את מי שנכשל, גם כשזה הוא עצמו.",
+   "source": "PsyPost · JPSP",
+   "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/",
+   "sources": [
+    {
+     "name": "PsyPost: גם כשהחשבון ברור",
+     "url": "https://www.psypost.org/intriguing-psychology-research-shows-you-probably-underestimate-how-often-things-fail-even-when-the-math-is-obvious/"
+    },
+    {
+     "name": "PubMed: המאמר",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41143789/"
+    },
+    {
+     "name": "SSRN: נוסח מלא",
+     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5407064"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "היקף המחקר",
+    "value": "30+",
+    "label": "תחומי חיים שבהם המעיטו בשיעור הכישלונות"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1714623352740-4e74442ad9fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Bruno Cal / Unsplash",
+    "link": "https://unsplash.com/photos/a-soccer-player-covers-his-face-with-his-hands-FtKkmHI69tg"
+   }
+  },
+  {
+   "id": "pituitary-mouth",
+   "section": "tech",
+   "kind": "מדע",
+   "spicy": true,
+   "title": "הבלוטה שמנהלת לנו את ההורמונים התחילה בתקרת הפה",
+   "summary": "יותרת המוח יושבת בבסיס המוח ומנהלת צמיחה, רבייה ותגובה ללחץ. מאובנים של דגים קדומים מראים שהיא התחילה במקום אחר לגמרי: זוג מבנים על תקרת הפה. צוות בהובלת ולריה ואשקנינובה סרק בקרינת סינכרוטרון שישה דגים מאובנים, ובהם דג מתקופת הדבון ששמור במוזיאון הלאומי בפראג. דג חי אחד, כימרה שמכונה ״דג פיל״, עדיין מחזיק את הבלוטה בתקרת הפה, מאוחה לגוש אחד. המחקר התפרסם ב-Nature, ובמאמר נלווה חוקרים אחרים מעירים שהתמונה עוד לא סגורה.",
+   "why": "הגוף שלנו הוא לא תכנון נקי אלא שיפוץ על גבי שיפוץ. החוקרים מציעים שהמקור הזוגי יכול להסביר למה אצל חלק מהחולים מתפתחים שני גידולים זה לצד זה. זו עדיין השערה.",
+   "source": "Nature · Phys.org",
+   "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html",
+   "sources": [
+    {
+     "name": "Phys.org: הבלוטה שהתחילה בפה",
+     "url": "https://phys.org/news/2026-12-pituitary-gland-paired-mouth-fish.html"
+    },
+    {
+     "name": "Newzino: המאובנים והביקורת",
+     "url": "https://newzino.com/story/fixing-a-hole-in-vertebrate-evolution-f50144"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "המסע של בלוטה אחת",
+    "data": [
+     "זוג מבנים בתקרת הפה",
+     "איחוי לגוש אחד",
+     "בסיס המוח"
+    ],
+    "label": "לפי שישה דגים מאובנים ודג חי אחד"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1613059312885-8a758073461b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Jacqueline Martinez / Unsplash",
+    "link": "https://unsplash.com/photos/black-and-white-nike-shoe-Nc49IqsNm3E"
+   }
+  },
+  {
+   "id": "kabul-reading-club",
+   "section": "culture",
+   "kind": "קולנוע וספרות",
+   "title": "בקאבול קוראות את אנה פרנק בסתר, ומצלמות בטלפון",
+   "summary": "אחד הדברים הראשונים שרוקשאנה צילמה בטלפון היה יריד ספרים בקאבול. היא אחת משלוש צעירות שהחומרים שצילמו הפכו לסרט ״מועדון הקריאה הסודי של קאבול״. הבמאית שאקיבה אדיל, אפגאנית שחיה בפינלנד, קיבלה מחברה את יומנה של אנה פרנק, זיהתה בו את חייה והציעה לצעירות להקים סביבו מועדון. את הסרט, שעומד במרוץ לאוסקר התיעודי, ביימה עם אלינה הירבונן. גם האקונומיסט מספר בגיליון החגים על מועדון קריאה מקוון של אפגאניות. שם קוראות קפקא.",
+   "why": "נערה יהודייה שהסתתרה באמסטרדם נעשתה המורה של צעירות מוסלמיות תחת הטליבאן. משטר יכול לסגור בתי ספר, אבל קשה לו יותר לעצור ספר שעובר מיד ליד. הטרייד-אוף אכזרי: כדי שהעולם יראה אותן, הן מסתכנות.",
+   "source": "Screen Anarchy · The Hollywood Reporter",
+   "url": "https://screenanarchy.com/2026/12/oscars-2027-interview-the-secret-reading-club-of-kabul.html",
+   "sources": [
+    {
+     "name": "Screen Anarchy: ריאיון עם הבמאיות",
+     "url": "https://screenanarchy.com/2026/12/oscars-2027-interview-the-secret-reading-club-of-kabul.html"
+    },
+    {
+     "name": "הוליווד ריפורטר: ״הן רוצות שישמעו ויראו אותן״",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/the-secret-reading-club-of-kabul-doc-afghan-women-taliban-1236529838/"
+    },
+    {
+     "name": "POV: ביקורת",
+     "url": "https://povmagazine.com/the-secret-reading-club-of-kabul-review-the-anne-frank-story-as-it-plays-out-today/"
+    },
+    {
+     "name": "תוכן גיליון החגים של האקונומיסט",
+     "url": "https://intellicurious.com/2026/12/17/the-economist-magazine-december-19-2026/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "הארץ",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "type": "podcast",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "מי צילמה את הסרט",
+    "value": "3",
+    "label": "צעירות בקאבול, עם הטלפונים שלהן"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1638575319006-bfe92b7fbfba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "Mohammad Hussaini / Unsplash",
+    "link": "https://unsplash.com/photos/a-view-of-a-city-with-mountains-in-the-background-VkwhhTLyhi0"
+   }
+  },
+  {
+   "id": "guggenheim-abu-dhabi",
+   "section": "design",
+   "kind": "אדריכלות",
+   "title": "הגוגנהיים של אבו דאבי נפתח אחרי 20 שנה, בלי האדריכל שלו",
+   "summary": "פרנק גרי תכנן את המוזיאון הגדול האחרון שלו ב-2006, ומת שנה לפני שהדלתות נפתחו. הגוגנהיים באבו דאבי נפתח ב-11 בדצמבר, אחרי שהמשבר של 2008, האביב הערבי ומכרז שבוטל עצרו אותו שוב ושוב. בדרך הכריזו יותר מ-130 אמנים ואוצרים על חרם בגלל היחס לפועלים המהגרים. התוצאה: כ-84 אלף מ״ר, יותר מאלף יצירות וחרוטים ענקיים. ״יותר שרירים מברק״, פסק ה-Architect’s Newspaper. מבקר אחר כתב שזה כבר מוזיאון לגרי עצמו.",
+   "why": "בילבאו הפכה את גרי לנוסחה: בניין אחד מציל עיר. באבו דאבי הנוסחה מתהפכת, והעיר העשירה קונה את השם. לפי Dwell, היא רשאית לוותר עליו בעוד עשור. המפרץ קונה היום תרבות כפי שקנה כדורגל, והמוסדות במערב נעשים תלויים בכסף הזה.",
+   "source": "The Architect’s Newspaper · Dwell",
+   "url": "https://www.archpaper.com/2026/12/frank-gehry-guggenheim-abu-dhabi/",
+   "sources": [
+    {
+     "name": "The Architect’s Newspaper: ביקורת",
+     "url": "https://www.archpaper.com/2026/12/frank-gehry-guggenheim-abu-dhabi/"
+    },
+    {
+     "name": "Dezeen: הפתיחה",
+     "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/"
+    },
+    {
+     "name": "Dwell: מה צריך לדעת",
+     "url": "https://www.dwell.com/article/design-news-frank-gehry-abu-dhabi-gen-z-realtors-4774c795"
+    },
+    {
+     "name": "Yahoo: אחרי כמעט 20 שנות המתנה",
+     "url": "https://www.yahoo.com/news/world/articles/guggenheim-abu-dhabi-opens-doors-113636723.html"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "שני עשורים של עצירות",
+    "data": [
+     "2006: ההכרזה",
+     "2011: מכרז מבוטל",
+     "2019: חוזרים לעבוד",
+     "2026: הפתיחה"
+    ],
+    "label": "גרי מת בדצמבר 2025"
+   },
+   "image": {
+    "url": "https://images.unsplash.com/photo-1672324016837-4b803c38fc95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=1080",
+    "kind": "unsplash",
+    "credit": "הלובר השכן באבו דאבי · Yan Ma / Unsplash",
+    "link": "https://unsplash.com/photos/a-large-building-with-a-dome-on-top-of-it-next-to-a-body-of-water-OYbl248asqQ"
+   }
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ]
+ },
+ "scores": [
+  {
+   "league": "NBA",
+   "note": "דטרויט קלעה 20 שלשות, שיא העונה שלה, גם בלי קנינגהאם · 31 נקודות לגילג׳ס-אלכסנדר · גולדן סטייט–דאלאס לא אומתה",
+   "games": [
+    {
+     "home": "אוקלהומה סיטי",
+     "away": "דטרויט",
+     "hs": 117,
+     "as": 127,
+     "date": "23.12"
+    },
+    {
+     "home": "וושינגטון",
+     "away": "טורונטו",
+     "hs": 109,
+     "as": 102,
+     "date": "23.12"
+    }
+   ]
+  },
+  {
+   "league": "יורוליג",
+   "note": "ניצחון בבכורה של סקאריולו · 20 נקודות ללידיי, 18 ו-10 ריבאונדים לאוטורו · הפועל במקום ה-12: 9 ניצחונות, 10 הפסדים",
+   "games": [
+    {
+     "home": "הפועל תל אביב",
+     "away": "פרטיזן בלגרד",
+     "hs": 101,
+     "as": 90,
+     "date": "22.12"
+    }
+   ]
+  },
+  {
+   "league": "הסופר קאפ האיטלקי",
+   "note": "צמד של איסקסן בסן סירו · הזכייה השישית של לאציו בגביע",
+   "games": [
+    {
+     "home": "אינטר",
+     "away": "לאציו",
+     "hs": 1,
+     "as": 2,
+     "date": "22.12"
+    }
+   ]
+  }
+ ],
+ "scoresAsOf": "23.12 06:00",
+ "watchToday": [
+  {
+   "time": "21:05",
+   "comp": "יורוליג",
+   "match": "מכבי תל אביב – אנאדולו אפס",
+   "channel": "ספורט 5",
+   "why": "משחק ״בית״ בבלגרד, בלי מדר וסורקין"
+  },
+  {
+   "time": "02:30",
+   "comp": "NBA",
+   "match": "בוסטון – פורטלנד",
+   "channel": "ערוץ לא אומת",
+   "why": "אבדיה מול המוליכה במזרח, תשעה ניצחונות ברצף"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "אחרי מכבי חיפה–מכבי ת״א (21.12), סוף מחזור 15 · חיפה ובית״ר שוות בנקודות · לא אומתה מול הטבלה הרשמית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "15",
+      "+28",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "15",
+      "+1",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "נקודות בלבד, אחרי צ׳לסי–אסטון וילה (21.12) · מקומות 15–19 לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "30"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "לידס",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אסטון וילה",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "האל סיטי",
+     "vals": [
+      "24"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "צ'לסי",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "בורנמות'",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "20"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "אברטון",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית לפי דיווחים עד 21.12, תחילת הפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חמש הראשונות, מעודכן עם הניצחון של דטרויט הלילה · השאר לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "21",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "19",
+      "9"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "פילדלפיה",
+     "vals": [
+      "19",
+      "10"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "17",
+      "11"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דטרויט",
+     "vals": [
+      "17",
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "שלוש הראשונות לפי nba.com · השאר לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "24",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "22",
+      "6"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "21",
+      "8"
+     ]
+    }
+   ]
+  }
+ ]
+}
