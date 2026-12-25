@@ -1,0 +1,1323 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T04:52:35Z",
+ "no": 47,
+ "title": "ברנע: התקיפה בקטאר הייתה אסון, והיא שהביאה את עסקת החטופים",
+ "art": {
+  "style": "story",
+  "motif": "israel"
+ },
+ "singles": [
+  {
+   "text": "טראמפ אמר ל-NBC שיחליט בתוך שבועות אם לתקוף בקובה. הצבא האמריקאי הודיע השבוע על תרגילים ליד גואנטנמו, ובסנאט הוגשה הצעה שתחייב אותו לקבל אישור מהקונגרס.",
+   "why": "אם זה יתקדם, וושינגטון תפתח חזית ליד הבית בזמן שהמצור על איראן נמשך."
+  },
+  {
+   "text": "מודל של חברת הייעוץ Anova מעריך שבשתי רעידות האדמה בוונצואלה ביוני נהרגו כ-34,800 בני אדם, פי חמישה מהמספר הרשמי. טווח ההערכה: 27 עד 40 אלף.",
+   "why": "אם האומדן יתבסס, הוויכוח יעבור מאסון טבע לשאלה מה השלטון ידע ולא סיפר."
+  },
+  {
+   "text": "ההייטק הישראלי איבד כ-12 אלף עובדים בשנתיים וירד לכ-405 אלף, לפי חברת ההשמה אתוסיה. באנבידיה ישראל מספר העובדים דווקא קפץ ב-24.4% בשנה.",
+   "why": "אם הפער יתרחב, הענף ימשיך לייצר אקזיטים ומסים, אבל פחות משרות."
+  },
+  {
+   "text": "רע״מ דורשת להיכנס רשמית לממשלה לפני אישור תקציב 2027. באותו ערב הפגינו אלפים ברחבי הארץ נגד הממשלה, שקמה ברוב של 58 מול 50.",
+   "why": "אם איזנקוט יסכים, הוא יקבל תקציב יציב יותר ומחאה חריפה יותר."
+  }
+ ],
+ "polymarket": {
+  "question": "האם טראמפ יטיל וטו על חוק השבבים?",
+  "statement": "שטראמפ יטיל וטו על חוק השבבים",
+  "prob": 16,
+  "change": -47,
+  "changeLabel": "ביממה",
+  "points": [
+   {
+    "l": "23.12",
+    "v": 63
+   },
+   {
+    "l": "24.12",
+    "v": 16
+   }
+  ],
+  "related": "trump-signs-chips",
+  "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill",
+  "source": "Polymarket · לפי Unusual Whales, 24.12 · דגימות אחרות מאותו יום הראו כ-8% · מסחר דל · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "barnea-doha",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "ברנע: התקיפה בקטאר הייתה אסון, והיא שהביאה את עסקת החטופים",
+   "summary": "״במבחן התוצאה, באופן פרדוקסלי״: כך מסביר דדי ברנע איך כישלון הפך להישג. ראש המוסד לשעבר התנגד לתקיפת צמרת חמאס בדוחא בספטמבר 2025, כי חשש שקטאר תפרוש מהתיווך. נתניהו דחה את עמדתו, התקיפה נכשלה בגלל טעות מודיעינית, וקטאר קיבלה הגנה אמריקאית. אבל לדבריו, דווקא התקיפה וההתנצלות שבאה אחריה הביאו להסכם. נתניהו צדק ואתה טעית? בריאיון ל״עובדה״ הוא ענה רק שהחטופים הם השורה התחתונה.",
+   "why": "קל לשפוט החלטה לפי התוצאה, וזו בדיוק המלכודת: גם הימור גרוע יכול להצליח. לפי ברנע, באוקטובר 2023 הוא נכנס בכוח ללשכת ראש הממשלה כדי לעצור תקיפה מוקדמת בלבנון. לדבריו, מבצע הביפרים עוד לא היה מוכן אז. זו גרסתו של ברנע, ומי שיבדוק אותה יצטרך גם את הפרוטוקולים.",
+   "source": "The Times of Israel · N12",
+   "url": "https://www.timesofisrael.com/liveblog_entry/barnea-failed-qatar-strike-a-catastrophe-but-led-to-hostage-deal-qatargate-troubling-but-not-espionage",
+   "sources": [
+    {
+     "name": "Times of Israel: ״אסון״ שהביא לעסקה",
+     "url": "https://www.timesofisrael.com/liveblog_entry/barnea-failed-qatar-strike-a-catastrophe-but-led-to-hostage-deal-qatargate-troubling-but-not-espionage"
+    },
+    {
+     "name": "Times of Israel: עיקרי הריאיון",
+     "url": "https://www.timesofisrael.com/ex-mossad-chief-recounts-inside-stories-of-hezbollah-pager-op-haniyeh-killing-and-more"
+    },
+    {
+     "name": "Times of Israel: כך נעצרה התקיפה בלבנון",
+     "url": "https://www.timesofisrael.com/liveblog_entry/barnea-i-forced-my-way-into-netanyahus-office-to-stop-oct-2023-strike-on-hezbollah-leadership/"
+    },
+    {
+     "name": "N12: הכספת של ראש המוסד נפתחת",
+     "url": "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-81dc212ab09a2a1033.htm"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "video",
+     "title": "הריאיון המלא עם דדי ברנע",
+     "source": "עובדה, קשת 12",
+     "url": "https://www.mako.co.il/mako-vod-keshet/uvda-2027/VOD-e5ec70c99cd72a1033.htm"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מכישלון לעסקה, לפי ברנע",
+    "data": [
+     "המוסד מתנגד",
+     "התקיפה בדוחא נכשלת",
+     "נתניהו מתנצל",
+     "קטאר חוזרת לתווך",
+     "ההסכם נחתם"
+    ],
+    "label": "ספטמבר–אוקטובר 2025"
+   }
+  },
+  {
+   "id": "trump-signs-chips",
+   "section": "geo",
+   "kind": "התפתחות",
+   "title": "טראמפ חושב שחוק השבבים מסוכן, ויחתום עליו בכל זאת",
+   "summary": "״זה חוק שיכול לגרום להרבה בעיות, אבל אני אחתום עליו״. במשפט הזה, ב-NBC, סגר טראמפ את השאלה שפתחה את המהדורה של אתמול. החוק מגביל מכירת שבבים מתקדמים וציוד לייצורם לסין, ועבר בבית הנבחרים 331 מול 0. זמן קצר קודם לכן הזהיר הנשיא שהוא צפוי לגרום למלחמת סחר. בייג׳ינג מאיימת בצעדי נגד ועדיין לא פירטה, ולפי דיווחים היא שוקלת להגביל יצוא של מתכות נדירות. ההפוגה בין המדינות הוארכה עד 10 ביולי, אבל היא לא חלה על השבבים.",
+   "why": "וטו היה כנראה רק דוחה את הסוף, כי בקונגרס יש רוב לעקוף אותו. לכן הכוח עבר הפעם מהבית הלבן לגבעת הקפיטול. עכשיו השאלה היא אם סין תפגע במתכות שכולם צריכים, גם יצרני השבבים והנשק בישראל, או תסתפק באזהרה.",
+   "source": "NBC News · CBS News",
+   "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+   "sources": [
+    {
+     "name": "NBC News: טראמפ יחתום למרות ההסתייגות",
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+    },
+    {
+     "name": "CBS News: הנשיא אומר שיחתום",
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+    },
+    {
+     "name": "Interesting Engineering: סין מאיימת בתגובה",
+     "url": "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation"
+    },
+    {
+     "name": "Boston Globe: ההפוגה הוארכה, החוק מתקדם",
+     "url": "https://www.bostonglobe.com/2026/12/23/nation/us-china-trade-truce-trump-xi/"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "טראמפ על אותו חוק",
+    "a": {
+     "t": "לפני",
+     "s": "״צפוי לגרום למלחמת סחר״"
+    },
+    "op": "ואז",
+    "b": {
+     "t": "אחרי",
+     "s": "״אני אחתום עליו״"
+    },
+    "label": "הסיכוי לווטו צנח ביממה"
+   }
+  },
+  {
+   "id": "china-engines-ukraine",
+   "section": "geo",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "סין הגבילה מנועי סילון זעירים. אוקראינה נפגעה יותר מרוסיה",
+   "summary": "המנוע שתוכנן לטיסנים של חובבים הפך לצוואר בקבוק במלחמה. בנובמבר החמירה סין את הפיקוח על יצוא מנועי סילון זעירים, שמאיצים רחפן למהירות של 400 עד 600 קמ״ש. יצרן אוקראיני סיפר לפייננשל טיימס שהוא מצליח לקנות שלושה, חמישה או עשרים מנועים בכל פעם. רוסיה, לפי מקורות אוקראיניים, ממשיכה לקנות בכמויות גדולות. היצרנים הסינים טוענים שהפיקוח נאכף בקפדנות, והיקף הקניות הרוסיות לא פורסם.",
+   "why": "מגבלה שחלה על כולם פוגעת בעיקר במי שאין לו גבול ארוך עם המוכר. מי ששולט ברכיב הקטן קובע את קצב המלחמה, גם בלי לירות. כל צבא שבונה על רחפנים זולים, וגם צה״ל, צריך לשאול מאיפה מגיע המנוע.",
+   "source": "Financial Times, לפי Meduza ו-Censor.net",
+   "url": "https://meduza.io/en/news/2026/12/24/china-s-jet-engine-curbs-backfire-on-ukraine-financial-times-reports",
+   "sources": [
+    {
+     "name": "Meduza: ממצאי הפייננשל טיימס",
+     "url": "https://meduza.io/en/news/2026/12/24/china-s-jet-engine-curbs-backfire-on-ukraine-financial-times-reports"
+    },
+    {
+     "name": "Censor.net: הקשיים של היצרנים האוקראינים",
+     "url": "https://censor.net/en/news/4040471/china-restricts-exports-of-miniature-drone-engines-ukraine-faces-difficulties-ft"
+    },
+    {
+     "name": "Clash Report: סיכום הכתבה",
+     "url": "https://clashreport.com/world/articles/china-s-mini-jet-engine-curbs-hit-ukraine-s-drone-makers-harder-ft-says-9w67uirbvh4"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מהירות מרבית של רחפן, לפי סוג ההנעה",
+    "unit": " קמ״ש",
+    "data": [
+     {
+      "l": "מדחף",
+      "v": 260
+     },
+     {
+      "l": "סילון זעיר",
+      "v": 600
+     }
+    ],
+    "label": "הקצה העליון של הטווחים שדווחו"
+   }
+  },
+  {
+   "id": "housing-discounts",
+   "section": "economy",
+   "kind": "הכסף שלנו",
+   "title": "הקבלנים מוכרים יותר דירות. זה סימן ללחץ, לא להתאוששות",
+   "summary": "84,580 דירות חדשות חיכו לקונה בסוף אוקטובר, ובכל זאת מספר העסקאות מתחילת השנה עלה בקצת יותר מ-4%. כלכלני S&P מעלות מציעים הסבר לא נעים: חלק מהמכירות נובעות מצורך דחוף במזומנים, לא מביקוש. מחירי הדירות החדשות בשוק החופשי ירדו בכ-2.3% בשלושה חודשים, עוד לפני שמביאים בחשבון את הטבות המימון. במעלות צופים שגל של עסקאות יבלום בסוף את הירידה, אבל בדרך יקרסו יותר יזמים קטנים וממונפים.",
+   "why": "ריבית נמוכה יותר לא הספיקה כדי להפשיר את השוק. לקונים יש עכשיו כוח מיקוח, אך מי שקונה על הנייר צריך לבדוק גם את חוסן היזם ואת הערבות. התרחיש האופטימי נשען על צמיחה של כ-7% ועל שקט ביטחוני יחסי, ושניהם לא מובטחים.",
+   "source": "גלובס · S&P מעלות",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001568507",
+   "sources": [
+    {
+     "name": "גלובס: מתי תיבלם ירידת מחירי הדירות",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001568507"
+    },
+    {
+     "name": "Globes: ניתוח S&P מעלות, 24.12",
+     "url": "https://en.globes.co.il/en/article-when-will-israels-real-estate-market-recover-1001568858"
+    },
+    {
+     "name": "Globes: מחירי הדירות החדשות יורדים מהר",
+     "url": "https://en.globes.co.il/en/article-new-home-prices-falling-fast-1001567890"
+    },
+    {
+     "name": "Buy It In Israel: נתוני המכירות והמלאי",
+     "url": "https://www.buyitinisrael.com/news/apartment-sales-figures/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "דירות חדשות שלא נמכרו",
+    "value": "84,580",
+    "label": "סוף אוקטובר 2026"
+   }
+  },
+  {
+   "id": "vampire-novelist",
+   "section": "culture",
+   "kind": "ספרות ומשפט",
+   "title": "מקסיקו האשימה סופר ברצח שביצע קורא. אחרי הסערה היא נסוגה",
+   "summary": "האם סופר אחראי למה שקורא עושה עם הספר שלו? התביעה במדינת חליסקו חשבה שכן. ב-18 בדצמבר נעצר סרחיו חסוס רודריגס בגלל רומן ערפדים שפרסם ב-2013. צעיר בן 18, שממתין למשפט על רצח תזונאית, ניסה לפי החשד לשחזר סצנות מהספר. האישום נגד הסופר היה שבח לפשע. סופרים מחו, הנשיאה קלאודיה שיינבאום ביקרה את המעצר, והתביעה נסוגה. לפי הדיווחים האחרונים התיק נסגר, ו-1,100 עותקים שהוחרמו יוחזרו.",
+   "why": "הסיפור נגמר בנסיגה, אבל השאלה רק מתחילה. היום מאשימים רומן, ומחר משחק מחשב, שיר או צ׳טבוט. החוק חייב להבחין בין מי שקורא לאלימות למי שמתאר אותה, אחרת לא יישאר הרבה מהספרות, וגם לא מהתנ״ך.",
+   "source": "Bloomberg · CBS News",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexican-author-arrested-over-claims-his-novel-inspired-a-murder",
+   "sources": [
+    {
+     "name": "Bloomberg: הסופר נעצר בגלל הרומן",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexican-author-arrested-over-claims-his-novel-inspired-a-murder"
+    },
+    {
+     "name": "CBS News: רומן הערפדים והרצח",
+     "url": "https://www.cbsnews.com/news/vampire-novelist-accused-inspiring-woman-murder-arrested-mexico/"
+    },
+    {
+     "name": "Yahoo Noticias: התיק נגד הסופר נסגר",
+     "url": "https://es-us.noticias.yahoo.com/escritor-sergio-jes%C3%BAs-rodr%C3%ADguez-queda-023700064.html"
+    },
+    {
+     "name": "Arts & Voices: 1,100 עותקים מוחזרים",
+     "url": "https://artsandvoices.com/articles/1-100-copies-returned-as-jalisco-dismisses-vampire-novel-case"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "גלגולו של תיק",
+    "data": [
+     "2013: הרומן יוצא",
+     "2025: הרצח",
+     "18.12: הסופר נעצר",
+     "מחאת הסופרים",
+     "התביעה נסוגה"
+    ],
+    "label": "האישום: שבח לפשע"
+   },
+   "spicy": true
+  },
+  {
+   "id": "theory-of-risk",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "הסתברות נמוכה לא אומרת שזה בטוח. פילוסוף מגדיר סיכון מחדש",
+   "summary": "אלכס הונולד טיפס על אל קפיטן בלי חבל, ומיומנותו הורידה מאוד את הסיכוי שייפול. האם זה היה בטוח? לא, עונה הפילוסוף דאנקן פריצ׳רד במאמר חדש ב-Aeon. לטענתו, סיכון נמדד לא רק באחוזים אלא בשבריריות: כמה מעט צריך להשתבש כדי שיקרה אסון. חיים טובים דורשים סיכונים, אבל כאלה שלוקחים ברצינות ובמיומנות. הטענה שכנגד באה מהפילוסוף מרטין סמית: אם בקיר מסתתר אזבסט שאיש לא יודע עליו, השיטה תקבע סיכון גבוה מאוד, ולא תעזור למי שצריך להחליט היום.",
+   "why": "בנקים, צבאות ומשקיעים אוהבים אחוזים כי קל להכניס אותם לטבלה. אבל 1% שתלוי בבורג אחד שונה מ-1% שדורש עשר תקלות ברצף. השאלה המועילה לפני החלטה גדולה: כמה קרוב אני לאסון, גם אם הוא לא סביר?",
+   "source": "Aeon",
+   "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+   "sources": [
+    {
+     "name": "Aeon: כדי לשגשג צריך תאוריה נכונה של סיכון",
+     "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk"
+    },
+    {
+     "name": "Princeton: הספר Tempting Fate",
+     "url": "https://press.princeton.edu/books/hardcover/9780691259512/tempting-fate"
+    },
+    {
+     "name": "Synthese: ההתנגדות של מרטין סמית",
+     "url": "https://link.springer.com/article/10.1007/s11229-023-04134-1"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי דרכים למדוד סיכון",
+    "a": {
+     "t": "הסתברות",
+     "s": "כמה פעמים זה יקרה?"
+    },
+    "op": "מול",
+    "b": {
+     "t": "שבריריות",
+     "s": "כמה מעט צריך להשתבש?"
+    },
+    "label": "דאנקן פריצ׳רד, Aeon"
+   }
+  },
+  {
+   "id": "judean-lime",
+   "section": "tech",
+   "kind": "ארכיאולוגיה",
+   "title": "הליים היבש חיכה 750 שנה במערה, ועוד 66 שנה במחסן",
+   "summary": "ב-1953 הוציאו ארכיאולוגים ממערה בנחל חבר פרי קטן ומצומק, ושכחו ממנו. ב-2019 הבחין בו פרופ׳ זהר עמר מאוניברסיטת בר-אילן, כשעבר על אוסף של ממצאים אורגניים. תיארוך בפחמן קבע שהוא מהמחצית השנייה של המאה ה-13, ימי הממלוכים. כדי לזהות אותו קנו החוקרים ליים מיובש בשווקים בישראל, בבחריין ובאמירויות, והשוו את הקליפה ואת בלוטות השמן. התשובה: ליים פרסי, אותו תבלין חמוץ שמוכרים שם עד היום. בפנים נשארו 11 פלחים ושני זרעים.",
+   "why": "התגלית הגדולה הייתה כבר על המדף, ורק חיכתה למי שישאל. הפרי מוסיף ראיה מוחשית לכתבים שמתארים גידול הדרים בבקעת הירדן, ולמסלול שבו נדדו ההדרים מהודו דרך עומאן ועיראק. לפני ההסכמים עם המפרץ היה תבלין משותף.",
+   "source": "Phys.org · JNS",
+   "url": "https://phys.org/news/2026-12-citrus-fruit-survived-years-uncover.html",
+   "sources": [
+    {
+     "name": "Phys.org: הפרי ששרד 750 שנה",
+     "url": "https://phys.org/news/2026-12-citrus-fruit-survived-years-uncover.html"
+    },
+    {
+     "name": "JNS: ליים פרסי ממדבר יהודה",
+     "url": "https://www.jns.org/feature/750-year-old-persian-lime-found-in-judean-desert-cave"
+    },
+    {
+     "name": "Archaeology Magazine: הזיהוי",
+     "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "המסע של פרי אחד",
+    "data": [
+     "המאה ה-13: נשאר במערה",
+     "1953: נחפר",
+     "2019: עמר מבחין בו",
+     "2026: הזיהוי מתפרסם"
+    ],
+    "label": "נחל חבר, מדבר יהודה"
+   }
+  },
+  {
+   "id": "kahana-minyan",
+   "section": "jewish",
+   "kind": "ציונות דתית",
+   "title": "הם יצאו מבית הכנסת כדי לא להתפלל איתו. מה נשאר מהמניין?",
+   "summary": "״אנחנו לא רוצים להתפלל עם מתן כהנא״, קרא אחד המתפללים בבני דקלים בשבת שעברה. בתוך דקות התרוקן בית הכנסת, ויושב ראש הכנסת, שהתארח אצל משפחתו, נשאר בלי מניין. אחר כך הקיפו מפגינים את הבית והרכב, והמשטרה חילצה אותו כעבור שעות. המוחים כועסים על ממשלה שנשענת על המפלגות הערביות, ומזכירים שגם אישי ימין הוטרדו בשנים האחרונות. מזכירות היישוב תיארה מחאה כואבת ולא אלימה. השבוע הגיע הוויכוח לפאנל של סרוגים, ושם שאל העורך אריה יואלי מי בכלל רשאי להחליט עם מי מתפללים.",
+   "why": "המניין נולד כמנגנון שמחבר אנשים שלא בחרו זה בזה. ברגע שהוא הופך למועדון של מסכימים, הקהילה מרוויחה אחידות ומאבדת את המקום האחרון שבו יריבים עומדים באותה שורה. מנגד, המוחים אומרים שגם לשתיקה יש מחיר מוסרי.",
+   "source": "כיפה · ynet · סרוגים",
+   "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239193-0/",
+   "sources": [
+    {
+     "name": "כיפה: המתפללים נטשו את בית הכנסת",
+     "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239193-0/"
+    },
+    {
+     "name": "ynet: מתפללים יצאו במחאה",
+     "url": "https://www.ynet.co.il/news/article/rka00renzxx"
+    },
+    {
+     "name": "וואלה: החילוץ מבני דקלים",
+     "url": "https://www.walla.co.il/news/politics/383966733"
+    },
+    {
+     "name": "סרוגים: ״חטא לאומי״ או ״החלפת הקב״ה״, 23.12",
+     "url": "https://www.srugim.co.il/101019756-barzel-23-12"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 1,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי תפיסות של בית כנסת",
+    "a": {
+     "t": "מניין",
+     "s": "עומדים יחד גם עם יריב"
+    },
+    "op": "מול",
+    "b": {
+     "t": "מחאה",
+     "s": "לא מתפללים כאילו כלום"
+    },
+    "label": "בני דקלים, 19 בדצמבר"
+   }
+  },
+  {
+   "id": "threat-politics",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "פחד לא תמיד דוחף ימינה. אולי פשוט חקרו את האיומים הלא נכונים",
+   "summary": "377 מול 11: אלה המספרים שמערערים על אחת האמונות הנפוצות בפסיכולוגיה הפוליטית. חוקרים חזרו למאגר של יותר מ-130 מחקרים על הקשר בין איום לשמרנות. ב-377 מדגמים נבדקו איומים שהימין נחשב חזק בטיפול בהם, למשל טרור. רק ב-11 נבדקו איומים שמזוהים עם השמאל. בניסוי חדש קראו 1,429 אמריקאים כתבות מומצאות על איומים שונים, והפחד לא הזיז אותם באופן עקבי לשום צד. ההשערה של החוקרים: אנשים מתקרבים למי שנתפס כבעל הפתרון, לא לשמרנות עצמה.",
+   "why": "בישראל מקובל לחשוב שפיגוע מזיז קולות ימינה, כמעט כמו חוק טבע. המחקר נערך בארה״ב ולא בדק זאת כאן, אבל הוא מציע שאלה טובה יותר: על מי סומכים שיטפל בבעיה? מי שמאבד את האמון הזה מאבד גם את הרווח מהפחד.",
+   "source": "PsyPost · Journal of Applied Social Psychology",
+   "url": "https://www.psypost.org/how-threatening-events-fail-to-shift-political-beliefs-as-expected/",
+   "sources": [
+    {
+     "name": "PsyPost: המחקר שמערער על הקשר בין סכנה לשמרנות",
+     "url": "https://www.psypost.org/how-threatening-events-fail-to-shift-political-beliefs-as-expected/"
+    },
+    {
+     "name": "המאמר המקורי ב-Wiley",
+     "url": "https://onlinelibrary.wiley.com/doi/10.1111/jasp.70108"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "source": "IDI",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "כמה מדגמים בדקו כל סוג איום",
+    "unit": "",
+    "data": [
+     {
+      "l": "מזוהה עם הימין",
+      "v": 377
+     },
+     {
+      "l": "מזוהה עם השמאל",
+      "v": 11
+     }
+    ],
+    "label": "יותר מ-130 מחקרים"
+   }
+  },
+  {
+   "id": "meta-glasses-ban",
+   "section": "tech",
+   "kind": "פרטיות ועיצוב",
+   "title": "מדבקה קטנה הפילה את המשקפיים החכמים של מטא בהולנד",
+   "summary": "איך יודעים שמישהו מצלם אתכם דרך המשקפיים? אמורה להידלק נורה. ארגון הצרכנים ההולנדי הראה שאפשר לעקוף אותה, למשל במדבקה. אתמול הורה בית משפט באמסטרדם למטא להפסיק למכור בהולנד את משקפי המצלמה. בית המשפט קבע שגם אם המשתמש אחראי לצילום אסור, החברה אחראית למוצר שמאפשר אותו בלי הגנה מספקת. הוא אסר גם לאמן מודלים על צילומים של תושבי הולנד. הקנס: 100 אלף אירו ליום, מ-18 בינואר. מטא טוענת שההגנות חזקות ותערער.",
+   "why": "זה צו זמני במדינה אחת, אבל העיקרון גדול: גם מי שמתכנן מוצר אחראי לשימוש הצפוי בו, לא רק מי שמרכיב אותו. מי שנהנה מהמשקפיים בוחר בהם, ומי שמצולם ברחוב לא נשאל. אם הגישה תתפשט באירופה, פרטיות תהפוך לדרישת עיצוב ולא לסעיף בתקנון.",
+   "source": "CNBC · אל-ג׳זירה",
+   "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "sources": [
+    {
+     "name": "CNBC: בית המשפט עצר את המכירות",
+     "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+    },
+    {
+     "name": "אל-ג׳זירה: פסק הדין והתגובות",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+     "name": "SBS: ״מדינת מעקב בחשאי״",
+     "url": "https://www.sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m"
+    },
+    {
+     "name": "Talk Android: הנורה, המדבקה והקנס",
+     "url": "https://www.talkandroid.com/544282-meta-smart-glasses-banned-netherlands-court/"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "הקנס אם מטא תמשיך למכור",
+    "value": "€100,000",
+    "label": "ליום, מ-18 בינואר"
+   }
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "type": "podcast",
+    "title": "פודקאסט שולחן 4",
+    "source": "שולחן 4",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "economy": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "watch": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ]
+ },
+ "scoresAsOf": "24.12 08:00",
+ "scores": [
+  {
+   "league": "NBA",
+   "note": "יוטה פירקה את האלופה במדיסון סקוור גארדן, 30 נקודות למרקאנן · דוראנט: 26 · אטלנטה ניצחה את דטרויט 102:129, מקום המשחק לא אומת · השלמה לתוצאות של אתמול",
+   "games": [
+    {
+     "home": "ניו יורק",
+     "away": "יוטה",
+     "hs": 114,
+     "as": 127,
+     "date": "24.12"
+    },
+    {
+     "home": "פילדלפיה",
+     "away": "יוסטון",
+     "hs": 97,
+     "as": 124,
+     "date": "24.12"
+    },
+    {
+     "home": "אורלנדו",
+     "away": "שארלוט",
+     "hs": 114,
+     "as": 129,
+     "date": "24.12"
+    },
+    {
+     "home": "גולדן סטייט",
+     "away": "דאלאס",
+     "hs": 118,
+     "as": 128,
+     "date": "23.12"
+    }
+   ]
+  }
+ ],
+ "watchToday": [
+  {
+   "time": "19:00",
+   "comp": "NBA",
+   "match": "ניו יורק – סן אנטוניו",
+   "channel": "ספורט 5",
+   "why": "שחזור הגמר, מול המוליכה במערב"
+  },
+  {
+   "time": "21:30",
+   "comp": "NBA",
+   "match": "בוסטון – מיאמי",
+   "channel": "ערוץ לא אומת",
+   "why": "שתיים מהקבוצות החזקות במזרח"
+  },
+  {
+   "time": "00:00",
+   "comp": "NBA",
+   "match": "לייקרס – פילדלפיה",
+   "channel": "ערוץ לא אומת",
+   "why": "פילדלפיה מחפשת תיקון אחרי תבוסה"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "סוף מחזור 15, ללא שינוי · המחזור הבא: 29–30.12, עם מכבי ת״א–באר שבע",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "15",
+      "+28",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "15",
+      "+1",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "נקודות בלבד, אחרי 16 מחזורים · המחזור הבא נפתח מחר · מקומות 15–19 לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "30"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "לידס",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "אסטון וילה",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "האל סיטי",
+     "vals": [
+      "24"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "צ'לסי",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "בורנמות'",
+     "vals": [
+      "23"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "20"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "אברטון",
+     "vals": [
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "איפסוויץ'",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "11"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית, הליגה בפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "לפי Power Rankings Guru (24.12) · פילדלפיה ודטרויט חושבו לפי תוצאות הלילה · שאר הקבוצות לא אומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "22",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "20",
+      "10"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "פילדלפיה",
+     "vals": [
+      "19",
+      "11"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "18",
+      "11"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דטרויט",
+     "vals": [
+      "17",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "15",
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "לפי Power Rankings Guru (24.12) · מוצגות רק קבוצות שאומתו, והמיקומים אחרי יוסטון אינם רשמיים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "26",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "23",
+      "7"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "22",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דנבר",
+     "vals": [
+      "16",
+      "12"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "16",
+      "14"
+     ]
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ]
+}
