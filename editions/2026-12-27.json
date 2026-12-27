@@ -1,0 +1,1572 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T04:53:10Z",
+ "no": 49,
+ "title": "ישראל חיסלה את רמטכ״ל חיזבאללה, ולא ביקשה רשות מוושינגטון",
+ "art": {
+  "style": "story",
+  "motif": "israel"
+ },
+ "singles": [
+  {
+   "text": "הפייננשל טיימס מדווח על גל תקיפות סייבר על בנקים בעזרת AI. בדרום קוריאה הגיע פורץ לנתונים של 68 אלף לקוחות. לפי CrowdStrike, הזמן לסגור פרצה התקצר מ-30 יום לפחות מיממה.",
+   "why": "אם זה הקצב, בנקים יצטרכו להניח שהפורץ כבר בפנים, ולחלק את הרשת לתאים."
+  },
+  {
+   "text": "הובלת נפט במכלית ענק מהמפרץ לסין עולה כמעט פי עשרה מהממוצע ב-2025, לפי מדד התעריפים שציטטה רויטרס. באוקטובר המחיר היה כפול מהיום. בחלק מהמשלוחים ההובלה היא כבר רבע מהעלות.",
+   "why": "אם זה יימשך, גם נפט זול בבאר יגיע יקר לתחנת הדלק."
+  },
+  {
+   "text": "סרביה בוחרת היום נשיא, ומפלגתו של ווצ׳יץ׳ מחרימה את ההצבעה. המוביל הוא פרופסור לכימיה, ראדומיר סאיצ׳יץ׳, שתנועת הסטודנטים עומדת מאחוריו. באוקטובר היא זכתה ב-140 מתוך 250 מושבים בפרלמנט.",
+   "why": "אם ינצח, מחאת סטודנטים תשלים מעבר מהרחוב לשלטון, וזה נדיר."
+  },
+  {
+   "text": "רשות התעופה האמריקאית הסיטה טיסות לדרום פלורידה בגלל ״מבצעים מיוחדים״, בלי להסביר. מטוסי תדלוק של חיל האוויר הגיעו למדינה. תקיפה בקובה לא דווחה.",
+   "why": "אם ההגבלות יוארכו שוב, גם חברות התעופה יתחילו לתמחר עימות."
+  }
+ ],
+ "polymarket": {
+  "question": "האם ארה״ב תתקוף בקובה עד סוף השנה?",
+  "statement": "שארה״ב תתקוף בקובה עד סוף השנה",
+  "prob": 16,
+  "change": 7,
+  "changeLabel": "מאז 25.12",
+  "points": [
+   {
+    "l": "21.12",
+    "v": 12
+   },
+   {
+    "l": "25.12",
+    "v": 9
+   },
+   {
+    "l": "26.12 בבוקר",
+    "v": 20
+   },
+   {
+    "l": "26.12 בלילה",
+    "v": 16
+   }
+  ],
+  "url": "https://polymarket.com/event/us-strike-on-cuba-by/us-strike-on-cuba-by-december-31",
+  "source": "Polymarket · לפי RG ודגימות מ-26.12, שעון ניו יורק · המחיר זז בין 16% ל-20% באותו יום · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "abu-issa-strike",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "ישראל חיסלה את רמטכ״ל חיזבאללה, ולא ביקשה רשות מוושינגטון",
+   "summary": "אמריקה קיבלה הודעה מראש, לא בקשה לאישור. כך תיאר גורם ישראלי לג׳רוזלם פוסט את התקיפה אמש מדרום לביירות. נהרג בה בילאל אבו עיסא, רמטכ״ל חיזבאללה, והארגון אישר את מותו. זו התקיפה הקרובה ביותר לביירות מאז מסגרת הפסקת האש ביוני, והראשונה נגד בכיר בארגון מאז שגדי איזנקוט נכנס לתפקיד ב-10 בדצמבר. באותו ערב הפגינו אלפים בתל אביב נגד ממשלתו, ועשרות שוטרים נפצעו.",
+   "why": "מי שציפה מאיזנקוט לריסון קיבל דווקא את הקו של קודמו. בישראל מעריכים, לפי מעריב, שאבו עיסא עמד מאחורי חסימות הכבישים לנמל התעופה של ביירות. גורם ישראלי אחר הכחיש קשר בין הדברים. הטרייד-אוף ברור: פגיעה בפיקוד של חיזבאללה מול סיכון להפסקת אש שממילא מתנדנדת.",
+   "source": "Axios · Jerusalem Post · ynet",
+   "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+   "sources": [
+    {
+     "name": "Axios: ישראל כיוונה למפקד הצבאי הבכיר של חיזבאללה",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+    },
+    {
+     "name": "Jerusalem Post: ארה״ב עודכנה מראש",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919420"
+    },
+    {
+     "name": "ynet: חיזבאללה מאשר את מות הרמטכ״ל",
+     "url": "https://www.ynet.co.il/news/article/hjg4lgczme"
+    },
+    {
+     "name": "מעריב: המחסומים בביירות והתקיפה",
+     "url": "https://www.maariv.co.il/news/politics/article-1402719"
+    },
+    {
+     "name": "NPR: ההפגנה בתל אביב הידרדרה לאלימות",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "חיזבאללה חוסם את הדרך לשדה התעופה של ביירות",
+     "source": "U.S. News / רויטרס",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-26/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-access"
+    },
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה אמרה ישראל לאמריקה",
+    "a": {
+     "t": "עדכנה",
+     "s": "הודעה מראש, בערוץ הצבאי"
+    },
+    "op": "מול",
+    "b": {
+     "t": "לא ביקשה",
+     "s": "בלי בקשה לאישור התקיפה"
+    },
+    "label": "לפי גורמים ישראליים"
+   }
+  },
+  {
+   "id": "ebola-7000",
+   "section": "tech",
+   "kind": "בריאות עולמית",
+   "title": "7,021 מתים באבולה, ואין חיסון מאושר לזן הזה",
+   "summary": "יותר ממחצית מהמתים בקונגו, לפי נתוני הרשות האפריקאית לבריאות, לא הגיעו כלל למרכז טיפול באבולה. ההתפרצות שהוכרזה במאי חצתה אתמול את רף 7,000 המתים, מתוך 13,946 מקרים מאומתים. רק ההתפרצות במערב אפריקה לפני עשור הייתה קטלנית יותר. הזן הפעם הוא בונדיבוגיו, ואין נגדו חיסון או טיפול מאושר. מאז מאי תועדו גם יותר מ-130 תקיפות על מתקני בריאות.",
+   "why": "קל לחשוב שחסר כאן רק חיסון. המספרים מראים שחסר קודם כול שלטון: במזרח קונגו, אזור עשיר במחצבים, נלחמים צבא ומורדים, והרופאים בקו האש. ויש גם סימן הפוך: בארבעה מתוך שמונת המחוזות לא נרשם מקרה חדש כבר 42 ימים. כלומר, אפשר לעצור את המחלה כשאפשר להגיע לחולים.",
+   "source": "Washington Post / AP · רויטרס",
+   "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html",
+   "sources": [
+    {
+     "name": "Washington Post: האלימות מעכבת את הטיפול בהתפרצות",
+     "url": "https://www.washingtonpost.com/world/2026/12/26/congo-ebola-outbreak/1b0cb306-0111-11f2-80de-af242cb53285_story.html"
+    },
+    {
+     "name": "Irish Times: מספר המתים עבר את 7,000",
+     "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/"
+    },
+    {
+     "name": "Deccan Herald / רויטרס: הקברים שלא נספרו",
+     "url": "https://www.deccanherald.com/world/rest-of-world/fields-of-graves-hidden-deaths-reveal-scale-of-ebola-disaster-4228057"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "צילומי לוויין של בתי הקברות מרמזים על ספירת חסר",
+     "source": "רויטרס, דרך Deccan Herald",
+     "url": "https://www.deccanherald.com/world/rest-of-world/fields-of-graves-hidden-deaths-reveal-scale-of-ebola-disaster-4228057"
+    },
+    {
+     "type": "article",
+     "title": "ארגון הבריאות העולמי: עדכון על ההתפרצות",
+     "source": "WHO",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "ההתפרצות בקונגו, נתוני הממשלה",
+    "unit": "",
+    "data": [
+     {
+      "l": "מקרים מאומתים",
+      "v": 13946
+     },
+     {
+      "l": "מתים",
+      "v": 7021
+     },
+     {
+      "l": "החלימו",
+      "v": 3921
+     }
+    ],
+    "label": "נכון ל-26 בדצמבר"
+   }
+  },
+  {
+   "id": "amazon-agents",
+   "section": "ai",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "אמזון חסמה את הסוכנים של מטא. עכשיו היא מנהלת איתם משא ומתן",
+   "summary": "מי יראה את הפרסומות באמזון אם רובוט יעשה את הקניות? בספטמבר חסמה אמזון את סוכן הקניות של מטא, 12 ימים אחרי שהושק. לפי הפייננשל טיימס, היא מנהלת כעת שיחות עם מטא ועם OpenAI על חיבור הסוכנים שלהן לחנות. השיחות איטיות, ועסקה עוד אין. באמזון חוששים למסור למטא נתוני לקוחות ולשלם לה עמלות. אפילו מול OpenAI, שבה השקיעה 50 מיליארד דולר, היא זהירה.",
+   "why": "אמזון היא לא רק חנות אלא גם ענקית פרסום: ההערכות נעות בין 70 ל-83 מיליארד דולר בשנה. סוכן שקונה בשמנו לא מתפתה למודעה. לכן השאלה היא מי ישלם למי: המוכר לחנות, או החנות לרובוט. גם מי שמוכר מישראל באמזון יצטרך ללמוד לשכנע מכונה.",
+   "source": "Financial Times, לפי The Next Web",
+   "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+   "sources": [
+    {
+     "name": "The Next Web: אמזון בשיחות עם מטא ו-OpenAI, לפי ה-FT",
+     "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+    },
+    {
+     "name": "Digital Today: השיחות באות אחרי עסקת Instinct",
+     "url": "https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal"
+    },
+    {
+     "name": "CTOL Digital: עסקי הפרסום שעל הכף",
+     "url": "https://www.ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    },
+    {
+     "type": "article",
+     "title": "מה ידוע על השיחות, ומה לא",
+     "source": "The Keyword",
+     "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מחסימה למשא ומתן",
+    "data": [
+     "ספטמבר: אמזון חוסמת את מטא",
+     "21 בדצמבר: עסקה ראשונה, עם Instinct",
+     "25 בדצמבר: ה-FT מדווח על שיחות"
+    ],
+    "label": "אין הסכם, ואין מועד"
+   }
+  },
+  {
+   "id": "yacht-hackers",
+   "section": "tech",
+   "kind": "לפי הפייננשל טיימס",
+   "spicy": true,
+   "title": "הפיראטים החדשים לא עולים על היאכטה. הם צופים במצלמות שלה",
+   "summary": "יאכטה באורך 80 מטר עמדה מנותקת מהרשת כמעט חודשיים, אחרי פריצה ב-2025. גם אחרי שדווח על תשלום כופר, לא ברור לאן הגיעו צילומי הדרכונים שנגנבו. על יאכטה אחרת, באיטליה, כל אחד יכול היה לצפות במצלמות האבטחה דרך האינטרנט. עורכי דין ויועצים סיפרו לפייננשל טיימס שהתקיפות מתרבות, כולל סחיטה באמצעות צילומים מהסיפון. באחד המקרים נכנסה הנוזקה עם מכשיר פרטי של איש צוות שחזר מחופשה.",
+   "why": "עשירים קונים יאכטה כדי שלא יראו אותם, ואז מתקינים עליה עשרות חיישנים. זו לא בעיה של מיליארדרים בלבד. גם בבית הישראלי יש מצלמה, אזעקה ושואב אבק שמחוברים לאותה רשת. הלקח זול: סיסמה חדשה למצלמות, ורשת נפרדת לאורחים.",
+   "source": "Financial Times, לפי The Next Web",
+   "url": "https://thenextweb.com/news/luxury-yacht-cyberattacks-cctv-blackmail-ft",
+   "sources": [
+    {
+     "name": "The Next Web: התקיפות על יאכטות יוקרה מתרבות, לפי ה-FT",
+     "url": "https://thenextweb.com/news/luxury-yacht-cyberattacks-cctv-blackmail-ft"
+    },
+    {
+     "name": "Feedzop: מצלמות חשופות ודרישות כופר",
+     "url": "https://www.feedzop.com/en-us/news/technology/yacht-cyberattacks-exposed-cctv-ransom-demands"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 3,
+    "cor": 1,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "כבר ב-2022 הזהירו מפיראטים דיגיטליים",
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2022/04/11/no-plain-sailing-modern-pirates-hack-superyacht-cybersecurity"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "כמה זמן הייתה היאכטה מנותקת",
+    "value": "כחודשיים",
+    "label": "80 מטר, אחרי פריצה אחת"
+   }
+  },
+  {
+   "id": "marriage-gap",
+   "section": "psych",
+   "kind": "חברה ודמוגרפיה",
+   "title": "האקדמאיות ממשיכות להתחתן. מי שנשארו בלי הן האחרות",
+   "summary": "סבתא עם תואר וסבתא בלי תואר התחתנו בערך באותו שיעור. אצל הנכדות זה כבר נגמר. חוקרים מאוניברסיטת קורנל ושותפיהם השוו נשים אמריקאיות ילידות 1930 לילידות 1980. בקרב בעלות תואר ירד שיעור הנישואים מ-77.7% ל-71%. בקרב נשים בלי תואר הוא צנח מ-78.7% ל-52.4%. ההסבר המוצע: אקדמאיות נישאות יותר לגברים בלי תואר שמרוויחים היטב, ואצל שאר הגברים בלי תואר השכר דווקא ירד.",
+   "why": "הקלישאה אומרת שנשים משכילות ״בררניות מדי״. הנתונים מצביעים על בעיה אחרת: גברים שהכלכלה השאירה מאחור. החוקרים מדגישים שזה לא מוכיח סיבתיות. ואם הם צודקים, מדינה שרוצה יותר חתונות וילדים, גם ישראל, צריכה להתחיל אולי בהכשרה מקצועית לגברים.",
+   "source": "NBER · PsyPost",
+   "url": "https://www.nber.org/system/files/working_papers/w35179/w35179.pdf",
+   "sources": [
+    {
+     "name": "NBER: נייר העבודה המלא",
+     "url": "https://www.nber.org/system/files/working_papers/w35179/w35179.pdf"
+    },
+    {
+     "name": "PsyPost: שלושה מחקרים על המחסור האמיתי",
+     "url": "https://www.psypost.org/__trashed-3/"
+    },
+    {
+     "name": "Fortune: מי נשאר מאחור",
+     "url": "https://fortune.com/2026/07/26/college-women-non-college-men-marriage-education-status-degrees/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "תקציר המחקר",
+     "source": "NBER Digest",
+     "url": "https://www.nber.org/digest/202607/evolving-gender-disparities-college-enrollment-and-marriage-patterns"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "שיעור הנישאות, נשים בארה״ב",
+    "unit": "%",
+    "data": [
+     {
+      "l": "עם תואר, ילידות 1930",
+      "v": 77.7
+     },
+     {
+      "l": "עם תואר, ילידות 1980",
+      "v": 71
+     },
+     {
+      "l": "בלי תואר, ילידות 1930",
+      "v": 78.7
+     },
+     {
+      "l": "בלי תואר, ילידות 1980",
+      "v": 52.4
+     }
+    ],
+    "label": "הפער נפתח בתוך 50 שנות לידה"
+   }
+  },
+  {
+   "id": "ai-not-inevitable",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "העולם כבר ויתר על טכנולוגיות. למה לא על AI?",
+   "summary": "ב-1995 אסרו מדינות העולם על נשק לייזר שמעוור חיילים, עוד לפני שנכנס לשימוש. גל בקרמן פותח מכאן ויכוח ב״אטלנטיק״ עם המשפט ״אי אפשר לעצור את זה״. גם שיבוט אדם ותעופה על-קולית נבלמו, הוא מזכיר. ״אין ברירה״ הוא בעיניו אידאולוגיה, שנוחה במיוחד למי שמרוויח ממנה. הטיעון הנגדי חזק: ללייזר המעוור הייתה תועלת צבאית מוגבלת, והאמנה קמה בלי מנגנון פיקוח. על AI מתחרות מעצמות, והרווח ממנו עצום.",
+   "why": "יש כבר דוגמה טרייה. בנובמבר הודיעה גוגל שבתי ספר שיוותרו על כלי ה-AI שלה יאבדו גם את החיפוש. באמצע דצמבר היא נסוגה, אחרי לחץ של הורים ומורים והסדר של מיליארד דולר עם רשות הסחר. המחאה לבדה לא הספיקה, היה צריך גם רגולטור. השאלה לישראל היא לא אם לאמץ, אלא איפה לסרב.",
+   "source": "The Atlantic, לפי Futurism ו-The Factum",
+   "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash",
+   "sources": [
+    {
+     "name": "Futurism: המאמר של בקרמן וסימני ההתנגדות",
+     "url": "https://futurism.com/artificial-intelligence/signs-growing-massive-ai-backlash"
+    },
+    {
+     "name": "The Factum: סיכום הטיעון ודוגמת הלייזר",
+     "url": "https://thefactum.ai/articles/45072511-2a92-4c59-86f8-fd93da061719"
+    },
+    {
+     "name": "PC Gamer: גוגל חזרה בה מההחלטה על בתי הספר",
+     "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "איך נולד האיסור על נשק מעוור",
+     "source": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2015/11/08/precedent-preemption-ban-blinding-lasers-model-killer-robots-prohibition"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "האם אפשר לעצור טכנולוגיה?",
+    "a": {
+     "t": "כן",
+     "s": "לייזר מעוור, שיבוט אדם"
+    },
+    "op": "מול",
+    "b": {
+     "t": "לא כך",
+     "s": "שם הרווח היה קטן והפיתוי חלש"
+    },
+    "label": "הטיעון והתשובה לו"
+   }
+  },
+  {
+   "id": "geniza-gershuni",
+   "section": "jewish",
+   "kind": "תורה וטכנולוגיה",
+   "title": "חוקר אחד ומנוי לצ׳טבוט פתחו לכולם את הגניזה הקהירית",
+   "summary": "יותר מ-400 אלף מסמכים שרדו בגניזה הקהירית, ורק חלק קטן מהם נחקר לעומק. את כלי החיפוש שמשנה עכשיו את המחקר בנה ד״ר הלל גרשוני כמעט לבדו, בעזרת מנוי ל-Claude, כך סיפר מקור ראשון בקיץ. הוא נשען על תעתוק אוטומטי שהפיק פרויקט אירופי בתקציב של 10 מיליון אירו. החודש הוצגו הכלים בירושלים בכנס של עורכי ספרות תורנית. הרב זייבלד הראה שם איך זיהה בעזרתם במהירות קטעים שהמחקר לא הכיר.",
+   "why": "הדיון על תורה ו-AI נתקע בדרך כלל בשאלה אם מכונה יכולה לפסוק. כאן היא עושה משהו צנוע ומהפכני יותר: מחזירה לשולחן טקסטים שאבדו. מי שהרוויח הוא הלומד מחוץ לאוניברסיטה. המחיר: תעתוק אוטומטי טועה, וחוקרים עדיין צריכים לבדוק אותו מול כתב היד.",
+   "source": "ערוץ 7 · מקור ראשון",
+   "url": "https://www.inn.co.il/news/712641",
+   "sources": [
+    {
+     "name": "ערוץ 7: הכלים הטכנולוגיים שמשנים את עולם התורה",
+     "url": "https://www.inn.co.il/news/712641"
+    },
+    {
+     "name": "מקור ראשון: מהפכת ה-AI הגיעה גם לגניזה",
+     "url": "https://www.makorrishon.co.il/judaism/article/359566"
+    },
+    {
+     "name": "JNS: העולם הנסתר של הגניזה",
+     "url": "https://www.jns.org/ai-unlocks-cairo-genizahs-hidden-world/"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "סודות הגניזה נחשפים במערכות חדשות",
+     "source": "ynet",
+     "url": "https://www.ynet.co.il/judaism/article/sjhljtiewl"
+    },
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "מעליית גג בקהיר למסך",
+    "data": [
+     "קרעים בעליית בית הכנסת",
+     "סריקה",
+     "תעתוק אוטומטי",
+     "חיפוש פתוח",
+     "זיהוי קטע חדש"
+    ],
+    "label": "יותר מ-400 אלף מסמכים באוסף"
+   }
+  },
+  {
+   "id": "real-madrid-members",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "פרס הבטיח למכור נתח מריאל מדריד. שנה עברה, והצבעה אין",
+   "summary": "ריאל מדריד שייכת לחברים שלה, וזו בדיוק הבעיה. בנובמבר 2025 הבטיח הנשיא פלורנטינו פרס אספה מיוחדת ומשאל חברים: חברת בת תמכור כ-5% למשקיע חיצוני. השנה נגמרת, וההצבעה עוד לא נקבעה. ביוני הוא דווקא ניצח בבחירות לנשיאות עם 65% מהקולות. לפי דיווחים, התקנון מסבך את המהלך, והחברים חשדנים. ברקע: חריגה מדווחת של כ-833 מיליון אירו בשיפוץ הברנבאו.",
+   "why": "פרס יודע לנצח בבחירות, אבל לא בטוח שינצח במשאל על הבעלות. ריאל צריכה כסף של משקיעים כדי להתחרות במועדונים של מדינות ומיליארדרים. החברים רוצים את שני הדברים: כוכבים, וגם בעלות. זה הטרייד-אוף של כל אגודה שיתופית שגדלה מדי, מהקיבוץ ועד הברנבאו.",
+   "source": "El Español · Newsminimalist",
+   "url": "https://elespanol.com/deportes/futbol/20261225/florentino-gano-elecciones-ficho-nadal-claves-madrid-disena-proxima-decada-exitos/1003744496151_0.html",
+   "sources": [
+    {
+     "name": "El Español: הבחירות, והרפורמה שלא הגיעה לאספה",
+     "url": "https://elespanol.com/deportes/futbol/20261225/florentino-gano-elecciones-ficho-nadal-claves-madrid-disena-proxima-decada-exitos/1003744496151_0.html"
+    },
+    {
+     "name": "Newsminimalist: תוכנית המשקיעים נתקעה",
+     "url": "https://www.newsminimalist.com/articles/real-madrids-investor-plan-stalls-as-florentino-fails-to-deliver-promised-reform-vote-3fadb710"
+    },
+    {
+     "name": "ריאל מדריד: תוצאות הבחירות הרשמיות",
+     "url": "https://www.realmadrid.com/en-US/news/club/latest-news/comunicado-oficial-de-la-junta-electoral-resultado-elecciones-07-06-2026"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מי הבעלים של ריאל מדריד?",
+     "source": "Soccer365",
+     "url": "https://www.soccer365.news/guides/who-owns-real-madrid"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "הבחירות לנשיאות ריאל, יוני 2026",
+    "data": [
+     {
+      "l": "פלורנטינו פרס",
+      "v": 65
+     },
+     {
+      "l": "אנריקה ריקלמה",
+      "v": 35
+     }
+    ],
+    "label": "רוב לנשיא, עוד לא למכירה"
+   }
+  },
+  {
+   "id": "google-logo-quiet",
+   "section": "design",
+   "kind": "מיתוג",
+   "title": "גוגל החליפה לוגו במאי. רבים הבחינו בזה רק השבוע",
+   "summary": "כמה זמן אפשר להחליף את אחד הלוגואים הנצפים בעולם בלי שאיש ישים לב? במקרה של גוגל, כשבעה חודשים. הלוגו החדש התחיל להופיע במאי, ורבים גילו אותו רק כשהחברה פירסמה פירוט של השינויים. ארבעת הצבעים נשארו. האותיות דקות יותר, והפער בין ה-G הגדולה לקטנות הצטמצם. זה השינוי הראשון מאז 2015, והוא מבוסס על גופן משתנה שגוגל הציגה בשנה שעברה.",
+   "why": "רוב המיתוגים מחדש רוצים שידברו עליהם. כאן השקט יכול להיחשב הצלחה: מיליארדי אנשים המשיכו להקליד כרגיל. אבל יש בזה גם הודאה. כשהתשובה מגיעה מבינה מלאכותית ולא מדף חיפוש, הלוגו נעשה פחות חשוב, והאות הבודדת על המסך הקטן חשובה יותר.",
+   "source": "Creative Bloq",
+   "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
+   "sources": [
+    {
+     "name": "Creative Bloq: הלוגו שכמעט איש לא הבחין בו",
+     "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign"
+    },
+    {
+     "name": "Free York: מה השתנה באותיות",
+     "url": "https://freeyork.org/graphic-design/google-logo-redesign/"
+    },
+    {
+     "name": "Express Gazette: השינוי הראשון מאז 2015",
+     "url": "https://www.express-gazette.com/technology-ai/google-redesigns-its-logo-for-the-first-time-since-2015-297563"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "2026, השנה שבה הלוגו זז הצידה",
+     "source": "Creative Bloq",
+     "url": "https://www.creativebloq.com/news/2026-was-the-year-the-logo-took-a-back-seat-in-brand-design"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "הפעם הקודמת שגוגל שינתה את הלוגו",
+    "value": "2015",
+    "label": "11 שנה בין גרסה לגרסה"
+   }
+  },
+  {
+   "id": "basquiat-estate",
+   "section": "watch",
+   "kind": "מה לראות",
+   "title": "המשפחה של בסקיאט מספרת את סיפורו. מה היא השאירה בחוץ?",
+   "summary": "המרואיינות המרכזיות בסרט על ז׳אן-מישל בסקיאט הן גם מי שמנהלות את עיזבונו: שתי אחיותיו. מכאן הכוח של ״Jean-Michel Basquiat״, שעלה בנטפליקס ב-11 בדצמבר, ומכאן גם הבעיה שלו. המשפחה פתחה חומרים שלא נראו, ו״וראייטי״ כתב שזה הדיוקן המלא הראשון של האיש. ב-ARTnews טענו שהסרט מסתיר, למשל את המיניות שלו. ההתמכרות להרואין דווקא נמצאת שם. 95 דקות, 83% ב-Rotten Tomatoes.",
+   "why": "דוקו על אמן מת הוא גם מהלך עסקי: מי שמחזיק בארכיון קובע מה ייכנס לסיפור. בלי העיזבון הארכיון סגור, ואיתו הסרט לא חופשי לגמרי. כדאי לצפות עם שאלה אחת בראש: מי לא התראיין?",
+   "source": "Variety · ARTnews",
+   "url": "https://variety.com/2026/film/reviews/jean-michel-review-jean-michel-basquiat-tribeca-1236769813/",
+   "sources": [
+    {
+     "name": "Variety: הסרט שבסקיאט היה ראוי לו",
+     "url": "https://variety.com/2026/film/reviews/jean-michel-review-jean-michel-basquiat-tribeca-1236769813/"
+    },
+    {
+     "name": "ARTnews: מה הסרט לא רוצה שתדעו",
+     "url": "https://www.artnews.com/art-news/reviews/netflix-basquiat-documentary-jean-michel-review-1234809894/"
+    },
+    {
+     "name": "Rotten Tomatoes: דף הסרט",
+     "url": "https://www.rottentomatoes.com/m/jean_michel_basquiat"
+    }
+   ],
+   "score": {
+    "total": 13,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ריאיון על הסרט",
+     "source": "Wallpaper",
+     "url": "https://www.wallpaper.com/art/film/netflix-jean-michel-basquiat-documentary-directors-interview"
+    },
+    {
+     "type": "article",
+     "title": "ביקורת: תמונה חלקית",
+     "source": "RogerEbert.com",
+     "url": "https://www.rogerebert.com/reviews/jean-michel-basquiat-netflix-documentary-film-review-2026"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שני מבקרים, אותו סרט",
+    "a": {
+     "t": "Variety",
+     "s": "הדיוקן המלא הראשון"
+    },
+    "op": "מול",
+    "b": {
+     "t": "ARTnews",
+     "s": "הסיפור שהעיזבון רוצה"
+    },
+    "label": "83% ב-Rotten Tomatoes"
+   }
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "type": "podcast",
+    "title": "פודקאסט שולחן 4",
+    "source": "שולחן 4",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "economy": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "watch": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "mgmt": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scoresAsOf": "27.12 06:45",
+ "scores": [
+  {
+   "league": "גביע המדינה",
+   "note": "סיבוב ח׳ · סכנין הדיחה את האלופה בתוספת הזמן · הדרבי התל אביבי נדחה להיום בגלל ההפגנות",
+   "games": [
+    {
+     "home": "בני סכנין",
+     "away": "הפועל באר שבע",
+     "hs": 2,
+     "as": 1,
+     "date": "26.12"
+    },
+    {
+     "home": "בית\"ר ירושלים",
+     "away": "מ.ס. אשדוד",
+     "hs": 3,
+     "as": 0,
+     "date": "26.12"
+    },
+    {
+     "home": "מכבי חיפה",
+     "away": "הפועל רעננה",
+     "hs": 2,
+     "as": 0,
+     "date": "26.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "בוקסינג דיי: סיטי עלתה למקום השני, שלוש נקודות מארסנל",
+   "games": [
+    {
+     "home": "ניוקאסל",
+     "away": "מנצ'סטר סיטי",
+     "hs": 1,
+     "as": 2,
+     "date": "26.12"
+    },
+    {
+     "home": "האל סיטי",
+     "away": "ליברפול",
+     "hs": 1,
+     "as": 1,
+     "date": "26.12"
+    },
+    {
+     "home": "אסטון וילה",
+     "away": "לידס",
+     "hs": 2,
+     "as": 0,
+     "date": "26.12"
+    },
+    {
+     "home": "פולהאם",
+     "away": "ברייטון",
+     "hs": 0,
+     "as": 4,
+     "date": "26.12"
+    },
+    {
+     "home": "אברטון",
+     "away": "סנדרלנד",
+     "hs": 0,
+     "as": 2,
+     "date": "26.12"
+    },
+    {
+     "home": "טוטנהאם",
+     "away": "בורנמות'",
+     "hs": 1,
+     "as": 0,
+     "date": "26.12"
+    },
+    {
+     "home": "איפסוויץ'",
+     "away": "ברנטפורד",
+     "hs": 0,
+     "as": 0,
+     "date": "26.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "31 נקודות לנאז ריד בניצחון של שארלוט · טריפל-דאבל ליוקיץ׳ · תוצאות חלקיות",
+   "games": [
+    {
+     "home": "אטלנטה",
+     "away": "שארלוט",
+     "hs": 107,
+     "as": 111,
+     "date": "27.12"
+    },
+    {
+     "home": "ברוקלין",
+     "away": "ניו אורלינס",
+     "hs": 113,
+     "as": 110,
+     "date": "27.12"
+    },
+    {
+     "home": "אורלנדו",
+     "away": "טורונטו",
+     "hs": 94,
+     "as": 84,
+     "date": "27.12"
+    },
+    {
+     "home": "דאלאס",
+     "away": "פיניקס",
+     "hs": 117,
+     "as": 109,
+     "date": "27.12"
+    },
+    {
+     "home": "וושינגטון",
+     "away": "פורטלנד",
+     "hs": 123,
+     "as": 113,
+     "date": "26.12"
+    },
+    {
+     "home": "גולדן סטייט",
+     "away": "דנבר",
+     "hs": 108,
+     "as": 116,
+     "date": "26.12"
+    }
+   ]
+  }
+ ],
+ "watchToday": [
+  {
+   "time": "16:00",
+   "comp": "פרמייר ליג",
+   "match": "קובנטרי – צ'לסי",
+   "channel": "ערוץ לא אומת",
+   "why": "צ'לסי עשירית ומחפשת דרך לאירופה"
+  },
+  {
+   "time": "18:30",
+   "comp": "פרמייר ליג",
+   "match": "מנצ'סטר יונייטד – נוטינגהאם פורסט",
+   "channel": "ערוץ לא אומת",
+   "why": "יונייטד פותחת את היום במקום האחרון"
+  },
+  {
+   "time": "20:00",
+   "comp": "גביע המדינה",
+   "match": "הפועל תל אביב – מכבי תל אביב",
+   "channel": "ערוץ לא אומת",
+   "why": "דרבי נוקאאוט, הראשונה מול השנייה בליגה"
+  },
+  {
+   "time": "21:00",
+   "comp": "פרמייר ליג",
+   "match": "קריסטל פאלאס – ארסנל",
+   "channel": "ערוץ לא אומת",
+   "why": "ארסנל חייבת לענות לניצחון של סיטי"
+  },
+  {
+   "time": "02:00",
+   "comp": "NBA",
+   "match": "דטרויט – פורטלנד",
+   "channel": "ערוץ לא אומת",
+   "why": "דני אבדיה מתארח אצל החמישית במזרח"
+  },
+  {
+   "time": "02:00",
+   "comp": "NBA",
+   "match": "סן אנטוניו – אטלנטה",
+   "channel": "ערוץ לא אומת",
+   "why": "הספרס כבר עם 27 ניצחונות"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "אחרי 15 מחזורים, ללא שינוי בסוף שבוע של גביע · המחזור הבא: 29–30.12, עם מכבי ת״א–באר שבע",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "15",
+      "+28",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "15",
+      "+1",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "note": "חושבה אחרי שבעת משחקי הבוקסינג דיי · שלושה משחקים היום · סדר הקבוצות בשוויון נקודות לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "16",
+      "11-4-1",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "17",
+      "10-4-3",
+      "34"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "17",
+      "10-3-4",
+      "33"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "17",
+      "8-6-3",
+      "30"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אסטון וילה",
+     "vals": [
+      "17",
+      "7-7-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "לידס",
+     "vals": [
+      "17",
+      "7-6-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ברנטפורד",
+     "vals": [
+      "17",
+      "6-8-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ניוקאסל",
+     "vals": [
+      "17",
+      "7-4-6",
+      "25"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "האל סיטי",
+     "vals": [
+      "17",
+      "6-7-4",
+      "25"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "צ'לסי",
+     "vals": [
+      "16",
+      "7-2-7",
+      "23"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "בורנמות'",
+     "vals": [
+      "17",
+      "6-5-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "17",
+      "6-5-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "16",
+      "4-6-6",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "אברטון",
+     "vals": [
+      "17",
+      "4-6-7",
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "17",
+      "4-5-8",
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "16",
+      "5-1-10",
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "פולהאם",
+     "vals": [
+      "17",
+      "2-7-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "איפסוויץ'",
+     "vals": [
+      "17",
+      "—",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "16",
+      "3-3-10",
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "16",
+      "—",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית, הליגה בפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "אחרי משחקי 26.12, חוץ מדטרויט–שיקגו שתוצאתו לא אומתה · מוצגות רק קבוצות שאומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "23",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מיאמי",
+     "vals": [
+      "20",
+      "11"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "פילדלפיה",
+     "vals": [
+      "20",
+      "11"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "אטלנטה",
+     "vals": [
+      "18",
+      "12"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דטרויט",
+     "vals": [
+      "17",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ניו יורק",
+     "vals": [
+      "15",
+      "16"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "אחרי משחקי 26.12 · מוצגות רק קבוצות שאומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "27",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "23",
+      "8"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "22",
+      "8"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "21",
+      "11"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דנבר",
+     "vals": [
+      "17",
+      "12"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "17",
+      "14"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "גולדן סטייט",
+     "vals": [
+      "15",
+      "16"
+     ]
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ]
+}
