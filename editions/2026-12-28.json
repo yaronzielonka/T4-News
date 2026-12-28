@@ -1,0 +1,1522 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T04:52:31Z",
+ "no": 50,
+ "title": "נגיד בנק ישראל פורש שנתיים לפני הזמן, ולא מסביר למה",
+ "art": {
+  "style": "story",
+  "motif": "israel"
+ },
+ "singles": [
+  {
+   "text": "שייח׳ חסינה, ראש ממשלת בנגלדש המודחת, תכננה לחצות הבוקר את הגבול מהודו, אף שנגזר עליה עונש מוות. במעבר הגבול נשמעו פיצוצים. עם סגירת המהדורה לא היה ברור אם הגיעה.",
+   "why": "אם תחצה, הודו ובנגלדש ייגררו למשבר סביב אדם אחד."
+  },
+  {
+   "text": "צ׳רטר ביקשה מבית המשפט לקבוע שאינה חייבת ללייקרס 200 מיליון דולר בשנה על זכויות השידור. בצרפת נמכרה הליגה הראשונה ל-beIN בכ-300 מיליון אירו לעונה, מתחת ליעד.",
+   "why": "אם המגמה תימשך, מועדונים שנקנו לפי חוזי טלוויזיה ישנים יתגלו כיקרים מדי."
+  },
+  {
+   "text": "משבר הורמוז דוחף מדינות להתחשמל. לפי סוכנות האנרגיה הבינלאומית, כ-30 מדינות אימצו עד ספטמבר מדיניות ארוכת טווח להישענות על אנרגיה מקומית. בפקיסטן ייתכן שהסולאר חסך 12 מיליארד דולר ביבוא.",
+   "why": "אם זה יימשך, המלחמה תקצר את עידן הנפט יותר מכל ועידת אקלים."
+  },
+  {
+   "text": "ביפן נולדו במחצית הראשונה של 2026 יותר תינוקות מאשר בתקופה המקבילה, לראשונה מזה 11 שנה: עלייה של 0.4%. אבל בנתוני תשעת החודשים כבר נרשמה ירידה של 0.3%.",
+   "why": "אם הירידה תימשך, יתברר שזה היה הד לחתונות שנדחו בקורונה, ולא תפנית."
+  }
+ ],
+ "polymarket": {
+  "question": "האם סין תפלוש לטייוואן עד סוף 2027?",
+  "statement": "שסין תפלוש לטייוואן עד סוף 2027",
+  "prob": 7,
+  "change": -1.5,
+  "changeLabel": "מאז 9.11",
+  "points": [
+   {
+    "l": "9.11",
+    "v": 8.5
+   },
+   {
+    "l": "27.12",
+    "v": 7
+   }
+  ],
+  "related": "chips-no-signature",
+  "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
+  "source": "Polymarket · דגימה מסביב ל-27.12, ייתכן שלפני הפוסט של טראמפ · אתרי מעקב הראו 8%–9% · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "yaron-quits",
+   "section": "israel",
+   "kind": "מאחורי הקלעים",
+   "title": "נגיד בנק ישראל פורש שנתיים לפני הזמן, ולא מסביר למה",
+   "summary": "נגידים לא נוהגים לקום וללכת באמצע. אמיר ירון הודיע אתמול במכתב לראש הממשלה איזנקוט שהוא מסיים את תפקידו, אף שכהונתו השנייה נמשכת עד דצמבר 2028. את הסיבה לא פירט, אבל הזכיר לחצים כבדים, גם מהכנסת ומהממשלה, וביקש לשמור על עצמאות הבנק. הוא יישאר עד סוף מרץ אם יידרש. אם לא יימצא מחליף, ימלא את מקומו המשנה לנגיד, אנדרו אביר.",
+   "why": "הפרשנות המתבקשת היא משבר אמון. רפי גוזלן, הכלכלן של IBI, מציע הפוך: ירון חיכה לממשלה שהוא סומך עליה שתבחר יורש. בכל מקרה, הנגיד הבא ייכנס בדיוק כשהממשלה תנסה להעביר תקציב דו-שנתי עד פסח. מי שיש לו משכנתה צריך לשאול לא רק מה תהיה הריבית, אלא מי יעז להגיד לא לאוצר.",
+   "source": "רויטרס · Jerusalem Post · TheMarker",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-27/israels-bank-governor-amir-yaron-resigns-statement",
+   "sources": [
+    {
+     "name": "רויטרס, דרך U.S. News: הנגיד מתפטר",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-27/israels-bank-governor-amir-yaron-resigns-statement"
+    },
+    {
+     "name": "Jerusalem Post: אזהרה מלחץ פוליטי על הבנק",
+     "url": "https://www.jpost.com/israel-news/article-919494"
+    },
+    {
+     "name": "דבר: ההודעה ולוח הזמנים",
+     "url": "https://www.davar1.co.il/715359/"
+    },
+    {
+     "name": "אייס: גוזלן סבור שזו הבעת אמון בממשלה",
+     "url": "https://www.ice.co.il/finance/news/article/1142916"
+    },
+    {
+     "name": "mako: איזנקוט הולך על תקציב דו-שנתי",
+     "url": "https://www.mako.co.il/news-money/2026_q4/Article-5c7291c13e8b2a1033.htm"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "בין המועמדים: טרכטנברג, בנמלך וגולדשטיין",
+     "source": "TheMarker",
+     "url": "https://themarker.com/news/2026-12-27/ty-article/000001a2-b7d2-df37-aff6-bff2ddce0000"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "לוח הזמנים של החילופים",
+    "data": [
+     "27 בדצמבר: הודעת הפרישה",
+     "4 בינואר: החלטת ריבית",
+     "סוף מרץ: המועד האחרון לעזיבה",
+     "9 במאי: תקציב או בחירות"
+    ],
+    "label": "הריבית היום: 3.25%"
+   }
+  },
+  {
+   "id": "chips-no-signature",
+   "section": "geo",
+   "kind": "התפתחות",
+   "title": "טראמפ לא יחתום על חוק השבבים, וגם לא יעצור אותו",
+   "summary": "ביום חמישי הבטיח טראמפ לחתום. ביום ראשון כתב שלא יחתום, כי החוק ״מגוחך״ ופוגע קשה ביחסים עם סין. אבל וטו הוא לא מתכנן, ולכן החוק ייכנס לתוקף מעצמו עשרה ימים אחרי שהגיע לשולחנו. הקונגרס אישר אותו בלי אף מתנגד: 331 מול אפס בבית הנבחרים. החוק חוסם מכירה של שבבי בלקוול של אנבידיה לסין ומחייב אמצעי אימות מיקום בשבבים מיוצאים.",
+   "why": "זו דרך נוחה להפסיד: הקונגרס מקבל את החוק, וטראמפ אומר לבייג׳ינג שזה לא הוא. הוא אף טען שהחוק הופך מתקפה סינית על טייוואן ל״בלתי נמנעת״. סין מאיימת בתגובה, ולפי רויטרס היא שוקלת להגביל עוד יצוא של מתכות נדירות. הטרייד-אוף: יתרון בבינה מלאכותית מול תלות בחומרי גלם. גם התעשייה הישראלית תלויה בשני הצדדים.",
+   "source": "CNBC · CBS News · Axios",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+   "sources": [
+    {
+     "name": "CNBC: החוק ייכנס לתוקף בלי חתימה",
+     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+     "name": "CBS News: טראמפ והאזהרה על טייוואן",
+     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+    },
+    {
+     "name": "Axios: טראמפ ייתן לחוק להתקדם",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+    },
+    {
+     "name": "Jerusalem Post: סין מאיימת בתגובה",
+     "url": "http://www.jpost.com/business-and-innovation/article-919360"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מה יש בחוק: חמישה שינויים מרכזיים",
+     "source": "Moneywise",
+     "url": "https://moneywise.com/news/top-stories/ai-chip-bill-china-exports-nvidia-stock"
+    },
+    {
+     "source": "שולחן 4",
+     "title": "פודקאסט שולחן 4",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שלושה ימים, שתי עמדות",
+    "a": {
+     "t": "אחתום",
+     "s": "24 בדצמבר, לרשת NBC"
+    },
+    "op": "ואז",
+    "b": {
+     "t": "לא אחתום",
+     "s": "27 בדצמבר, בטרות׳ סושיאל"
+    },
+    "label": "בשני המקרים החוק עובר"
+   }
+  },
+  {
+   "id": "serbia-professor",
+   "section": "geo",
+   "kind": "מהרחוב לשלטון",
+   "title": "פרופסור לכימיה ניצח בסרביה. שני שלישים לא באו להצביע",
+   "summary": "תנועה שיצאה לרחובות אחרי אסון בתחנת רכבת מחזיקה עכשיו גם בפרלמנט וגם בנשיאות. ראדומיר סאיצ׳יץ׳, המועמד של הסטודנטים בסרביה, זכה אתמול בכ-83.7% מהקולות, לפי ארגון הפיקוח CRTA. אלא שרק 33.2% מבעלי זכות הבחירה הצביעו, לעומת כ-69% באוקטובר. מפלגתו של הנשיא לשעבר ווצ׳יץ׳ החרימה את הבחירות. התוצאות הרשמיות עוד לא פורסמו.",
+   "why": "83% נשמעים כמו מנדט, אבל שיעור ההצבעה מספר סיפור אחר: חצי מהמצביעים של אוקטובר נשארו בבית. עכשיו מגיע החלק הקשה. התפקיד טקסי ברובו, והממשלה החדשה צפויה לקום רק באמצע ינואר. התנועה גם לא מתכוונת להצטרף לסנקציות על רוסיה. מי שציפה לתפנית חדה מערבה עשוי להתאכזב.",
+   "source": "PBS / AP · SBS · Euronews",
+   "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+   "sources": [
+    {
+     "name": "PBS: מועמד הסטודנטים הכריז על ניצחון",
+     "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+    },
+    {
+     "name": "SBS: נשיא חדש בצל אסון",
+     "url": "https://www.sbs.com.au/news/article/student-backed-candidate-wins-serbian-presidential-election-in-the-shadow-of-deadly-attack/ku30lfqtz"
+    },
+    {
+     "name": "Euronews: הסטודנטים מכריזים על ניצחון",
+     "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+    },
+    {
+     "name": "Yahoo News: התחזית של CRTA",
+     "url": "https://www.yahoo.com/news/world/articles/projection-students-candidate-likely-won-230327749.html"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 2,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "איך ווצ׳יץ׳ ניסה להקדים את מרד הסטודנטים",
+     "source": "Al Jazeera",
+     "url": "https://aljazeera.com/features/2026/9/28/serbias-snap-election-can-vucic-outmanoeuvre-the-student-revolt"
+    },
+    {
+     "source": "הארץ",
+     "title": "חוץ לארץ עם חן ליברמן",
+     "type": "podcast",
+     "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "שיעור ההצבעה בסרביה",
+    "unit": "%",
+    "data": [
+     {
+      "l": "פרלמנט, אוקטובר",
+      "v": 68.9
+     },
+     {
+      "l": "נשיאות, דצמבר",
+      "v": 33.2
+     }
+    ],
+    "label": "לפי CRTA, נתונים ראשוניים"
+   }
+  },
+  {
+   "id": "mckinsey-tokens",
+   "section": "mgmt",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "במקינזי מתקשרים לעובדים: אולי תשתמשו פחות ב-AI?",
+   "summary": "דמיינו שיחה מסמנכ״ל הכספים, כי שאלתם את הצ׳טבוט יותר מדי. זה קורה במקינזי, החברה שמייעצת לעולם איך לאמץ בינה מלאכותית. לפי הפייננשל טיימס, סמנכ״ל הכספים יובל עצמון ומובילת הטכנולוגיה קייט סמייג׳ פנו לאחוז העובדים שצורך הכי הרבה. מינואר עד ספטמבר גדל השימוש פי 30, והחשבון פי שישה. מכסה אין, אבל לוח נתונים מראה לכל יועץ כמה עלה ואיפה הוא עומד מול עמיתיו.",
+   "why": "המחיר ליחידת שימוש צנח בכ-80%, והחשבון בכל זאת התנפח. כלכלנים מכירים את זה מהמאה ה-19 כפרדוקס ג׳בונס: כשמשהו נעשה יעיל וזול, צורכים ממנו הרבה יותר. לכן מנהל שמתקצב בינה מלאכותית לפי ירידת המחירים צפוי להפתעה. והדילמה אמיתית: להגביל פירושו לבלום למידה, ולא להגביל פירושו לשלם גם על בזבוז.",
+   "source": "Financial Times, לפי The Next Web",
+   "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft",
+   "sources": [
+    {
+     "name": "The Next Web: סמנכ״ל הכספים מתקשר למשתמשים הכבדים, לפי ה-FT",
+     "url": "https://thenextweb.com/news/mckinsey-ai-spending-cfo-calls-top-users-ft"
+    },
+    {
+     "name": "Newsminimalist: הבכירים שואלים על ההוצאה",
+     "url": "https://www.newsminimalist.com/articles/mckinsey-executives-question-top-ai-users-on-token-spending-71334eef"
+    },
+    {
+     "name": "AI Brief: החשבון גדל פי שישה",
+     "url": "https://dailyaibrief.com/news/mckinsey-heaviest-ai-users-cut-back-token-bill-H3HjXlTN"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "analysis",
+     "title": "מה מקינזי עשתה במקום מכסה",
+     "source": "DEV Community",
+     "url": "https://dev.to/muhammad_rauf_94e46dca55a/mckinseys-30x-ai-token-surge-how-smart-routing-and-visibility-beat-hard-caps-42hf"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מקינזי, ינואר עד ספטמבר 2026",
+    "unit": "",
+    "data": [
+     {
+      "l": "השימוש ב-AI",
+      "v": 30,
+      "t": "פי 30"
+     },
+     {
+      "l": "החשבון",
+      "v": 6,
+      "t": "פי 6"
+     }
+    ],
+    "label": "זול יותר ליחידה, יקר יותר בסך הכול"
+   },
+   "spicy": true
+  },
+  {
+   "id": "erra-epic",
+   "section": "culture",
+   "kind": "ספרות עתיקה ו-AI",
+   "title": "אלוהי בבל לא נרדם בשמירה. הוא הזמין את החורבן",
+   "summary": "במשך שנים קראו החוקרים את מרדוך, האל הראשי של בבל, כזקן מבולבל: הוא הלך, ואל המלחמה ארה החריב את הארץ. עכשיו נוספו לשיר כ-120 שורות אבודות, ומתברר שמרדוך עצמו נתן את הפקודה. חוקרים ממינכן ומבגדאד הרכיבו את הנוסח מלוחות חרס, רבים מהם במוזיאון הלאומי של עיראק. בינה מלאכותית עזרה להתאים שבר לשבר. כ-90% מהיצירה כבר ניתנים לקריאה.",
+   "why": "למה שמישהו יכתוב שהאל החריב את עירו? החוקר אנריקה חימנס מציע תשובה פוליטית: מלך אשור השתמש בשיר כדי להציג את חורבן בבל בידי אביו כרצון שמיים. זו פרשנות, לא עובדה מוכחת. אבל קורא ישראלי ישמע כאן הד מוכר: גם הנביאים הסבירו חורבן כגזרה מלמעלה, רק שאצלם זה היה חשבון נפש ולא תעמולה של המנצח.",
+   "source": "Phys.org · Archaeology Magazine",
+   "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html",
+   "sources": [
+    {
+     "name": "Phys.org: התגלו 120 שורות לא מוכרות",
+     "url": "https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html"
+    },
+    {
+     "name": "Archaeology Magazine: שורות חדשות ליצירה ממסופוטמיה",
+     "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/"
+    },
+    {
+     "name": "Tom's Hardware: ייתכן שהשיר היה תעמולה",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המהדורה החדשה והדת במסופוטמיה",
+     "source": "The Wild Hunt",
+     "url": "https://wildhunt.org/2026/12/a-new-edition-of-the-erra-epic-deepens-understanding-of-ancient-mesopotamian-religion.html"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מי אחראי לחורבן?",
+    "a": {
+     "t": "מרדוך נעדר",
+     "s": "הקריאה הישנה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "מרדוך ציווה",
+     "s": "לפי השורות החדשות"
+    },
+    "label": "כ-120 שורות שינו את הסיפור"
+   }
+  },
+  {
+   "id": "afterlife-certainty",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "הכת התאבדה ב-1997. שניים עדיין עונים למיילים",
+   "summary": "האתר של ״שער השמיים״ באוויר, ואפילו הגופן לא הוחלף מאז שנות התשעים. ב-1997 התאבדו 39 מחברי הכת, בתקווה לעלות על חללית. שני חברים לשעבר מתחזקים את האתר ועונים לזרים יותר מעשרים שנה. הכותב הנריק קרולישין התכתב איתם, וחיפש סדק של ספק. טענתו ב-Aeon: ודאות יכולה לשרוד את האסון, כי היא כבר לא דעה אלא דרך לארגן חיים. מומחה לכתות אומר לו שלהתכחש לתורה פירושו להתכחש לסיפור חייהם.",
+   "why": "הנוחות שלנו היא לומר שמדובר במשוגעים. ההיסטוריון בנג׳מין זלר טוען שהאמונה הזאת קרובה לטבע האדם יותר משנעים להודות. טענת הנגד החזקה: רוב האנשים כן משנים דעה, ומי שמשווה כל נאמנות לכת מוחק את ההבדל בין אמונה שמקבלת ביקורת לאמונה שחסינה ממנה. השאלה הטובה לכל אחד מאיתנו: איזו עובדה הייתה משכנעת אותי שטעיתי?",
+   "source": "Aeon",
+   "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+   "sources": [
+    {
+     "name": "Aeon: איך הכת שרדה את ההתאבדות של עצמה",
+     "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide"
+    },
+    {
+     "name": "Bunk History: תקציר המאמר",
+     "url": "https://www.bunkhistory.org/resources/how-the-heavens-gate-cult-survived-its-own-mass-suicide-aeon-essays"
+    },
+    {
+     "name": "ויקיפדיה: רקע על הקבוצה",
+     "url": "https://en.wikipedia.org/wiki/Heaven%27s_Gate_(religious_group)"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "analysis",
+     "title": "למה יש אנשים שלא מאבדים אמונה",
+     "source": "Rocky Mountain Atheists",
+     "url": "https://rockymountainatheists.ca/post/why-some-people-never-lose-faith/"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "מאז ההתאבדות ההמונית",
+    "value": "29 שנה",
+    "label": "והאתר עדיין פעיל"
+   }
+  },
+  {
+   "id": "tevye-wisse",
+   "section": "jewish",
+   "kind": "הגות יהודית",
+   "title": "רות וייס: יהודי אמריקה צריכים ללמוד מטוביה החולב",
+   "summary": "לטוביה החולב אין כסף, אין כוח, והבנות עוזבות אחת אחת. דווקא אותו מציעה רות וייס, מבכירות חוקרות היידיש, כמודל ליהודי ארצות הברית. במאמר חדש במגזין Mosaic היא כותבת שהמצב באמריקה נראה גרוע משהיה לפני שנה, ושהוא מושך את היהודים לכיוונים מנוגדים. לפי תקציר המאמר, הגיבור של שלום עליכם מציע את מה שחסר היום: עמוד שדרה פנימי. לא ניצחון, אלא היכולת להישאר על הרגליים.",
+   "why": "וייס מזוהה עם הימין השמרני, ומבקריה יאמרו שחוסן פנימי לא מחליף ברית פוליטית או ביטחון. אבל יש כאן היפוך יפה: הציונות ראתה בטוביה את היהודי הגלותי שצריך להשאיר מאחור. עכשיו מבקשים ממנו עצה. גם בישראל, שיש לה צבא ומדינה, כדאי לשאול אם הכוח החליף את החוסן או רק הסתיר שהוא חסר.",
+   "source": "Mosaic · Tikvah",
+   "url": "https://ideas.tikvah.org/mosaic/authors/dr-ruth-wisse",
+   "sources": [
+    {
+     "name": "Mosaic: עמוד המאמרים של רות וייס",
+     "url": "https://ideas.tikvah.org/mosaic/authors/dr-ruth-wisse"
+    },
+    {
+     "name": "Tikvah: הרצאה של וייס על עמידה בלחץ",
+     "url": "https://ideas.tikvah.org/videos/series/jlc-2026-videos/moral-stamina-under-pressure"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "רות וייס על טוביה החולב",
+     "source": "The Tikvah Podcast",
+     "url": "https://ideas.tikvah.org/podcasts/the-tikvah-podcast/episode/ruth-wisse-on-tevye-the-dairyman"
+    },
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי דרכים לקרוא את טוביה",
+    "a": {
+     "t": "קורבן",
+     "s": "היהודי שהעולם קורה לו"
+    },
+    "op": "מול",
+    "b": {
+     "t": "חוסן",
+     "s": "מי שלא מאבד את עצמו"
+    },
+    "label": "וייס בוחרת בשנייה"
+   }
+  },
+  {
+   "id": "worry-real-me",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "למה קשה להפסיק לדאוג? כי זה מרגיש כמו ״אני״",
+   "summary": "״תחשוב חיובי״ היא עצה סבירה, אבל לחלק מהאנשים היא מרגישה כמו זיוף. חמישה מחקרים עם יותר מ-2,100 משתתפים בארצות הברית מציעים הסבר. אצל אנשים עם תסמינים של דיכאון וחרדה, מי שדאג יותר גם הרגיש יותר אותנטי. אצל אנשים עם מעט תסמינים לא נמצא קשר מובהק. בניסויים, משתתפים עם ציוני דיכאון גבוהים הרגישו נאמנים לעצמם יותר כשדאגו מאשר כשניסחו את המחשבה מחדש.",
+   "why": "התרבות שלנו מקדשת את ״להיות אני״. המחקר מזכיר שתחושת אותנטיות איננה מצפן: אפשר להרגיש אמיתי בתוך הרגל שמזיק לך. זה גם רמז למטפלים, כי שינוי עלול להיחוות כבגידה בעצמי. חשוב לסייג: לא הייתה קבוצת השוואה ניטרלית, והמחקר לא בדק אם הדאגה עוזרת או מזיקה.",
+   "source": "PsyPost",
+   "url": "https://www.psypost.org/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-with-internalizing-symptoms/",
+   "sources": [
+    {
+     "name": "PsyPost: הדאגה מרגישה כמו ״האני האמיתי״",
+     "url": "https://www.psypost.org/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-with-internalizing-symptoms/"
+    },
+    {
+     "name": "The Morning: תקציר המחקר",
+     "url": "https://themorning.science/story/new-psychology-research-finds-worrying-often-feels-like-the-real-me-for-people-w-d087434924190075"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 1,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "analysis",
+     "title": "מהי בעצם אותנטיות?",
+     "source": "ResearchGate",
+     "url": "https://www.researchgate.net/publication/381811889_Distilling_the_concept_of_authenticity"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה מרגיש יותר ״אני״?",
+    "a": {
+     "t": "לדאוג",
+     "s": "אצל מי שמדווחים על דיכאון"
+    },
+    "op": "יותר מ",
+    "b": {
+     "t": "לנסח מחדש",
+     "s": "טכניקה מוכרת בטיפול"
+    },
+    "label": "תחושה, לא המלצה"
+   }
+  },
+  {
+   "id": "superconductor-ice",
+   "section": "tech",
+   "kind": "פיזיקה",
+   "title": "מוליך-על כמעט בטמפרטורה של מקפיא. הקאץ׳: הלחץ",
+   "summary": "חשמל שזורם בלי לאבד דבר, במינוס שלוש מעלות בערך. כמה מאמרים ב-Nature מדווחים על כך בתרכובת של לנתן, סקנדיום ומימן. לשם השוואה, מוליכי-על רגילים דורשים קירור עמוק. חוקרים ממכון מקס פלאנק הראו את התופעה בארבע דגימות, ובדקו אותן תשעה חודשים בשתי מעבדות. אלא שזה קורה רק בלחץ של יותר משני מיליון אטמוספרות, בין שני יהלומים. כשמשחררים את הלחץ, החומר מתפרק.",
+   "why": "מוליך-על בחדר רגיל היה משנה את רשת החשמל, את מכשירי ה-MRI ואת המחשוב. זה עוד לא המוצר, וגם לא קרוב. מה שהשתנה הוא האמינות: התוצאה חזרה על עצמה בכמה קבוצות. המכשול כבר איננו הקור אלא הלחץ, ואותו הרבה יותר קשה להוציא מהמעבדה. גם השלב המדויק בחומר שאחראי לתופעה עוד לא זוהה.",
+   "source": "Nature · Phys.org · הידען",
+   "url": "https://www.nature.com/articles/s41586-026-11367-w",
+   "sources": [
+    {
+     "name": "Nature: עדויות למוליכות-על סביב 270 קלווין",
+     "url": "https://www.nature.com/articles/s41586-026-11367-w"
+    },
+    {
+     "name": "Phys.org: אישור סמוך לנקודת הקיפאון",
+     "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
+    },
+    {
+     "name": "הידען: שלושה צוותים מדווחים על שיא",
+     "url": "https://hayadan.com/superconductor-near-room-temperature-lanthanum-scandium-hydride"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ההודעה של מכון מקס פלאנק",
+     "source": "Max Planck",
+     "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה פתרו ומה נשאר",
+    "a": {
+     "t": "‎-3°C",
+     "s": "תחילת המעבר, בערך"
+    },
+    "op": "אבל",
+    "b": {
+     "t": "מעל 2 מיליון",
+     "s": "אטמוספרות של לחץ"
+    },
+    "label": "בלי הלחץ החומר מתפרק"
+   }
+  },
+  {
+   "id": "shanghai-stairs",
+   "section": "design",
+   "kind": "אדריכלות",
+   "title": "המדרגות תוכננו לציבור. עכשיו העלייה עולה 50 יואן",
+   "summary": "בשנחאי בנו גג שהוא גרם מדרגות ענק, כדי שכל אחד יוכל לטפס על בית האופרה. זמן קצר אחרי הפתיחה הופיעה קופה. בנובמבר נקבע שהעלייה לגג דורשת הזמנה מראש ו-50 יואן, בשעות מוגבלות. גם מי שקנה כרטיס למופע משלם בנפרד. אתמול נכנס הבניין של סנוהטה הנורווגית לרשימת עשרת הבניינים הסיניים של השנה במגזין Dezeen, והמחלוקת נכנסה איתו.",
+   "why": "ברשתות בסין טענו שתצפית על העיר מבניין ציבורי היא זכות, לא שירות בתשלום. המבקר אהרון בטסקי מפנה את החץ לאדריכלים: מי שמצייר מרחב פתוח צריך לשאול מי ינקה, ישמור ויישא באחריות. מרחב ציבורי הוא לא צורה אלא תקציב תפעול. כדאי לזכור את זה בכל הדמיה ישראלית עם גג ירוק ״פתוח לכולם״.",
+   "source": "Dezeen",
+   "url": "https://www.dezeen.com/2026/11/12/shanghai-grand-opera-house-staircase-paid-access/",
+   "sources": [
+    {
+     "name": "Dezeen: הגישה למדרגות הוגבלה לבעלי כרטיס",
+     "url": "https://www.dezeen.com/2026/11/12/shanghai-grand-opera-house-staircase-paid-access/"
+    },
+    {
+     "name": "Dezeen: עשרת הבניינים הסיניים של 2026",
+     "url": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/"
+    },
+    {
+     "name": "Dezeen: אהרון בטסקי על המחלוקת",
+     "url": "https://www.dezeen.com/2026/11/20/shanghai-opera-house-controversy-aaron-betsky-opinion/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "איך נראה הגג שאפשר לטפס עליו",
+     "source": "illustrarch",
+     "url": "https://illustrarch.com/architecture-news/130021-shanghai-grand-opera-house-snohetta.html"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "בית האופרה של שנחאי",
+    "a": {
+     "t": "חינם",
+     "s": "הרחבה בקומת הקרקע"
+    },
+    "op": "מול",
+    "b": {
+     "t": "50 יואן",
+     "s": "המדרגות והגג"
+    },
+    "label": "בהזמנה מראש בלבד"
+   }
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "type": "podcast",
+    "title": "פודקאסט שולחן 4",
+    "source": "שולחן 4",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "economy": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "watch": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "mgmt": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scoresAsOf": "28.12 06:45",
+ "scores": [
+  {
+   "league": "גביע המדינה",
+   "note": "סיבוב ח׳ · מחזיקת הגביע בחוץ · הפועל תל אביב תפגוש את מכבי פתח תקווה בשמינית הגמר, 12–14.1",
+   "games": [
+    {
+     "home": "הפועל תל אביב",
+     "away": "מכבי תל אביב",
+     "hs": 4,
+     "as": 2,
+     "date": "27.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "שלושער לז׳ואאו פדרו, שיצא פצוע · יונייטד עזבה את המקום האחרון",
+   "games": [
+    {
+     "home": "קריסטל פאלאס",
+     "away": "ארסנל",
+     "hs": 1,
+     "as": 1,
+     "date": "27.12"
+    },
+    {
+     "home": "מנצ'סטר יונייטד",
+     "away": "נוטינגהאם פורסט",
+     "hs": 2,
+     "as": 0,
+     "date": "27.12"
+    },
+    {
+     "home": "קובנטרי",
+     "away": "צ'לסי",
+     "hs": 1,
+     "as": 3,
+     "date": "27.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "38 נקודות לג׳מאל מארי · סן אנטוניו ניצחה ב-36 הפרש בלי ומבניאמה · תוצאות חלקיות",
+   "games": [
+    {
+     "home": "סן אנטוניו",
+     "away": "אטלנטה",
+     "hs": 132,
+     "as": 96,
+     "date": "28.12"
+    },
+    {
+     "home": "דנבר",
+     "away": "אינדיאנה",
+     "hs": 125,
+     "as": 102,
+     "date": "28.12"
+    },
+    {
+     "home": "גולדן סטייט",
+     "away": "מינסוטה",
+     "hs": 105,
+     "as": 104,
+     "date": "28.12"
+    },
+    {
+     "home": "לוס אנג'לס לייקרס",
+     "away": "ממפיס",
+     "hs": 110,
+     "as": 98,
+     "date": "28.12"
+    },
+    {
+     "home": "דטרויט",
+     "away": "פורטלנד",
+     "hs": 104,
+     "as": 97,
+     "date": "28.12"
+    }
+   ]
+  }
+ ],
+ "watchToday": [
+  {
+   "time": "19:55",
+   "comp": "ליגת העל בכדורסל",
+   "match": "בני הרצליה – הפועל חולון",
+   "channel": "ערוץ לא אומת",
+   "why": "פותח את ערב הליגה"
+  },
+  {
+   "time": "20:05",
+   "comp": "ליגת העל בכדורסל",
+   "match": "מכבי אשדוד – מכבי ראשון לציון",
+   "channel": "ערוץ לא אומת",
+   "why": "משחק ליגה באשדוד"
+  },
+  {
+   "time": "20:15",
+   "comp": "ליגת העל בכדורסל",
+   "match": "מכבי רמת גן – הפועל באר שבע/דימונה",
+   "channel": "ערוץ לא אומת",
+   "why": "רמת גן אחרי שלושה הפסדים רצופים"
+  },
+  {
+   "time": "03:00",
+   "comp": "NBA",
+   "match": "בוסטון – קליבלנד",
+   "channel": "ערוץ לא אומת",
+   "why": "המוליכה במזרח מארחת"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "אחרי 15 מחזורים, ללא שינוי בסוף שבוע של גביע · המחזור הבא: 29–30.12, עם מכבי ת״א–באר שבע",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "15",
+      "+28",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "15",
+      "+1",
+      "25"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "15",
+      "+2",
+      "25"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "15",
+      "+1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "15",
+      "-7",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "15",
+      "-9",
+      "12"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "15",
+      "-13",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "15",
+      "-11",
+      "11"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "15",
+      "-7",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "note": "חושבה אחרי משחקי 27.12 · סדר הקבוצות בשוויון נקודות לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "17",
+      "11-5-1",
+      "38"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "17",
+      "10-4-3",
+      "34"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "17",
+      "10-3-4",
+      "33"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "17",
+      "8-6-3",
+      "30"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אסטון וילה",
+     "vals": [
+      "17",
+      "7-7-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "לידס",
+     "vals": [
+      "17",
+      "7-6-4",
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ברנטפורד",
+     "vals": [
+      "17",
+      "6-8-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "צ'לסי",
+     "vals": [
+      "17",
+      "8-2-7",
+      "26"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "ניוקאסל",
+     "vals": [
+      "17",
+      "7-4-6",
+      "25"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "האל סיטי",
+     "vals": [
+      "17",
+      "6-7-4",
+      "25"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "בורנמות'",
+     "vals": [
+      "17",
+      "6-5-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "17",
+      "6-5-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "17",
+      "4-6-7",
+      "18"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "אברטון",
+     "vals": [
+      "17",
+      "4-6-7",
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "17",
+      "4-5-8",
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "17",
+      "5-1-11",
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "17",
+      "—",
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "פולהאם",
+     "vals": [
+      "17",
+      "2-7-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "17",
+      "3-4-10",
+      "13"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "איפסוויץ'",
+     "vals": [
+      "17",
+      "—",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית, הליגה בפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה אחרי משחקי 27.12 · מוצגות שמונה הראשונות",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "23",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "פילדלפיה",
+     "vals": [
+      "20",
+      "11"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "20",
+      "12"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "19",
+      "13"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "18",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "17",
+      "14"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "16",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "15",
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה אחרי משחקי 27.12 · מוצגות רק קבוצות שאומתו",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "28",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "24",
+      "8"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "22",
+      "9"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "21",
+      "12"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דנבר",
+     "vals": [
+      "18",
+      "12"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "18",
+      "14"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "גולדן סטייט",
+     "vals": [
+      "16",
+      "16"
+     ]
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ]
+}
