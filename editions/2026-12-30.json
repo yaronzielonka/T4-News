@@ -1,0 +1,1568 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T04:53:02Z",
+ "no": 52,
+ "title": "ישראל הזהירה את טראמפ מרחפנים בקובה. המודיעין האמריקאי לא אישר",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "singles": [
+  {
+   "text": "הדמוקרטים בבית הנבחרים מכוונים להצבעה ב-5 בינואר על הגבלת הפעולה הצבאית בקובה. גם בסנאט מבטיחים להגיש הצעה, וכמה רפובליקנים דורשים שימועים. טראמפ יכול להטיל וטו.",
+   "why": "אם יתגבש רוב, כל תקיפה הבאה, גם באיראן, תעלה יותר ביוקר פוליטי."
+  },
+  {
+   "text": "יפן העלתה את הריבית ל-1.5%, הרמה הגבוהה מאז 1995, והין כמעט לא זז: הוא נסחר סביב 161 לדולר ומעלה. שרת האוצר מאיימת להתערב בשוק.",
+   "why": "כשהעלאת ריבית לא מחזקת מטבע, השוק מודאג ממשהו עמוק יותר."
+  },
+  {
+   "text": "בית משפט בצ׳ילה האריך עד 15 בינואר את השבתת מכרה הנחושת לוס ברונסס, אחרי דליפות לנהר שמספק מים לסנטיאגו. המכרה אחראי לכרבע מתפוקת הנחושת של אנגלו אמריקן.",
+   "why": "הביקוש לנחושת גדל, והמים של עיר אחת יכולים לעצור את ההיצע."
+  },
+  {
+   "text": "אנטרוסט האמריקאית קונה את PlainID הישראלית, לפי כלכליסט בכ-250 מיליון דולר. היא תשמש בסיס למערכת שקובעת מה מותר לסוכני AI לעשות בארגון.",
+   "why": "אם הסוכנים יתרבו, מי שמחלק להם הרשאות ירוויח מכל אחד מהם."
+  }
+ ],
+ "polymarket": {
+  "question": "האם נשיא קובה דיאס-קאנל יאבד את השלטון עד סוף ינואר?",
+  "statement": "שנשיא קובה דיאס-קאנל יאבד את השלטון עד סוף ינואר",
+  "prob": 17.5,
+  "change": -11.5,
+  "changeLabel": "ביממה",
+  "points": [
+   {
+    "l": "28.12",
+    "v": 29
+   },
+   {
+    "l": "29.12",
+    "v": 17.5
+   }
+  ],
+  "related": "cuba-intel",
+  "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+  "source": "Polymarket · לפי Rio Times, 29.12 · המסחר דליל, ולא נמצא מחיר מלפני שבוע · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "cuba-intel",
+   "section": "geo",
+   "kind": "מאחורי הקלעים",
+   "title": "ישראל הזהירה את טראמפ מרחפנים בקובה. המודיעין האמריקאי לא אישר",
+   "summary": "המטרה שסומנה הייתה הבית הפרטי של הנשיא. לפי רויטרס, טראמפ קיבל ב-2025 מידע מודיעיני מישראל: איראן העבירה לקובה רחפנים שיכולים לפגוע בארה״ב. אחד המקורות אמר שאחוזת מאר-א-לאגו הוזכרה כיעד אפשרי. התדרוכים נמסרו אחרי תקיפת הגרעין ביוני 2025, כשישראל לחצה על טראמפ להמשיך לפעול נגד טהרן. סוכנויות המודיעין בוושינגטון יודעות שקובה ניסתה להשיג טכנולוגיה איראנית, אבל לא אישרו שהרחפנים הגיעו.",
+   "why": "רויטרס לא הצליחה לקבוע אם המידע הישראלי השפיע על ההחלטה להפציץ את הוואנה. ישראל לא הגיבה. מומחים ומחוקקים בוושינגטון כבר מטילים ספק בחומרת האיום. מודיעין הוא הנכס הדיפלומטי החזק של ישראל, והוא שווה בדיוק כמו האמינות שלו. אם יתברר שהאיום נופח, המחיר ייגבה באזהרה הבאה, זו שתהיה על איראן עצמה.",
+   "source": "Reuters, לפי CNBC · Jerusalem Post",
+   "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+   "sources": [
+    {
+     "name": "CNBC / רויטרס: התדרוך הישראלי",
+     "url": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html"
+    },
+    {
+     "name": "Jerusalem Post: מה נאמר לטראמפ",
+     "url": "https://www.jpost.com/israel-news/article-919751"
+    },
+    {
+     "name": "Arab News: הספקות במודיעין האמריקאי",
+     "url": "https://www.arabnews.com/middle-east/trump-was-briefed-on-israeli-intelligence-asserting-cuba-had-received-drones-from-iran-sources-3018227"
+    },
+    {
+     "name": "ynet באנגלית: האזהרה הישראלית",
+     "url": "https://www.ynetnews.com/article/skh9nrbfmg"
+    }
+   ],
+   "score": {
+    "total": 22,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הקונגרס מתכנן הצבעה נגד התקיפה",
+     "source": "Forbes",
+     "url": "https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "אותם רחפנים, שתי הערכות",
+    "a": {
+     "t": "ישראל",
+     "s": "איראן כבר העבירה אותם לקובה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "ארה״ב",
+     "s": "קובה ניסתה. אין אישור שקיבלה"
+    },
+    "label": "לפי רויטרס"
+   }
+  },
+  {
+   "id": "gemini-heist",
+   "section": "ai",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "בחג המולד מישהו העתיק את הקוד של ג׳מיני. הפרצה: הרשאה של עובד",
+   "summary": "בחג המולד, כשהמשרדים מתרוקנים, פורץ הסתובב בסביבת הבדיקות של גוגל. ב-24 וב-25 בדצמבר הוא העתיק קוד של שני מודלים, ובהם Gemini 4 Carbon, החזק ביותר שלה. הוא נכנס דרך חולשה שקשורה לפרטי הגישה של עובד. הפייננשל טיימס דיווח שה-FBI חוקר, וגוגל אישרה את הגניבה. על השאלה הקריטית היא לא ענתה: האם נלקחו גם המשקלים, המספרים שבלעדיהם אי אפשר לשחזר את המודל.",
+   "why": "וושינגטון משקיעה מאמץ אדיר בחסימת שבבים בדרך לסין. אבל קוד עובר גבול בלי מכס. בכירת סייבר לשעבר ב-FBI אמרה ל-FT שסין ורוסיה הן היעדים הסבירים לקוד, אף שזהות הפורץ לא ידועה. מומחה אחר מרגיע: אם נלקחה רק התוכנה שמסביב למודל, הנזק מוגבל. לתעשיית הסייבר הישראלית זו תזכורת איפה הכסף הבא. הנכס היקר בעולם נשמר בסוף באותה סיסמה של עובד.",
+   "source": "Financial Times, לפי ynet · NBC News · The Hacker News",
+   "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960",
+   "sources": [
+    {
+     "name": "NBC News: גוגל מאשרת",
+     "url": "https://www.nbcnews.com/tech/tech-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach-rcna616960"
+    },
+    {
+     "name": "ynet באנגלית: חקירת ה-FBI, לפי ה-FT",
+     "url": "https://www.ynetnews.com/business/article/b1xwl5wmxg"
+    },
+    {
+     "name": "The Hacker News: פרטי הפריצה",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "name": "ABC אוסטרליה: שני המודלים",
+     "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+    }
+   ],
+   "score": {
+    "total": 23,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מה בדיוק נגנב, ומה גוגל לא אומרת",
+     "source": "The Next Web",
+     "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה יש בידי הפורץ?",
+    "a": {
+     "t": "הקוד",
+     "s": "הועתק, גוגל אישרה"
+    },
+    "op": "אבל",
+    "b": {
+     "t": "המשקלים",
+     "s": "גוגל לא אומרת"
+    },
+    "label": "בלי משקלים אי אפשר לשחזר את המודל"
+   }
+  },
+  {
+   "id": "who-can-buy",
+   "section": "israel",
+   "kind": "חברה ודיור",
+   "title": "רק אחד משמונה משקי בית בישראל מסוגל לקנות דירה",
+   "summary": "ב-2021 יותר מרבע ממשקי הבית בישראל יכלו להרשות לעצמם לקנות דירה. שלוש שנים אחר כך נשארו 12.8%. אלה נתוני הלמ״ס ל-2024, השנה האחרונה שנבדקה, ופרסם אותם גלובס. המדד לא מסתפק במחיר הדירה: הוא משקלל גם את ההכנסה, את הריבית ואת עלות ההלוואה. והציבור הבין את הרמז. ב-2025 רק 3.6% ממשקי הבית תכננו לקנות דירה, לעומת כ-8% בעבר.",
+   "why": "אנחנו רגילים לריב על קרקעות, על קבלנים ועל ועדות תכנון. המדד מזכיר שגם הריבית קובעת מי נכנס לשוק. לכן מי שיחליף את אמיר ירון בבנק ישראל ישפיע על זוגות צעירים לא פחות משר השיכון. והנה הטרייד-אוף: ריבית נמוכה תחזיר קונים, אבל היא עלולה להחזיר גם את עליות המחירים. מי שכבר יש לו דירה ירוויח שוב.",
+   "source": "גלובס · הלמ״ס",
+   "url": "https://www.globes.co.il/news/article.aspx?did=1001569386",
+   "sources": [
+    {
+     "name": "גלובס: כ-13% בלבד מסוגלים לקנות דירה",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001569386"
+    },
+    {
+     "name": "גלובס: ירידה חדה במתכננים לקנות",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001550565"
+    },
+    {
+     "name": "זירת הנדל״ן: מה המדד של הלמ״ס בודק",
+     "url": "https://zirat-nadlan.co.il/articles/5104-2?nocache=1770958321"
+    }
+   ],
+   "score": {
+    "total": 20,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המרוץ לכיסא הנגיד: מי המועמדים",
+     "source": "ישראל היום",
+     "url": "https://www.israelhayom.co.il/business/article/22151979"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "משקי בית שמסוגלים לקנות דירה",
+    "unit": "%",
+    "data": [
+     {
+      "l": "2021",
+      "v": 26.7
+     },
+     {
+      "l": "2022",
+      "v": 20.9
+     },
+     {
+      "l": "2023",
+      "v": 15.7
+     },
+     {
+      "l": "2024",
+      "v": 12.8
+     }
+    ],
+    "label": "הלמ״ס, לפי גלובס"
+   }
+  },
+  {
+   "id": "re-risking",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "כולם מבטיחים להיפרד מסין. המספרים מראים שהתלות רק גדלה",
+   "summary": "איזו מדינה הצליחה להשתחרר מסין? לפי הכלכלן בראד סטסר, השאלה עצמה מטעה. במסה בפוריין אפיירס הוא טוען שתלויות חדשות נוצרות מהר יותר משהממשלות מפרקות את הישנות. עודף הסחורות של סין קפץ מ-3% ל-7% מהתוצר שלה. היא 15% מהכלכלה העולמית, אבל מספקת יותר מ-30% מהתפוקה התעשייתית. הטיעון הנגדי הוא השוק עצמו: ייצור כפול ומלאי חירום עולים ביוקר, וחברות לא ישלמו על ביטחון שאיש לא מתגמל אותן עליו.",
+   "why": "המילה ״הפחתת סיכונים״ נשמעת טוב בנאומים, כי היא לא מגיעה עם חשבונית. סטסר מגיש אותה: ביטחון כלכלי דורש השקעות שאולי לא ירוויחו לעולם. גם סין לכודה. מדינה עם עודף כזה כמעט חייבת לממן, לפחות בעקיפין, את הגירעון של היריבה שלה. לישראל, שקונה בסין ונשענת על וושינגטון, כדאי לשאול כמה היא מוכנה לשלם על ספק שני.",
+   "source": "Foreign Affairs · Macro Roundup",
+   "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser",
+   "sources": [
+    {
+     "name": "Foreign Affairs: המסה של סטסר",
+     "url": "https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser"
+    },
+    {
+     "name": "Macro Roundup: תקציר ונתונים",
+     "url": "https://www.edwardconard.com/macro-roundup/the-world-is-re-risking/"
+    },
+    {
+     "name": "סיכום המסה ב-Substack",
+     "url": "https://franciskelly.substack.com/p/the-world-isnt-de-risking-its-re"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "podcast",
+     "title": "הלם סין השני: ריאיון עם סטסר",
+     "source": "CFR",
+     "url": "https://www.cfr.org/podcasts/presidents-inbox/second-china-shock-brad-setser"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "החלק של סין בעולם",
+    "unit": "%",
+    "data": [
+     {
+      "l": "מהכלכלה",
+      "v": 15
+     },
+     {
+      "l": "מהתעשייה",
+      "v": 30,
+      "t": "יותר מ-30%"
+     }
+    ],
+    "label": "לפי בראד סטסר"
+   }
+  },
+  {
+   "id": "two-degrees",
+   "section": "energy",
+   "kind": "אקלים",
+   "title": "העולם חצה שתי מעלות בנובמבר. באירופה כמעט לא הרגישו",
+   "summary": "מי שגר באירופה עבר נובמבר רגיל למדי, רק במקום ה-15 ברשימת החמים ביבשת. בממוצע העולמי זה היה חודש היסטורי. לפי שירות האקלים האירופי קופרניקוס, הטמפרטורה הייתה גבוהה ב-2.05 מעלות מהממוצע של נובמבר לפני העידן התעשייתי. אף חודש קלנדרי לא חצה קודם את קו שתי המעלות. מי שדחף את המספר הוא אל ניניו חזק במיוחד, שצפוי להימשך לפחות עד מרץ.",
+   "why": "חודש אחד לא שובר את הסכם פריז, שנמדד לאורך שנים. חלק מהחום גם ייעלם כשאל ניניו ייחלש. אבל המספר מגלה בעיה פוליטית: קשה לגייס בוחרים נגד ממוצע שהם לא מרגישים בחלון. את המחיר נפגוש קודם במקום אחר, במזון ובביטוח. לפי שירות המטאורולוגיה הבריטי, 2027 צפויה להיות החמה ביותר שנמדדה.",
+   "source": "Copernicus · הנציבות האירופית",
+   "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+   "sources": [
+    {
+     "name": "קופרניקוס: החודש הראשון מעל 2 מעלות",
+     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    },
+    {
+     "name": "קופרניקוס: הנתונים המלאים לנובמבר",
+     "url": "https://climate.copernicus.eu/surface-air-temperature-november-2026"
+    },
+    {
+     "name": "Eco-Business: המשמעות",
+     "url": "https://www.eco-business.com/news/november-becomes-first-month-to-exceed-2c-above-pre-industrial-levels-copernicus/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "שיאי האקלים של 2026",
+     "source": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "נובמבר 2026, מעל הממוצע הקדם-תעשייתי",
+    "value": "+2.05°",
+    "label": "החודש הראשון מעל 2 מעלות"
+   }
+  },
+  {
+   "id": "beaver-tongue",
+   "section": "culture",
+   "kind": "שפה וארכיאולוגיה",
+   "spicy": true,
+   "title": "למה פינים והונגרים קרובי משפחה? אולי בגלל הבונים",
+   "summary": "הונגרית לא דומה לאף אחת מהשפות סביבה, ודווקא לפינית היא קרובה. חוקרים מפינלנד מציעים לתעלומה הזאת גיבור מפתיע: הבונה. לפני כ-4,200 שנה האקלים באזור הרי אלטאי התקרר והתייבש. לפי התרחיש שלהם, הבונים נעלמו מהנחלים הקטנים. בני אדם שחיו מהדגים ומהעופות שם נדדו מערבה, ולקחו איתם את שפת האם של הפינית וההונגרית. החוקרים עצמם מודים: את זה אי אפשר להוכיח.",
+   "why": "אנחנו מספרים על שפות סיפורים של כובשים ואימפריות. כאן מוצע מנוע אחר: אקלים, נחל שהתייבש ואנשים שחיפשו ארוחה. גם המסחר בברונזה וגידול בעלי חיים נכנסים לתמונה, כך שהבונה הוא רק חוליה אחת בשרשרת. ובכל זאת, שווה לזכור את זה בפעם הבאה שמישהו מסביר זהות לאומית כאילו מישהו תכנן אותה.",
+   "source": "Quaternary Environments and Humans · Phys.org",
+   "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+   "sources": [
+    {
+     "name": "Phys.org: הבונים והשפה",
+     "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html"
+    },
+    {
+     "name": "המאמר המדעי",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2950236526000198?via=ihub"
+    },
+    {
+     "name": "Archaeology Magazine: על המחקר",
+     "url": "https://archaeologymag.com/2026/12/relocating-beavers-finnish-hungarian-languages/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הבונים, הברונזה והדרך מערבה",
+     "source": "Ancient Pages",
+     "url": "https://www.ancientpages.com/2026/12/29/how-relocating-beavers-and-bronze-age-trade-helped-spread-finnish-and-hungarian/"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "שרשרת אפשרית, לפני 4,200 שנה",
+    "data": [
+     "האקלים מתקרר",
+     "הנחלים מתייבשים",
+     "הבונים נעלמים",
+     "בני אדם נודדים מערבה",
+     "השפה מתפצלת"
+    ],
+    "label": "השערה, לא הוכחה"
+   }
+  },
+  {
+   "id": "hesed-map",
+   "section": "jewish",
+   "kind": "הגות יהודית",
+   "title": "חוקר AI מחפש מה עוד מחבר יהודים. התשובה שלו: אורחים",
+   "summary": "מה עוד מחזיק יחד קהילות יהודיות שהולכות ומתרחקות זו מזו? ג׳ושוע פרימן, סטודנט-חוקר בגוגל שעוסק בהתאמת AI להעדפות של בני אדם, מציע מילה אחת: חסד. במסה חדשה ב״לרהאוס״ הוא חוזר לרבן יוחנן בן זכאי. בית המקדש חרב, והוא מנחם את תלמידו: יש לנו כפרה אחרת, גמילות חסדים. פרימן, שחי באוקספורד ובציריך, מוצא אותה בהכנסת אורחים ובשבתות של קריאה משותפת בשתיקה.",
+   "why": "הפתעה אחת במסה מצילה אותה מקלישאה: החסד, כותב פרימן, גם מפצל קהילות וגם מחבר ביניהן. אפשר לראות את זה בישראל. כל מגזר בונה רשת עזרה מפוארת, קודם כול לאנשיו, והיא מחזקת אותו וגם מרחיקה אותו מהאחרים. השאלה היא לא כמה חסד יש כאן. השאלה היא כמה ממנו חוצה את הרחוב.",
+   "source": "The Lehrhaus",
+   "url": "https://thelehrhaus.com/commentary/hesed-and-the-map-of-jewish-observance/",
+   "sources": [
+    {
+     "name": "The Lehrhaus: חסד ומפת הקיום היהודי",
+     "url": "https://thelehrhaus.com/commentary/hesed-and-the-map-of-jewish-observance/"
+    },
+    {
+     "name": "The Lehrhaus: ריב״ז ותלמידיו",
+     "url": "https://thelehrhaus.com/scholarship/the-waters-of-consolation-rabban-yohanan-ben-zakkai-and-his-students/"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 1,
+    "att": 0,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הרב שלום כרמי: גורל יהודי מתחיל באחריות לכישלונות",
+     "source": "Mosaic",
+     "url": "https://ideas.tikvah.org/mosaic/essays/responses/reclaiming-jewish-destiny-also-means-taking-responsibility-for-our-failures"
+    },
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי הפנים של החסד",
+    "a": {
+     "t": "מחבר",
+     "s": "קבוע אחד בין קהילות שונות"
+    },
+    "op": "וגם",
+    "b": {
+     "t": "מפצל",
+     "s": "כל קהילה והחסד שלה"
+    },
+    "label": "לפי ג׳ושוע פרימן"
+   }
+  },
+  {
+   "id": "crowd-font",
+   "section": "design",
+   "kind": "טיפוגרפיה",
+   "title": "51 אלף זרים ציירו אותיות באצבע. מחר בלילה זה גופן",
+   "summary": "כתב היד הממוצע של האינטרנט נראה טוב יותר ממה שאפשר לחשוב. קלמן רוג, איש שיווק ומפתח אפליקציות, ביקש מגולשים ברשת X לצייר אות באצבע על מסך הטלפון. כ-51 אלף איש שלחו יותר מ-1.8 מיליון ציורים. אלגוריתם מחשב את הממוצע של כל אות, והציורים החדשים מקבלים משקל גדול יותר. הגופן, Community Sans, ייצא ב-1 בינואר ויהיה חינם לכולם.",
+   "why": "הממוצע אמור למחוק אופי. כאן הוא יצר אחד. רוג מדגיש שבינה מלאכותית יוצרת לא ציירה אף אות, והקוד פתוח לבדיקה. ההבדל ממכונות התמונה לא גדול כמו שנדמה, כי גם הן לומדות מערימות של עבודה אנושית. אבל הפעם המשתתפים ידעו, הסכימו והצביעו על התוצאה. אולי זה מה שחסר ל-AI: לא עוד נתונים, אלא מישהו ששאל קודם.",
+   "source": "Creative Bloq · Fast Company · GitHub",
+   "url": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
+   "sources": [
+    {
+     "name": "Creative Bloq: הגופן של 50 אלף איש",
+     "url": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting"
+    },
+    {
+     "name": "Fast Company: איך זה עובד",
+     "url": "https://www.fastcompany.com/91663038/the-internets-newest-font-is-made-from-thousands-of-peoples-handwriting-and-you-can-add-yours"
+    },
+    {
+     "name": "GitHub: קוד המקור",
+     "url": "https://github.com/clementrog/community-sans"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המיתוג הטוב של 2026: תזכורת לגעת בדשא",
+     "source": "Creative Bloq",
+     "url": "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "איך נולדת אות",
+    "data": [
+     "51 אלף איש מציירים",
+     "1.8 מיליון ציורים",
+     "אלגוריתם מחשב ממוצע",
+     "הקהל מצביע",
+     "גופן חינם"
+    ],
+    "label": "יוצא ב-1 בינואר"
+   }
+  },
+  {
+   "id": "soccer-sinks",
+   "section": "sports",
+   "kind": "כלכלת ספורט",
+   "title": "הענף הפופולרי בעולם כמעט נעלם מרשימת הקבוצות היקרות",
+   "summary": "ריאל מדריד היא מועדון הכדורגל היקר בעולם, ובכל זאת 17 קבוצות מענפים אחרים מקדימות אותה. בדירוג החדש של פורבס היא חולקת את המקום ה-18 עם פרארי, בשווי 9.5 מיליארד דולר. בכל חמישים הקבוצות היקרות נשארו רק שלושה מועדוני כדורגל. לפני חמש שנים היו תשעה. לעומת זאת, כל 32 קבוצות הפוטבול האמריקאי ברשימה, ודאלאס קאובויס מובילה עם 17 מיליארד.",
+   "why": "אוהדים הם לא מודל עסקי. קבוצת פוטבול לא יכולה לרדת ליגה, גם אחרי עונה איומה. מועדון אירופי יכול, והסיכון הזה מוריד את המחיר שמשקיע מוכן לשלם. כאן הטרייד-אוף: מה שמותח באצטדיון מפחיד בגיליון האקסל. לכן כדאי לצפות לעוד ניסיונות לסגור את הליגות באירופה, גם אם השם ״סופרליג״ כבר נשרף.",
+   "source": "Forbes · Archysport · Galaxy TV",
+   "url": "https://www.forbes.com/sites/brettknight/2026/12/18/the-worlds-50-most-valuable-sports-teams-2026-nfl-dominates-while-mlb-and-soccer-sag/",
+   "sources": [
+    {
+     "name": "Forbes: 50 הקבוצות היקרות ב-2026",
+     "url": "https://www.forbes.com/sites/brettknight/2026/12/18/the-worlds-50-most-valuable-sports-teams-2026-nfl-dominates-while-mlb-and-soccer-sag/"
+    },
+    {
+     "name": "Archysport: ריאל במקום ה-18",
+     "url": "https://www.archysport.com/2026/12/dallas-cowboys-lead-forbes-ranking-worlds-most-valuable-sports/"
+    },
+    {
+     "name": "Galaxy TV: רק שלושה מועדוני כדורגל",
+     "url": "https://www.galaxytvonline.com/news/sports/nfl-dominates-worlds-50-most-valuable-sports-teams"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "report",
+     "title": "מועדוני הכדורגל היקרים: הפער באירופה גדל",
+     "source": "Forbes Israel",
+     "url": "https://forbes.co.il/e/the-worlds-most-valuable-soccer-teams-2026-spanish-powerhouses-lead-but-europes-wealth-gap-widens/"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מועדוני כדורגל בחמישים היקרות",
+    "unit": "",
+    "data": [
+     {
+      "l": "לפני 5 שנים",
+      "v": 9
+     },
+     {
+      "l": "2026",
+      "v": 3
+     }
+    ],
+    "label": "לפי דיווחים על דירוג פורבס"
+   }
+  },
+  {
+   "id": "ink-murdoch",
+   "section": "watch",
+   "kind": "מה לראות",
+   "title": "הקליקבייט נולד ב-1969. דני בויל מצלם את הלידה",
+   "summary": "מו״ל אוסטרלי צעיר חוטף עורך מהדיילי מירור ונותן לו עיתון אחד ומטרה אחת: לנצח. כך מתחיל ״Ink״, הסרט של דני בויל על רופרט מרדוק ועל ״הסאן״. ג׳ק או׳קונל מגלם את העורך לארי לאם, וגאי פירס את מרדוק. המבקרים התאהבו במשחק וחלוקים על השאר: באינדיווייר כתבו שהסרט מבוים בהגזמה, וברוטן טומטוס הוא נע סביב 72%–75%. הוא יעלה בנטפליקס ב-8 בינואר.",
+   "why": "נוח להאשים את האלגוריתם בכל מה שהתקלקל בחדשות. הסרט מזכיר שבני אדם המציאו את השיטה הרבה קודם: לתת לקהל מה שהוא רוצה, ולבדוק אחר כך מה זה עשה לו. ויש אירוניה קטנה בצד. בסרט על קיצורי דרך בעיתונות, בויל עצמו השתמש בכ-30 שניות של קטעים שיצרה בינה מלאכותית, וספג על כך ביקורת.",
+   "source": "IndieWire · NME · Collider",
+   "url": "https://www.indiewire.com/criticism/movies/ink-movie-review-danny-boyle-rupert-murdoch-1235213549/",
+   "sources": [
+    {
+     "name": "IndieWire: ביקורת",
+     "url": "https://www.indiewire.com/criticism/movies/ink-movie-review-danny-boyle-rupert-murdoch-1235213549/"
+    },
+    {
+     "name": "NME: ביקורת",
+     "url": "https://www.nme.com/reviews/film-reviews/ink-review-jack-oconnell-danny-boyle-the-sun-rupert-murdoch-3966797"
+    },
+    {
+     "name": "Collider: תאריך העלייה לנטפליקס",
+     "url": "https://collider.com/danny-boyle-ink-netflix-release-date-january-2027/"
+    },
+    {
+     "name": "Deadline: בויל על השימוש ב-AI",
+     "url": "https://deadline.com/2026/09/danny-boyle-confirms-use-of-ai-in-new-movie-ink-1237069099/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ביקורת: הולדת האימפריה של מרדוק",
+     "source": "Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/movies/movie-reviews/ink-review-jack-oconnell-guy-pearce-danny-boyle-murdoch-1236686614/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "ציון המבקרים ברוטן טומטוס",
+    "value": "72%–75%",
+    "label": "נטפליקס, 8 בינואר"
+   }
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "type": "podcast",
+    "title": "פודקאסט שולחן 4",
+    "source": "שולחן 4",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "economy": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "watch": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "mgmt": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scoresAsOf": "30.12 06:53",
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 16, המשך הערב · הפועל ירושלים ניצחה לראשונה אחרי עשרה משחקי ליגה, בתוספת הזמן",
+   "games": [
+    {
+     "home": "הפועל פתח תקווה",
+     "away": "מכבי חיפה",
+     "hs": 2,
+     "as": 5,
+     "date": "29.12"
+    },
+    {
+     "home": "בית\"ר ירושלים",
+     "away": "בני סכנין",
+     "hs": 2,
+     "as": 0,
+     "date": "29.12"
+    },
+    {
+     "home": "עירוני קריית שמונה",
+     "away": "הפועל ירושלים",
+     "hs": 0,
+     "as": 1,
+     "date": "29.12"
+    },
+    {
+     "home": "עירוני טבריה",
+     "away": "מכבי פתח תקווה",
+     "hs": 2,
+     "as": 1,
+     "date": "29.12"
+    }
+   ]
+  },
+  {
+   "league": "יורוליג",
+   "note": "הדרבי נערך בסופיה · 26 נקודות לאלייז׳ה בראיינט",
+   "games": [
+    {
+     "home": "הפועל תל אביב",
+     "away": "מכבי תל אביב",
+     "hs": 91,
+     "as": 89,
+     "date": "29.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "לידס עלתה למקום הרביעי · סיטי איבדה נקודות במאבק הצמרת",
+   "games": [
+    {
+     "home": "האל סיטי",
+     "away": "לידס",
+     "hs": 0,
+     "as": 5,
+     "date": "29.12"
+    },
+    {
+     "home": "אברטון",
+     "away": "מנצ'סטר סיטי",
+     "hs": 0,
+     "as": 0,
+     "date": "29.12"
+    },
+    {
+     "home": "טוטנהאם",
+     "away": "ברייטון",
+     "hs": 1,
+     "as": 1,
+     "date": "29.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "39 נקודות לקופר פלאג · אינדיאנה מחקה פיגור 23 · סקרמנטו–פילדלפיה טרם הסתיים בעת הבדיקה",
+   "games": [
+    {
+     "home": "דאלאס",
+     "away": "מיאמי",
+     "hs": 115,
+     "as": 99,
+     "date": "30.12"
+    },
+    {
+     "home": "אינדיאנה",
+     "away": "קליפרס",
+     "hs": 120,
+     "as": 118,
+     "date": "30.12"
+    },
+    {
+     "home": "אטלנטה",
+     "away": "שיקגו",
+     "hs": 112,
+     "as": 111,
+     "date": "30.12"
+    },
+    {
+     "home": "ממפיס",
+     "away": "סן אנטוניו",
+     "hs": 104,
+     "as": 123,
+     "date": "30.12"
+    },
+    {
+     "home": "שארלוט",
+     "away": "אורלנדו",
+     "hs": 102,
+     "as": 79,
+     "date": "30.12"
+    },
+    {
+     "home": "אוקלהומה סיטי",
+     "away": "מילווקי",
+     "hs": 116,
+     "as": 104,
+     "date": "30.12"
+    }
+   ]
+  }
+ ],
+ "watchToday": [
+  {
+   "time": "19:45",
+   "comp": "ליגת העל",
+   "match": "הפועל חיפה – מכבי נתניה",
+   "channel": "ערוץ לא אומת",
+   "why": "נתניה נלחמת על הצמרת"
+  },
+  {
+   "time": "20:00",
+   "comp": "ליגת העל",
+   "match": "הפועל רמת גן – הפועל תל אביב",
+   "channel": "ערוץ לא אומת",
+   "why": "הסגנית מול קבוצת תחתית"
+  },
+  {
+   "time": "20:30",
+   "comp": "ליגת העל",
+   "match": "מכבי תל אביב – הפועל באר שבע",
+   "channel": "ספורט 4",
+   "why": "המוליכה, בלי הפסד, מול השלישית"
+  },
+  {
+   "time": "21:30",
+   "comp": "פרמייר ליג",
+   "match": "פולהאם – ארסנל",
+   "channel": "ערוץ לא אומת",
+   "why": "ארסנל יכולה לברוח לסיטי"
+  },
+  {
+   "time": "21:30",
+   "comp": "פרמייר ליג",
+   "match": "מנצ'סטר יונייטד – סנדרלנד",
+   "channel": "ערוץ לא אומת",
+   "why": "יונייטד מנסה להתרחק מהתחתית"
+  },
+  {
+   "time": "22:15",
+   "comp": "פרמייר ליג",
+   "match": "אסטון וילה – ליברפול",
+   "channel": "ערוץ לא אומת",
+   "why": "קרב ישיר על המקום הרביעי"
+  },
+  {
+   "time": "22:15",
+   "comp": "פרמייר ליג",
+   "match": "איפסוויץ' – צ'לסי",
+   "channel": "ערוץ לא אומת",
+   "why": "האחרונה מארחת את צ'לסי"
+  },
+  {
+   "time": "03:00",
+   "comp": "NBA",
+   "match": "שיקגו – בוסטון",
+   "channel": "ערוץ לא אומת",
+   "why": "בוסטון ברצף של 12 ניצחונות"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "מחזור 16 בעיצומו · לטבריה הופחתו 9 נקודות, ואתמול הוצג כאן בטעות מאזן שגוי שלה · סדר הקבוצות בשוויון לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "15",
+      "+28",
+      "37"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "15",
+      "+16",
+      "30"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "15",
+      "+7",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מכבי חיפה",
+     "vals": [
+      "16",
+      "+4",
+      "28"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "16",
+      "+4",
+      "28"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "מכבי נתניה",
+     "vals": [
+      "15",
+      "+12",
+      "26"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "16",
+      "-1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "15",
+      "-6",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "16",
+      "-8",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "16",
+      "-10",
+      "14"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "15",
+      "-14",
+      "13"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "16",
+      "-10",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "16",
+      "-16",
+      "12"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "16",
+      "-6",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "note": "מחזור 18 בעיצומו · חושבה מהטבלה הקודמת ומתוצאות אתמול · סדר הקבוצות בשוויון לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "17",
+      "11-5-1",
+      "38"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "18",
+      "10-5-3",
+      "35"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "18",
+      "10-4-4",
+      "34"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "לידס",
+     "vals": [
+      "18",
+      "8-6-4",
+      "30"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "ליברפול",
+     "vals": [
+      "17",
+      "8-6-3",
+      "30"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אסטון וילה",
+     "vals": [
+      "17",
+      "7-7-3",
+      "28"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ברנטפורד",
+     "vals": [
+      "17",
+      "6-8-3",
+      "26"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "צ'לסי",
+     "vals": [
+      "17",
+      "8-2-7",
+      "26"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "ניוקאסל",
+     "vals": [
+      "17",
+      "7-4-6",
+      "25"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "האל סיטי",
+     "vals": [
+      "18",
+      "6-7-5",
+      "25"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "טוטנהאם",
+     "vals": [
+      "18",
+      "6-6-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "בורנמות'",
+     "vals": [
+      "17",
+      "6-5-6",
+      "23"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "18",
+      "4-7-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "17",
+      "4-6-7",
+      "18"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "סנדרלנד",
+     "vals": [
+      "17",
+      "4-5-8",
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "קובנטרי",
+     "vals": [
+      "17",
+      "5-1-11",
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "17",
+      "—",
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "פולהאם",
+     "vals": [
+      "17",
+      "2-7-8",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "17",
+      "3-4-10",
+      "13"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "איפסוויץ'",
+     "vals": [
+      "17",
+      "—",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית, הליגה בפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה מהטבלה הקודמת ומתוצאות הלילה שאומתו · לא כוללת את סקרמנטו–פילדלפיה",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "24",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "פילדלפיה",
+     "vals": [
+      "21",
+      "11"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "20",
+      "13"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "19",
+      "13"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "19",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "17",
+      "15"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "16",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "15",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה מהטבלה הקודמת ומתוצאות הלילה שאומתו · לא כוללת את סקרמנטו–פילדלפיה",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "29",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "24",
+      "8"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "22",
+      "9"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "21",
+      "12"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דנבר",
+     "vals": [
+      "18",
+      "12"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "19",
+      "14"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "גולדן סטייט",
+     "vals": [
+      "16",
+      "17"
+     ]
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ]
+}
