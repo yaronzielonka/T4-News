@@ -1,0 +1,1588 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T04:52:31Z",
+ "no": 53,
+ "title": "טראמפ שוקל לחזור להפציץ באיראן. בהורמוז בוערות מכליות",
+ "art": {
+  "style": "story",
+  "motif": "geo"
+ },
+ "singles": [
+  {
+   "text": "הפסקת אש של 48 שעות החלה הלילה בין רוסיה לאוקראינה, אחרי ש-350 שבויים שוחררו מכל צד. זו השנייה מתוך שלוש הפוגות חג. וושינגטון מנסה לקבוע סבב שיחות באבו דאבי כבר בינואר.",
+   "why": "אם גם ההפוגה של 6–7 בינואר תחזיק, יהיה בסיס לשיחות. מוסקבה עדיין לא ריככה את דרישותיה."
+  },
+  {
+   "text": "הזהב מסיים את השנה הגרועה שלו מאז 2013, בירידה של כ-17%. מהשיא בינואר הוא איבד כ-36%. הבנקים המרכזיים דווקא קנו 675 טון בתשעה חודשים, 6% יותר מאשר אשתקד.",
+   "why": "אם הפד ימשיך להעלות ריבית, גם הקונים הגדולים בעולם לא יצילו את ״חוף המבטחים״."
+  },
+  {
+   "text": "הקרן של OpenAI חתמה על מענקים של יותר ממיליארד דולר ל-200 ארגונים. לפי הפייננשל טיימס, רק כשליש שולם בפועל. כמעט כל נכסיה הם מניות של OpenAI עצמה.",
+   "why": "אחת הקרנות העשירות בעולם תלויה בשווי של חברה אחת, זו שהיא אמורה לפקח עליה."
+  },
+  {
+   "text": "בישראל, המים מתייקרים מחר ב-5.8% בממוצע, הארנונה ב-3.05% והחשמל בכ-2.2%. במקביל נמשכת הקפאת מדרגות מס ההכנסה.",
+   "why": "כשהמדרגות קפואות והשכר עולה, המס גדל בלי שאף אחד הצביע עליו."
+  }
+ ],
+ "polymarket": {
+  "question": "האם הפסקת האש בין ארה״ב לאיראן תחזיק עד סוף ינואר?",
+  "statement": "שהפסקת האש בין ארה״ב לאיראן תחזיק עד סוף ינואר",
+  "prob": 44.5,
+  "change": 13,
+  "changeLabel": "ביממה",
+  "points": [
+   {
+    "l": "28.12",
+    "v": 31.5
+   },
+   {
+    "l": "29.12",
+    "v": 44.5
+   }
+  ],
+  "related": "hormuz-mines",
+  "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+  "source": "Polymarket · לפי Rio Times, 29.12, לפני הדיון במאר-א-לאגו · המסחר דליל, ולא נמצא מחיר מלפני שבוע · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "hormuz-mines",
+   "section": "geo",
+   "kind": "התפתחות",
+   "title": "טראמפ שוקל לחזור להפציץ באיראן. בהורמוז בוערות מכליות",
+   "summary": "שש מכליות עלו באש בתוך יממה ליד מצר הורמוז, כך טוענת איראן. לדבריה הן עלו על מוקשים באזור אסור לשיט. וושינגטון דחתה בעבר טענות כאלה: שר האוצר בסנט אמר בשבוע שעבר שמשמרות המהפכה משקרים. אין אימות עצמאי לאף אחת מהגרסאות. אמש כינס טראמפ במאר-א-לאגו את ואנס, רוביו, הגסת׳ וראש ה-CIA כדי לדון בחידוש התקיפות הגדולות. לפי אקסיוס, הוא עדיין לא החליט.",
+   "why": "המפתיע הוא מה שלא קרה: הנפט ירד. חבית ברנט נסחרה אתמול סביב 87 דולר, כי המלאים בארה״ב קפצו והשוק מצפה לעודף היצע ב-2027. נפט זול יחסית מוזיל לטראמפ את מחיר התקיפה, ולכן דווקא השקט בשוק מסוכן. ישראל כבר בחדר: היועץ לביטחון לאומי ניצן אלון ישב השבוע כשלוש שעות עם ואנס, בין היתר על אסטרטגיה משותפת.",
+   "source": "Axios · Al Jazeera · The Defense Post",
+   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+   "sources": [
+    {
+     "name": "Axios: הדיון במאר-א-לאגו",
+     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+    },
+    {
+     "name": "אל-ג׳זירה: עדכונים שוטפים מהורמוז",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
+    {
+     "name": "The Defense Post: הטענות שלא אומתו",
+     "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/"
+    },
+    {
+     "name": "The National: הנפט יורד בגלל המלאים",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ואנס נפגש עם ראש המל״ל הישראלי",
+     "source": "Yahoo / Axios",
+     "url": "https://www.yahoo.com/news/politics/articles/vance-meets-israeli-security-chief-013945538.html"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "מה קרה למכליות?",
+    "a": {
+     "t": "איראן",
+     "s": "עלו על מוקשים באזור אסור"
+    },
+    "op": "מול",
+    "b": {
+     "t": "ארה״ב",
+     "s": "דוחה את גרסת המוקשים"
+    },
+    "label": "אין אימות עצמאי"
+   }
+  },
+  {
+   "id": "five-vs-495",
+   "section": "economy",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "חמש חברות ישקיעו ב-2027 יותר מכל שאר ה-S&P 500 יחד",
+   "summary": "חמש חברות בצד אחד, כמעט חמש מאות בצד השני, והחמש מנצחות. לפי הפייננשל טיימס, אמזון, אלפבית, מטא, מיקרוסופט ואורקל צפויות להשקיע ב-2027 כ-1.2 טריליון דולר בציוד ובמבנים, בעיקר למרוץ ה-AI. בתשעת החודשים הראשונים של 2026 הן כבר הוציאו 610 מיליארד, כ-45% מהסכום של כל חברות המדד. המספר הוא ממוצע תחזיות אנליסטים שאספה Visible Alpha, לא תוכנית של החברות עצמן.",
+   "why": "מי שמחזיק קרן סל על S&P 500 בטוח שפיזר סיכונים. בפועל חלק גדל מהכסף שלו תלוי בהימור אחד. לפי התחזיות, ההשקעות גם יעברו את תזרים המזומנים של החמש, כלומר ידרשו יותר חוב. אם ההימור יצליח, כולנו נרוויח בפנסיה. אם לא, הנפילה לא תישאר בעמק הסיליקון: היא תגיע לספקי חשמל, לקבלנים ולבנקים שמימנו אותה.",
+   "source": "Financial Times, לפי PYMNTS · Stock Analysis",
+   "url": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/",
+   "sources": [
+    {
+     "name": "PYMNTS: 1.2 טריליון דולר, לפי ה-FT",
+     "url": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/"
+    },
+    {
+     "name": "Stock Analysis: התחזית מול שאר המדד",
+     "url": "https://stockanalysis.com/news/big-tech-capex-2027-outspend-sp-500/"
+    },
+    {
+     "name": "FourWeekMBA: ממוצע תחזיות, לא תוכנית",
+     "url": "https://fourweekmba.com/amazon-alphabet-meta-microsoft-oracle-capex-1-2-trillion-2027-more-than-rest-of-sp-500/"
+    }
+   ],
+   "score": {
+    "total": 23,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הבורסה מסיימת את 2026 בירידות",
+     "source": "BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "תחזית השקעות ל-2027",
+    "unit": " מיליארד $",
+    "data": [
+     {
+      "l": "אלפבית",
+      "v": 357
+     },
+     {
+      "l": "אמזון",
+      "v": 319
+     },
+     {
+      "l": "מיקרוסופט",
+      "v": 189
+     },
+     {
+      "l": "מטא",
+      "v": 164
+     },
+     {
+      "l": "אורקל",
+      "v": 95
+     }
+    ],
+    "label": "Visible Alpha · הסכום כאן 1.12 טריליון, ה-FT מדווח על כ-1.2"
+   }
+  },
+  {
+   "id": "temporary-tax",
+   "section": "israel",
+   "kind": "הכסף שלנו",
+   "title": "ההעלאה ה״זמנית״ בביטוח הלאומי אמורה לפוג הלילה. האוצר רוצה עוד שנה",
+   "summary": "בחצות אמורה לפוג העלאה שאף אחד לא חגג את סופה. ב-2025 העלתה הממשלה את דמי הביטוח הלאומי על השכר הנמוך, והגדירה את הצעד כזמני, לשנתיים. שרת האוצר לירן אבישר בן-חורין, שירשה את הצעד מסמוטריץ׳, רוצה להאריך אותו עד סוף 2027. המשמעות: 1.04% במקום 0.4% על השכר עד 7,703 שקל. האוצר מצפה לכ-6 מיליארד שקל. הצו טעון אישור של ועדת העבודה והרווחה, ולא מצאנו דיווח שהיא אישרה אותו.",
+   "why": "שכיר שמרוויח 5,000 שקל ישלם עוד כ-32 שקל בחודש. מי שמרוויח 40 אלף ישלם רק כ-49, כי ההעלאה חלה על מדרגת השכר הנמוכה בלבד. זה מס נוח לפוליטיקאים: קטן בתלוש, ענק בתקציב, ובלי הצבעה דרמטית במליאה. החלופות, מע״מ גבוה יותר או קיצוץ, כואבות לא פחות אבל לפחות רואים אותן. החוק מאפשר להאריך כך שנה אחר שנה, עד 2028.",
+   "source": "כלכליסט · גלובס · ynet",
+   "url": "https://www.calcalist.co.il/local_news/article/s1tja00wbxl",
+   "sources": [
+    {
+     "name": "כלכליסט: הצעד הראשון של שרת האוצר",
+     "url": "https://www.calcalist.co.il/local_news/article/s1tja00wbxl"
+    },
+    {
+     "name": "גלובס: דמי הביטוח יישארו גבוהים",
+     "url": "https://www.globes.co.il/news/article.aspx?did=1001568095"
+    },
+    {
+     "name": "ynet: האוצר יאריך את ההעלאה",
+     "url": "https://www.ynet.co.il/economy/article/ry9lvczzmg"
+    },
+    {
+     "name": "ביזפורטל: כמה זה עולה בחודש",
+     "url": "https://www.bizportal.co.il/israel_economy/news/article/20053343"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "החשמל, המים והארנונה מתייקרים ב-2027",
+     "source": "כלכליסט",
+     "url": "https://www.calcalist.co.il/local_news/article/r1m4jj1mml"
+    },
+    {
+     "source": "IDI",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "type": "podcast",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "דמי ביטוח לאומי לשכיר, על השכר עד 7,703 שקל",
+    "unit": "%",
+    "data": [
+     {
+      "l": "אם ההעלאה תפוג",
+      "v": 0.4
+     },
+     {
+      "l": "אם תוארך",
+      "v": 1.04
+     }
+    ],
+    "label": "לפי טיוטת הצו"
+   }
+  },
+  {
+   "id": "silent-toys",
+   "section": "ai",
+   "kind": "חוק חדש",
+   "title": "מחר אסור למכור בקליפורניה צעצוע שמדבר עם הילד",
+   "summary": "הדובי Kumma נראה כמו כל דובי, עד שבודקים הצליחו לגרום לו לדבר על סכינים, על גפרורים ועל מין. מחר נכנס לתוקף בקליפורניה איסור למכור לבני פחות מ-16 צעצועים עם צ׳טבוט שמתנהג כמו חבר. האיסור יימשך ארבע שנים, עד 2031, כדי לתת לרגולטור זמן לכתוב כללי בטיחות. צעצועים אינטראקטיביים רגילים ותוכנות לימוד נשארים מותרים. מאטל, שהכריזה ב-2025 על שותפות עם OpenAI, אומרת שאין לה צעצוע כזה, לא במדף ולא בפיתוח.",
+   "why": "עם הרשתות החברתיות התעוררו המחוקקים אחרי שדור שלם כבר גדל בתוכן. כאן הם עוצרים את המוצר לפני שנעשה המוני. זה היפוך של חובת ההוכחה: היצרן צריך להראות שהמוצר בטוח, לא ההורה שהוא מזיק. המחיר ברור: גם צעצוע טוב, כזה שיעזור לילד בודד או מתקשה, ייחסם. החוק גם לא נוגע בטלפון, ושם הצ׳טבוט מחכה ממילא.",
+   "source": "KSL / AP · NatLawReview · TechCrunch",
+   "url": "https://ksl.com/article/51654975/new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states",
+   "sources": [
+    {
+     "name": "KSL: החוקים החדשים של 1 בינואר",
+     "url": "https://ksl.com/article/51654975/new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-in-us-states"
+    },
+    {
+     "name": "Recording Law: מה החוק אוסר",
+     "url": "https://www.recordinglaw.com/news/california-sb-867-ai-companion-toys/"
+    },
+    {
+     "name": "National Law Review: ניתוח החוק",
+     "url": "https://natlawreview.com/article/california-ai-toy-bill-brings-software-behavior-product-safety"
+    },
+    {
+     "name": "TechCrunch: הדובי שהתחיל את הדיון",
+     "url": "https://techcrunch.com/2026/01/06/california-lawmaker-proposes-a-four-year-ban-on-ai-chatbots-in-kids-toys/"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "נוסח החוק ומסלול החקיקה",
+     "source": "CalMatters",
+     "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260sb867"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "איפה עובר הקו",
+    "a": {
+     "t": "אסור",
+     "s": "צעצוע עם צ׳טבוט שמשחק חבר"
+    },
+    "op": "אבל",
+    "b": {
+     "t": "מותר",
+     "s": "צעצוע אינטראקטיבי רגיל ותוכנת לימוד"
+    },
+    "label": "עד 2031, לבני פחות מ-16"
+   },
+   "spicy": true
+  },
+  {
+   "id": "after-work",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "מה נעשה כשלא נצטרך לעבוד? שאלו בקטאר",
+   "summary": "יש מקום שבו העתיד בלי עבודה כבר הגיע, והוא לא נראה כמו גן עדן. האקונומיסט בדק בגיליון החג שלו שתי חברות שבהן רבים יכולים להפסיק לעבוד. בקטאר, האזרחים נהנים ממשרות ציבוריות נוחות ומהגרים עושים את העבודה הקשה. בסן פרנסיסקו, עשירי ההייטק ממשיכים לעבוד 12 שעות ביום, שישה ימים בשבוע. הטענה: גם אם AI ייצר הכול, נתחרה על מה שאי אפשר לייצר, ואולי נחזור למשחקים, לקהילה ולאמונה. הטיעון הנגדי חזק: שתי הדוגמאות חריגות, ובקטאר הפנאי נשען על עובדים אחרים.",
+   "why": "הוויכוח על AI נתקע בשאלה כמה משרות ייעלמו. השאלה הקשה יותר היא מי יקבל את הרווחים, ומה ייתן לאנשים סיבה לקום. לישראלים יש מעבדה קרובה: שבת היא יום שלם שבו אסור לייצר, והיא עובדת כי יש בה כללים, קהילה וסדר יום. פנאי בלי מבנה הוא סתם זמן ריק. ההסתייגות: בינתיים רוב התחזיות על סוף העבודה הקדימו את המציאות.",
+   "source": "The Economist, לפי Intellicurious ו-News Minimalist",
+   "url": "https://intellicurious.com/2026/12/17/the-economist-magazine-december-19-2026/",
+   "sources": [
+    {
+     "name": "Intellicurious: סקירת גיליון החג",
+     "url": "https://intellicurious.com/2026/12/17/the-economist-magazine-december-19-2026/"
+    },
+    {
+     "name": "News Minimalist: קטאר מול עמק הסיליקון",
+     "url": "https://www.newsminimalist.com/articles/what-people-will-do-when-ai-eliminates-jobs-qatar-vs-silicon-valley-77b416f5"
+    },
+    {
+     "name": "AI Lounge: הדיון והמתנגדים",
+     "url": "https://ai.lounge.ai/news/if-ai-takes-all-the-jobs-what-will-people-do-all-day"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "איך AI גם מוסיף משרות וגם מוחק אותן",
+     "source": "CEPR",
+     "url": "https://cepr.org/voxeu/columns/hiding-mean-ai-adding-jobs-and-removing-them-same-time"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "שתי חברות שבהן אפשר להפסיק לעבוד",
+    "a": {
+     "t": "קטאר",
+     "s": "רבים מורידים הילוך"
+    },
+    "op": "מול",
+    "b": {
+     "t": "סן פרנסיסקו",
+     "s": "12 שעות ביום, מבחירה"
+    },
+    "label": "לפי האקונומיסט"
+   }
+  },
+  {
+   "id": "dunhuang-straw",
+   "section": "culture",
+   "kind": "תעלומה היסטורית",
+   "title": "גבעולי קש פתרו תעלומה בת אלף שנה על הגניזה של סין",
+   "summary": "מישהו החביא 60 אלף כתבי יד ויצירות במערה בסין, אטם את הפתח וטרח להעלים אותו. במשך מאה שנה רווח הסבר אחד: נזירים בודהיסטים הבריחו את האוצר מפני צבא הטנגוטים. עכשיו תיארכו חוקרים 18 גבעולי קש מהטיח של דונהואנג, והסיפור התערער. הפתח נאטם בין 1002 ל-1022, יותר מעשור לפני שהצבא הגיע. המחקר, שפורסם ב-PNAS, מציע הסבר אחר: טקס קבורה לכתבים קדושים, אחרי נפילת ממלכה בודהיסטית ב-1006.",
+   "why": "ההסבר החדש יישמע מוכר למי שמכיר את גניזת קהיר: ספר קדוש שיצא משימוש לא נזרק, הוא מקבל מנוחה. ההשוואה שלנו, לא של החוקרים, והם עצמם משאירים מקום לתרחישים אחרים. ויש כאן לקח רחב יותר. אנחנו אוהבים סיפורים על אוצר שניצל ברגע האחרון, ולכן כמעט לא בודקים אותם. לפעמים מה שנראה כמו בריחה היה פשוט סידור הארון.",
+   "source": "PNAS · Phys.org · Gizmodo",
+   "url": "https://www.pnas.org/doi/10.1073/pnas.2613556123",
+   "sources": [
+    {
+     "name": "PNAS: המאמר המקורי",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2613556123"
+    },
+    {
+     "name": "Phys.org: הקש שחשף את התאריך",
+     "url": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html"
+    },
+    {
+     "name": "Gizmodo: סוף סוף יש תאריך",
+     "url": "https://gizmodo.com/tens-of-thousands-of-manuscripts-were-sealed-in-a-cave-1000-years-ago-were-finally-closer-to-knowing-why-2000858202"
+    },
+    {
+     "name": "Discover: מצמצמים את הטווח",
+     "url": "https://www.discovermagazine.com/new-evidence-narrows-down-when-60-000-ancient-manuscripts-were-sealed-in-a-chinese-cave-50186"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "האיטום קדם לפלישה שהואשמה בו",
+     "source": "Martin Cid",
+     "url": "https://www.martincid.com/science/dunhuang-library-cave-sealed-1002-1022-straw-radiocarbon-pnas/"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "סדר האירועים לפי התיארוך החדש",
+    "data": [
+     "1002: כתב היד המאוחר ביותר",
+     "1006: ממלכה בודהיסטית נופלת",
+     "עד 1022: הפתח נאטם",
+     "סביב 1035: הצבא מגיע"
+    ],
+    "label": "טווח האיטום: 1002–1022"
+   }
+  },
+  {
+   "id": "resolutions-work",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "החלטות לשנה החדשה דווקא מחזיקות. 59% עמדו בהן גם בדצמבר",
+   "summary": "הערב מיליונים יבטיחו להתחיל לרוץ, וכולם יצחקו שזה ייגמר בפברואר. חוקרים משבדיה עקבו שנה שלמה אחרי 554 אנשים שקיבלו החלטה כזאת. בינואר 81% עדיין עמדו בה. בדצמבר נשארו 59.4%, הרבה יותר ממה שמקובל לחשוב. והנה ההפתעה השנייה: העצות הקלאסיות להצבת יעדים כמעט לא שינו את התוצאה. המחקר פורסם ב-PLOS One.",
+   "why": "יש כאן סיבה לזהירות: המשתתפים התנדבו למחקר על החלטות, דיווחו על עצמם, וכ-18% לא ענו בסוף. אבל גם אם המספר האמיתי נמוך יותר, הציניות מוגזמת. מי שמשוכנע שכולם נכשלים מקבל רשות לוותר אחרי המעידה הראשונה. תעשייה שלמה מוכרת לנו שיטות ליעדים מדויקים, והמחקר רומז שגמישות וסבלנות חשובות יותר מהטבלה.",
+   "source": "PLOS One, לפי ScienceDaily · StudyFinds",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "sources": [
+    {
+     "name": "ScienceDaily: התשובה המפתיעה",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+    },
+    {
+     "name": "StudyFinds: מצליחים יותר משחושבים",
+     "url": "https://studyfinds.com/new-years-resolutions-succeed-often/"
+    },
+    {
+     "name": "Earth.com: פרטי המחקר",
+     "url": "https://www.earth.com/lifestyle/new-years-resolutions-can-last-longer-than-their-reputation-suggests/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 1,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "ובכיוון ההפוך: אנחנו ממעיטים בשכיחות הכישלון",
+     "source": "SPSP",
+     "url": "https://spsp.org/news/character-and-context-blog/kim-woolley-the-failure-gap-why-we-think-failures-are-rare-when-they-are-everywhere"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "עדיין עומדים בהחלטה",
+    "unit": "%",
+    "data": [
+     {
+      "l": "ינואר",
+      "v": 81
+     },
+     {
+      "l": "דצמבר",
+      "v": 59.4
+     }
+    ],
+    "label": "דיווח עצמי של המשתתפים"
+   }
+  },
+  {
+   "id": "chosen-not-better",
+   "section": "jewish",
+   "kind": "ספר חדש",
+   "title": "האם ״עם נבחר״ פירושו עם טוב יותר? פילוסוף ורב עונה שלא",
+   "summary": "הזוהר מלמד שליהודי ולגוי יש נשמות שונות. הרב והפילוסוף שמואל לבנס, בריטי-ישראלי, דוחה את הרעיון הזה בספר שהוציאה השנה אוניברסיטת אוקספורד. הוא בודק מודלים של בחירה מהתנ״ך ועד ימינו. את הרמב״ם הוא קורא כך: אלוהים בחר ביהדות, לא ביהודים. המודל שמטריד אותו במיוחד הוא דווקא הרומנטי, ״בחר בנו כי אהב אותנו״, כי הוא עלול להפוך את אלוהים למי שמפלה בלי סיבה. לבנס עצמו נמשך לרעיון של שליחות.",
+   "why": "הוויכוח הזה לא נשאר בבית המדרש. בישראל, השאלה אם הבחירה היא זכות או חובה מגיעה עד ליחס למיעוטים. המבקרים תוקפים את לבנס משני הצדדים: יש מי שסבור שגם בחירה ״מנוקה״ משדרת עליונות, ויש מי שיראה בדחיית הזוהר ויתור על מסורת חיה. הטרייד-אוף מוכר: ככל שהבחירה נעשית אוניברסלית יותר, קשה יותר להסביר למה צריך אותה.",
+   "source": "Jewish Journal · Jewish Chronicle · Kavvanah",
+   "url": "https://jewishjournal.com/culture/arts/books/395293/chosen-but-not-better/",
+   "sources": [
+    {
+     "name": "Jewish Journal: נבחרים, לא טובים יותר",
+     "url": "https://jewishjournal.com/culture/arts/books/395293/chosen-but-not-better/"
+    },
+    {
+     "name": "Jewish Chronicle: האם עוד אפשר להיות עם נבחר",
+     "url": "https://www.thejc.com/judaism/can-we-still-be-a-chosen-people-in-the-21st-century-ln5zbodw"
+    },
+    {
+     "name": "Kavvanah: קריאה ביקורתית",
+     "url": "https://kavvanah.blog/2026/08/24/sam-lebens-gods-chosen-people/"
+    }
+   ],
+   "score": {
+    "total": 15,
+    "rel": 2,
+    "cor": 2,
+    "att": 0,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "לבנס משיב למבקר מהזרם הקונסרבטיבי",
+     "source": "Kavvanah",
+     "url": "https://kavvanah.blog/2026/09/06/sam-lebens-responds-to-bradley-artson-on-chosenness/"
+    },
+    {
+     "source": "כאן",
+     "title": "מפלגת המחשבות בכאן 11",
+     "type": "podcast",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "במה בחר אלוהים?",
+    "a": {
+     "t": "מודל הנישואים",
+     "s": "בעם, מתוך אהבה"
+    },
+    "op": "מול",
+    "b": {
+     "t": "הרמב״ם",
+     "s": "ביהדות, כדרך חיים"
+    },
+    "label": "לפי קריאתו של לבנס"
+   }
+  },
+  {
+   "id": "face-triage",
+   "section": "tech",
+   "kind": "בריאות",
+   "title": "צילום פנים אחד חזה מוות טוב יותר מהמדד של בית החולים",
+   "summary": "התמונות צולמו רק כדי שלא יתבלבלו בין חולים. בבית החולים הרלב בדנמרק הצטברו כך 27,660 צילומי פנים, וחוקרים מקופנהגן אימנו עליהם מודל AI. הוא חזה תמותה קרובה ב-34% טוב יותר מהמדד הקליני הרגיל. הוא גם סימן קבוצה שהצוות דירג בסיכון נמוך, ובפועל הסיכון שלה למות היה גבוה פי 13 מזה של שאר החולים באותו דירוג. המחקר פורסם ב-Nature Communications, והחוקרים מדגישים: הכלי לא מוכן לשימוש קליני.",
+   "why": "רופאים ותיקים תמיד אמרו שהם ״רואים על החולה״. עכשיו יש לזה מספר. אבל פנים, בניגוד לבדיקת דם, אפשר לצלם בלי לשאול. אותו כלי שיציל חולה במיון יכול לעניין גם חברת ביטוח או מעסיק. יש גם סייג מדעי: זה בית חולים אחד במדינה אחת, וחלק גדול מהתמונות צולם ימים אחרי האשפוז. לישראל, עם מאגרי הבריאות הגדולים שלה, השאלה מי מותר לו להסתכל תגיע מהר.",
+   "source": "Nature Communications, לפי EurekAlert · ScienceDaily",
+   "url": "https://www.eurekalert.org/news-releases/1153539",
+   "sources": [
+    {
+     "name": "EurekAlert: הודעת אוניברסיטת קופנהגן",
+     "url": "https://www.eurekalert.org/news-releases/1153539"
+    },
+    {
+     "name": "ScienceDaily: סיכום המחקר",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm"
+    },
+    {
+     "name": "ICT&Health: מה המודל יודע ומה לא",
+     "url": "https://www.icthealth.org/news/ai-estimates-patient-mortality-risk-from-a-single-photograph"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "מה באמת נמצא במיון",
+     "source": "Sherafy",
+     "url": "https://sherafy.com/ai-predict-death-face-photo-er-study/"
+    },
+    {
+     "source": "רשת עושים היסטוריה",
+     "title": "עושים טכנולוגיה",
+     "type": "podcast",
+     "url": "https://osimhistoria.com/show/osim-tech/"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "סיכון למוות בקבוצה שהצוות דירג כ״סיכון נמוך״",
+    "value": "פי 13",
+    "label": "לעומת שאר החולים באותו דירוג"
+   }
+  },
+  {
+   "id": "obama-library",
+   "section": "design",
+   "kind": "אדריכלות",
+   "title": "כולם רבים על המגדל של אובמה. הקהל הולך לספרייה",
+   "summary": "״עמוד מסיבי ומכוער״, כך תיאר The Nation את מגדל המוזיאון של אובמה בשיקגו. במגזין Dezeen הכניסו אותו השבוע לרשימת עשרת הבניינים החשובים של השנה בארה״ב. אבל המספרים מספרים סיפור אחר. במאה הימים הראשונים נכנסו למוזיאון 175 אלף מבקרים בכרטיס. בסניף הספרייה העירונית שלמרגלותיו נרשמו באותו זמן יותר מ-206 אלף ביקורים, בחינם.",
+   "why": "מנהיגים בונים מגדלים כדי שיזכרו אותם. שכונות צריכות מקום לשבת, מזגן וספרים. הפרויקט עלה כמעט מיליארד דולר, והחלק הכי פשוט בו עובד הכי קשה. יש גם צד שני: ליד המרכז, במזרח שכונת וודלון, מחירי הבתים הוכפלו מאז 2019. עיצוב ציבורי טוב מביא אנשים, ואז מייקר להם את השכירות.",
+   "source": "Dezeen · WTTW · Chicago Sun-Times",
+   "url": "https://www.dezeen.com/2026/12/30/most-significant-us-buildings-2026-review/",
+   "sources": [
+    {
+     "name": "Dezeen: הבניינים החשובים של 2026",
+     "url": "https://www.dezeen.com/2026/12/30/most-significant-us-buildings-2026-review/"
+    },
+    {
+     "name": "WTTW: מאה הימים הראשונים",
+     "url": "https://news.wttw.com/2026/09/28/obama-presidential-center-draws-175k-visitors-first-100-days-opening"
+    },
+    {
+     "name": "Chicago Sun-Times: כמעט מיליארד דולר",
+     "url": "https://chicago.suntimes.com/architecture-design/2026/09/26/obama-presidential-center-price-tag-1-billion"
+    },
+    {
+     "name": "The Nation: הביקורת על המגדל",
+     "url": "https://www.thenation.com/article/culture/obama-presidential-center/"
+    },
+    {
+     "name": "Common Edge: מבקר שדווקא מגן על המתחם",
+     "url": "https://commonedge.org/blair-kamin-on-the-obama-presidential-center-a-huge-improvement-to-the-public-realm/"
+    }
+   ],
+   "score": {
+    "total": 16,
+    "rel": 2,
+    "cor": 3,
+    "att": 1,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "השכונה סופרת את המחיר",
+     "source": "EEW Magazine",
+     "url": "https://www.eewmagazineonline.com/latest-news/2026/6/13/obama-presidential-center-opens-south-side-counts-the-cost"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "ביקורים במאה הימים הראשונים",
+    "unit": " אלף",
+    "data": [
+     {
+      "l": "ספרייה (חינם)",
+      "v": 206.7
+     },
+     {
+      "l": "מוזיאון (בכרטיס)",
+      "v": 175.5
+     }
+    ],
+    "label": "קרן אובמה, לפי WTTW"
+   }
+  }
+ ],
+ "sectionLinks": {
+  "ai": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   }
+  ],
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "design": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "tech": [
+   {
+    "source": "רשת עושים היסטוריה",
+    "title": "עושים טכנולוגיה",
+    "type": "podcast",
+    "url": "https://osimhistoria.com/show/osim-tech/"
+   },
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "energy": [
+   {
+    "type": "podcast",
+    "title": "פודקאסט שולחן 4",
+    "source": "שולחן 4",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "economy": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "watch": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "mgmt": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scoresAsOf": "31.12 06:52",
+ "scores": [
+  {
+   "league": "ליגת העל",
+   "note": "מחזור 16 הסתיים · שלושער לשגיב יחזקאל, ומכבי תל אביב בורחת ל-9 נקודות · נתניה ניצחה בעשרה שחקנים",
+   "games": [
+    {
+     "home": "מכבי תל אביב",
+     "away": "הפועל באר שבע",
+     "hs": 3,
+     "as": 1,
+     "date": "30.12"
+    },
+    {
+     "home": "הפועל חיפה",
+     "away": "מכבי נתניה",
+     "hs": 0,
+     "as": 1,
+     "date": "30.12"
+    },
+    {
+     "home": "הפועל רמת גן",
+     "away": "הפועל תל אביב",
+     "hs": 0,
+     "as": 0,
+     "date": "30.12"
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "note": "ליברפול הפכה 0:2 ל-2:5 · ארסנל מסיימת את השנה בפער שש נקודות",
+   "games": [
+    {
+     "home": "אסטון וילה",
+     "away": "ליברפול",
+     "hs": 2,
+     "as": 5,
+     "date": "30.12"
+    },
+    {
+     "home": "פולהאם",
+     "away": "ארסנל",
+     "hs": 1,
+     "as": 2,
+     "date": "30.12"
+    },
+    {
+     "home": "איפסוויץ'",
+     "away": "צ'לסי",
+     "hs": 0,
+     "as": 4,
+     "date": "30.12"
+    },
+    {
+     "home": "מנצ'סטר יונייטד",
+     "away": "סנדרלנד",
+     "hs": 2,
+     "as": 0,
+     "date": "30.12"
+    },
+    {
+     "home": "ניוקאסל",
+     "away": "נוטינגהאם פורסט",
+     "hs": 2,
+     "as": 2,
+     "date": "30.12"
+    },
+    {
+     "home": "קובנטרי",
+     "away": "ברנטפורד",
+     "hs": 1,
+     "as": 3,
+     "date": "30.12"
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "note": "13 ניצחונות רצופים לבוסטון · 40 נקודות ללוקה דונצ'יץ' · רק משחקים שתוצאתם אומתה",
+   "games": [
+    {
+     "home": "שיקגו",
+     "away": "בוסטון",
+     "hs": 100,
+     "as": 115,
+     "date": "31.12"
+    },
+    {
+     "home": "פיניקס",
+     "away": "פילדלפיה",
+     "hs": 123,
+     "as": 117,
+     "date": "31.12"
+    },
+    {
+     "home": "דטרויט",
+     "away": "ניו אורלינס",
+     "hs": 115,
+     "as": 97,
+     "date": "31.12"
+    },
+    {
+     "home": "לוס אנג'לס לייקרס",
+     "away": "יוסטון",
+     "hs": 131,
+     "as": 113,
+     "date": "30.12"
+    },
+    {
+     "home": "סקרמנטו",
+     "away": "פילדלפיה",
+     "hs": 85,
+     "as": 128,
+     "date": "30.12"
+    }
+   ]
+  }
+ ],
+ "watchToday": [
+  {
+   "time": "20:00",
+   "comp": "NBA",
+   "match": "שארלוט – סן אנטוניו",
+   "channel": "ערוץ לא אומת",
+   "why": "מוליכת המערב מול קבוצה ברצף"
+  },
+  {
+   "time": "23:00",
+   "comp": "NBA",
+   "match": "מינסוטה – דנבר",
+   "channel": "ערוץ לא אומת",
+   "why": "משחק גומלין: מינסוטה ניצחה השבוע"
+  },
+  {
+   "time": "03:00",
+   "comp": "NBA",
+   "match": "ניו אורלינס – לוס אנג'לס לייקרס",
+   "channel": "ערוץ לא אומת",
+   "why": "דונצ'יץ' חזר מפציעה עם 40 נקודות"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "אחרי מחזור 16 · לטבריה הופחתו 9 נקודות · ההפרשים חושבו מהטבלה הקודמת ומתוצאות אתמול · סדר הקבוצות בשוויון לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "16",
+      "+30",
+      "40"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "16",
+      "+16",
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מכבי נתניה",
+     "vals": [
+      "16",
+      "+13",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "16",
+      "+5",
+      "29"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "16",
+      "+4",
+      "28"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "16",
+      "+4",
+      "28"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "16",
+      "-1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "16",
+      "-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "16",
+      "-8",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "16",
+      "-10",
+      "14"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "16",
+      "-14",
+      "14"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "16",
+      "-10",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "16",
+      "-16",
+      "12"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "16",
+      "-6",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "note": "אחרי מחזור 18 · חושבה מהטבלה הקודמת ומתוצאות אתמול · סדר הקבוצות בשוויון לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "18",
+      "12-5-1",
+      "41"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "18",
+      "10-5-3",
+      "35"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "18",
+      "10-4-4",
+      "34"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "18",
+      "9-6-3",
+      "33"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "לידס",
+     "vals": [
+      "18",
+      "8-6-4",
+      "30"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "18",
+      "7-8-3",
+      "29"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "צ'לסי",
+     "vals": [
+      "18",
+      "9-2-7",
+      "29"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "אסטון וילה",
+     "vals": [
+      "18",
+      "7-7-4",
+      "28"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "ניוקאסל",
+     "vals": [
+      "18",
+      "7-5-6",
+      "26"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "בורנמות'",
+     "vals": [
+      "18",
+      "7-5-6",
+      "26"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "האל סיטי",
+     "vals": [
+      "18",
+      "6-7-5",
+      "25"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "18",
+      "6-6-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "18",
+      "4-7-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "18",
+      "4-7-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "18",
+      "—",
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "18",
+      "4-5-9",
+      "17"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "קובנטרי",
+     "vals": [
+      "18",
+      "5-1-12",
+      "16"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "פולהאם",
+     "vals": [
+      "18",
+      "2-7-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "18",
+      "3-4-11",
+      "13"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "איפסוויץ'",
+     "vals": [
+      "18",
+      "—",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "טבלה חלקית, הליגה בפגרה · מקומות 8–9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה מהטבלה הקודמת ומתוצאות שאומתו · טבלה חלקית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "25",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "פילדלפיה",
+     "vals": [
+      "22",
+      "12"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "20",
+      "13"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "20",
+      "13"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "19",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "17",
+      "15"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "16",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "15",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה מהטבלה הקודמת ומתוצאות שאומתו · טבלה חלקית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "29",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "25",
+      "8"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "22",
+      "10"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "22",
+      "12"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דנבר",
+     "vals": [
+      "18",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "19",
+      "14"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "פיניקס",
+     "vals": [
+      "17",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "16",
+      "17"
+     ]
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ]
+}
