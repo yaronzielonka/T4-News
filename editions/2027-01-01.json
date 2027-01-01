@@ -1,0 +1,1477 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T04:52:33Z",
+ "no": 54,
+ "title": "טראמפ הטיל מכס על נחושת. אמריקה כבר אגרה לשנה שלמה",
+ "art": {
+  "style": "story",
+  "motif": "economy"
+ },
+ "singles": [
+  {
+   "text": "ממשלת ארה״ב משלמת כ-5.2% על חוב לעשר שנים, הרמה הגבוהה ביותר בסוף שנה מאז 1999. מדד S&P 500 ירד ארבעה חודשים ברצף וסיים את 2026 בעלייה של 6.1% בלבד.",
+   "why": "אם זה יימשך, המשכנתאות והחוב של חברות ה-AI יתייקרו יחד, ומניות יצטרכו להתחרות בתשואה בטוחה של 5%."
+  },
+  {
+   "text": "יצוא השבבים של דרום קוריאה זינק בדצמבר ב-258%, ל-74 מיליארד דולר. זה כבר יותר ממחצית היצוא של המדינה. ב-2026 כולה עבר היצוא לראשונה טריליון דולר.",
+   "why": "אם זה יימשך, כלכלה שלמה תהפוך להימור על AI, וכל האטה בחוות השרתים תורגש קודם בסיאול."
+  },
+  {
+   "text": "טראמפ אמר אמש ש״שום דבר לא עומד לקרות מיד״ באיראן, אבל לא שלל תקיפה. שר החוץ האיראני השיב שארצו מוכנה למלחמה. הנפט קפץ ביותר מ-5% עם הדיווחים על תקיפה אפשרית.",
+   "why": "אם ההתלבטות תימשך, השוק יתמחר כל שיחת טלפון, והקונגרס החדש ינסה להגביל את הנשיא."
+  },
+  {
+   "text": "הביטקוין חזר אתמול אל מתחת ל-50 אלף דולר, אחרי שהציפייה לשדרוג נגד מחשבים קוונטיים הרימה אותו לשיא של 26 ימים. המפתחים הבטיחו הצעות כבר בינואר.",
+   "why": "אם השדרוג יתעכב, ההבטחה ש״הקוד הוא החוק״ תיתקל בבעיה ישנה: מישהו צריך להחליט בשם כולם."
+  }
+ ],
+ "polymarket": {
+  "question": "האם מרין לה פן תנצח בבחירות לנשיאות צרפת?",
+  "statement": "שמרין לה פן תיבחר לנשיאת צרפת באביב",
+  "prob": 50,
+  "change": 9,
+  "changeLabel": "מאז 6.12",
+  "points": [
+   {
+    "l": "6.12",
+    "v": 41
+   },
+   {
+    "l": "19.12",
+    "v": 46.4
+   },
+   {
+    "l": "28.12",
+    "v": 50
+   }
+  ],
+  "related": "ft-2027",
+  "url": "https://polymarket.com/event/next-french-presidential-election",
+  "source": "Polymarket · המחיר האחרון שנמצא הוא מ-28.12 · מחיר שוק, לא תחזית"
+ },
+ "items": [
+  {
+   "id": "copper-tariff",
+   "section": "economy",
+   "kind": "התפתחות",
+   "title": "טראמפ הטיל מכס על נחושת. אמריקה כבר אגרה לשנה שלמה",
+   "summary": "במחסנים בארה״ב שוכבים כ-1.7 מיליון טון נחושת מזוקקת, בערך מה שהמדינה צורכת בשנה. הסוחרים מיהרו להכניס אותה לפני המכס, והבוקר הוא נכנס לתוקף: 15% על יבוא נחושת מזוקקת, ו-30% מתחילת 2028. טראמפ חתם על הצו ביום רביעי, והחוזים בניו יורק זינקו במהלך המסחר בעד 18%. בלונדון נמחקה רוב העלייה עוד באותו יום. עפרות, תרכיזים וגרוטאות נשארו פטורים, וצ׳ילה כבר הודיעה שתפנה לוושינגטון.",
+   "why": "מי שמרוויח קודם הוא לא הכורה האמריקאי אלא הסוחר שהמתכת כבר אצלו במחסן. המפעל האמריקאי ישלם יותר על חוטים, מנועים וחוות שרתים. ישראל לא משלמת את המכס, ואם הנחושת שנועדה לאמריקה תחפש קונים אחרים, המחיר בשאר העולם עשוי דווקא להתמתן. זה הטרייד-אוף: הגנה על תעשייה אחת מייקרת את כל מי שקונה ממנה.",
+   "source": "Reuters · Mining.com · UPI",
+   "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "sources": [
+    {
+     "name": "Mining.com: הזינוק בניו יורק",
+     "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
+    },
+    {
+     "name": "UPI: פרטי הצו",
+     "url": "https://www.upi.com/Top_News/US/2026/12/31/latam-us-trump-refined-copper-tariff/6031798731674"
+    },
+    {
+     "name": "רויטרס: תגובות האנליסטים",
+     "url": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465"
+    },
+    {
+     "name": "ביזפורטל: התגובה בלונדון ובשנגחאי",
+     "url": "https://www.bizportal.co.il/globalmarkets/news/article/20055903"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המתכת שבלעדיה אין AI",
+     "source": "וואלה כסף",
+     "url": "https://www.walla.co.il/finance/world-economy/383968770"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "המכס על נחושת מזוקקת",
+    "unit": "%",
+    "data": [
+     {
+      "l": "עד אתמול",
+      "v": 0
+     },
+     {
+      "l": "מהיום",
+      "v": 15
+     },
+     {
+      "l": "מינואר 2028",
+      "v": 30
+     }
+    ],
+    "label": "עפרות, תרכיזים וגרוטאות פטורים"
+   }
+  },
+  {
+   "id": "population-2027",
+   "section": "israel",
+   "kind": "חברה ודמוגרפיה",
+   "title": "אחד מכל חמישה תושבים שנוספו לישראל ב-2026 הוא זר",
+   "summary": "ישראל גדלה בשנה שעברה ב-1.7%, לעומת 1.4% ב-2025. אלא שחלק ניכר מהגידול הגיע מנתב״ג ולא מחדרי הלידה: מספר הזרים קפץ ב-36 אלף, וכיום חיים כאן כ-323 אלף. מספר הישראלים עלה ב-133 אלף, כ-1.3%. 57,600 ישראלים נספרו כעוזבים ו-25,200 כחוזרים. הפער עדיין שלילי, אבל קטן בהרבה מב-2025, וברבעון האחרון מאזן ההגירה כבר היה חיובי.",
+   "why": "שתי כותרות סותרות נכונות כאן יחד: העזיבה נבלמת, ובכל זאת 32 אלף ישראלים יותר עזבו משחזרו. צריך גם להיזהר מהחגיגה. הלמ״ס סופרת עוזב רק אחרי שנה בחו״ל, ולכן רוב מי שנספרו עכשיו יצאו עוד ב-2025. המשק מקבל ידיים עובדות מיד, והשאלה הפתוחה היא אם הוא מאבד באותו זמן את משלמי המס הגדולים.",
+   "source": "הלמ״ס · TheMarker · זמן ישראל",
+   "url": "https://www.zman.co.il/live/755169/",
+   "sources": [
+    {
+     "name": "זמן ישראל: נתוני סוף השנה",
+     "url": "https://www.zman.co.il/live/755169/"
+    },
+    {
+     "name": "TheMarker: המאזן השתפר ונשאר שלילי",
+     "url": "https://www.themarker.com/news/2026-12-31/ty-article/.premium/000001a2-cc12-dc56-a5ef-df3327da0000"
+    },
+    {
+     "name": "כיכר השבת: הגידול במספר הזרים",
+     "url": "https://www.kikar.co.il/israel-news/israel-population-10-37-million-cbs-figures"
+    },
+    {
+     "name": "mako: איך סופרים עוזבים",
+     "url": "https://www.mako.co.il/news-money/2026_q4/Article-96b51b77067c2a1034.htm"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 3,
+    "att": 2,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הנתונים וההגדרות",
+     "source": "דבר",
+     "url": "https://www.davar1.co.il/716133/"
+    },
+    {
+     "type": "podcast",
+     "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+     "source": "IDI",
+     "url": "https://www.idi.org.il/podcasts/"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מי נוסף לאוכלוסייה ב-2026",
+    "unit": " אלף",
+    "data": [
+     {
+      "l": "ישראלים",
+      "v": 133
+     },
+     {
+      "l": "זרים",
+      "v": 36
+     }
+    ],
+    "label": "הלמ״ס, אומדן לא סופי"
+   }
+  },
+  {
+   "id": "ft-2027",
+   "section": "geo",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "הפייננשל טיימס מהמר: מרין לה פן תהיה נשיאת צרפת",
+   "summary": "בכל 31 בדצמבר עושים בפייננשל טיימס משהו שעיתונאים נמנעים ממנו: מתחייבים בכתב ל-20 תחזיות, ואחרי שנה סופרים טעויות. ב-2026 הם קלעו ב-14. לשנה החדשה הם חוזים שלה פן תנצח בניסיון הרביעי, שפוטין לא ייכנס למשא ומתן רציני ושמצר הורמוז לא ייפתח עד הסוף. עוד ברשימה: הין יתחזק, והבנקים המרכזיים יתחילו להוריד ריבית רק לקראת סוף השנה. לבינה על-אנושית הם נותנים 10.8% בלבד.",
+   "why": "הסיכון הגדול לתחזית על צרפת יושב בבית המשפט, לא בקלפי. ב-4 במרץ ידון בית המשפט העליון בערעור של לה פן על הרשעתה במעילה, וההחלטה צפויה ממש לפני הבחירות באפריל. לנו חשוב יותר הורמוז: אם המצר יישאר חסום בחלקו, הנפט והאינפלציה יישארו איתנו גם ב-2027.",
+   "source": "Financial Times, לפי UNN ו-Censor.net",
+   "url": "https://unn.ua/en/news/what-will-the-world-be-like-in-2027-the-financial-times-has-presented-20-predictions-covering-everything-from-geopolitics-and-the-economy-to-technology-sports-and-culture",
+   "sources": [
+    {
+     "name": "UNN: עשרים התחזיות",
+     "url": "https://unn.ua/en/news/what-will-the-world-be-like-in-2027-the-financial-times-has-presented-20-predictions-covering-everything-from-geopolitics-and-the-economy-to-technology-sports-and-culture"
+    },
+    {
+     "name": "Censor.net: פוטין, טראמפ ולה פן",
+     "url": "https://censor.net/en/news/4041593/putin-will-not-enter-serious-negotiations-with-ukraine-in-2027-and-trump-will-not-be-impeached-ft"
+    },
+    {
+     "name": "Archyde: הניקוד של 2026",
+     "url": "https://www.archyde.com/financial-times-publishes-20-predictions-2027-spanning-geopolitics/"
+    },
+    {
+     "name": "Connexion: הערעור של לה פן",
+     "url": "https://www.connexionfrance.com/politics/marine-le-pen-awaits-key-court-ruling-what-it-means-for-her-2027-presidential-bid/835639"
+    }
+   ],
+   "score": {
+    "total": 21,
+    "rel": 3,
+    "cor": 2,
+    "att": 2,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "למה הדיון ב-4 במרץ עשוי להכריע",
+     "source": "The Bay Area Brief",
+     "url": "https://thebayareabrief.com/articles/le-pen-cour-de-cassation-march-4-appeal-hearing-2027-french-presidential-election-dec-17-2026"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "split",
+    "caption": "הניקוד של הפייננשל טיימס ב-2026",
+    "data": [
+     {
+      "l": "פגעו",
+      "v": 14
+     },
+     {
+      "l": "החטיאו",
+      "v": 6
+     }
+    ],
+    "label": "מתוך 20 תחזיות"
+   }
+  },
+  {
+   "id": "russian-lng",
+   "section": "energy",
+   "kind": "נכנס לתוקף היום",
+   "title": "אירופה נגמלת היום מהגז הנוזלי הרוסי. ב-2026 היא כמעט לא הורידה מינון",
+   "summary": "ארבע מכליות עמוסות בגז רוסי עוד שייטו אתמול במים אירופיים, שעות לפני שהדלת נסגרה. מהיום אסור לייבא לאיחוד גז נוזלי רוסי גם בחוזים ארוכי טווח. ב-2026 קנתה אירופה 15.5 מיליון טון, רק 3% פחות מאשר שנה קודם, וצרפת הייתה הקונה הגדולה. העיתוי קשה: ב-27 בדצמבר היו מאגרי הגז מלאים רק בכ-55%, והאספקה מקטאר משובשת מאז המלחמה במפרץ.",
+   "why": "אירופה מחליפה תלות ברוסיה בתלות באמריקה, ומשלמת על כך בחורף עם מאגרים דלים. מוסקבה תנסה להפנות את המכליות לאסיה, במסלול ארוך ויקר יותר. ככל שהגז באירופה יקר, כך גדל הערך של הגז הישראלי שנמכר למצרים ולירדן, וגובר הוויכוח כמה לייצא וכמה לשמור בבית.",
+   "source": "S&P Global · Yahoo Finance · IntelliNews",
+   "url": "https://spglobal.com/energy/en/news-research/latest-news/lng/123126-russian-lng-tankers-sail-full-steam-before-eu-ban-pulls-up-the-anchor",
+   "sources": [
+    {
+     "name": "S&P Global: המרוץ האחרון של המכליות",
+     "url": "https://spglobal.com/energy/en/news-research/latest-news/lng/123126-russian-lng-tankers-sail-full-steam-before-eu-ban-pulls-up-the-anchor"
+    },
+    {
+     "name": "Yahoo Finance: המאגרים בשפל של חמש שנים",
+     "url": "https://finance.yahoo.com/energy/articles/europe-russian-lng-ban-arrives-220000495.html"
+    },
+    {
+     "name": "Longbridge: מצב המאגרים ב-27 בדצמבר",
+     "url": "https://longbridge.com/en/news/309269262"
+    },
+    {
+     "name": "IntelliNews: רוסיה פונה לאסיה",
+     "url": "https://www.intellinews.com/russia-turns-its-lng-towards-asia-before-the-eu-ban-bites-486588"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 3,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 2,
+    "ft": 0,
+    "fas": 2
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "למה האיסור יחזיק מעמד גם בחורף הזה",
+     "source": "Modern Diplomacy",
+     "url": "https://moderndiplomacy.eu/2026/10/21/eu-russian-lng-ban-winter-2027-forecast/"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "יבוא גז נוזלי רוסי לאירופה",
+    "unit": " מיליון טון",
+    "data": [
+     {
+      "l": "2024",
+      "v": 16.39
+     },
+     {
+      "l": "2026",
+      "v": 15.53
+     },
+     {
+      "l": "מהיום",
+      "v": 0,
+      "t": "אסור"
+     }
+    ],
+    "label": "S&P Global"
+   }
+  },
+  {
+   "id": "spy-companies",
+   "section": "ideas",
+   "kind": "קריאה ארוכה",
+   "title": "האם ה-CIA צריך לרגל בשביל אפל ובואינג? שני בכירי עבר מתווכחים",
+   "summary": "סין גונבת סודות מסחריים ומעבירה אותם לחברות שלה. אמריקה אוספת מודיעין כלכלי, אבל אסרה על עצמה לתת אותו לחברות. דיוויד כהן, לשעבר סגן ראש ה-CIA, קורא לבטל את האיסור: לדבריו וושינגטון הטתה את המגרש נגד עצמה. מייקל מורל, שעמד בעבר בראש הארגון בפועל, משיב לו בגיליון החדש של פוריין אפיירס. בעיניו זה עוד צעד לעבר מדינה לא ליברלית. הוא גם מזהיר שבמלחמת ריגול פתוחה אמריקה תפסיד יותר, כי החברות שלה חשופות יותר.",
+   "why": "השאלה הקשה היא לא אם לגנוב, אלא למי לתת. מי שמקבל מידע סודי מהמדינה מקבל ממנה סובסידיה, ופקיד אלמוני יבחר את המנצחים. כהן עצמו מעריך שממשל טראמפ כבר הולך לשם. לבעלות ברית כמו ישראל, עם תעשיית שבבים וסייבר, זו תזכורת שגם ידידים עלולים להתעניין בסודות שלהן.",
+   "source": "Foreign Affairs · NPR",
+   "url": "https://www.foreignaffairs.com/responses/executive-founder-banker-spy-morell-cohen",
+   "sources": [
+    {
+     "name": "פוריין אפיירס: חילופי הדברים",
+     "url": "https://www.foreignaffairs.com/responses/executive-founder-banker-spy-morell-cohen"
+    },
+    {
+     "name": "NPR: הטיעון של כהן",
+     "url": "https://www.npr.org/2026/10/14/nx-s1-5996830/why-should-the-cia-should-spy-on-companies-abroad"
+    },
+    {
+     "name": "Criminal Law Library: סיכום שתי העמדות",
+     "url": "https://www.criminallawlibraryblog.com/should-american-espionage-serve-american-companies-national-security-corporate-competition-and-the-rule-of-law/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 2,
+    "cor": 2,
+    "att": 1,
+    "con": 3,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הגיליון המלא, ינואר–פברואר 2027",
+     "source": "Foreign Affairs",
+     "url": "https://www.foreignaffairs.com/issues/2027/106/1"
+    },
+    {
+     "type": "article",
+     "title": "ריגול כלכלי: מבט מקנדה",
+     "source": "Wesley Wark",
+     "url": "https://wesleywark.substack.com/p/economic-spying"
+    },
+    {
+     "type": "podcast",
+     "title": "פודקאסט שולחן 4",
+     "source": "שולחן 4",
+     "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "לרגל עבור חברות אמריקאיות?",
+    "a": {
+     "t": "כהן",
+     "s": "ההימנעות מחזקת את סין"
+    },
+    "op": "מול",
+    "b": {
+     "t": "מורל",
+     "s": "נפסיד יותר, ונדמה להם"
+    },
+    "label": "שניהם בכירי CIA לשעבר"
+   }
+  },
+  {
+   "id": "kabbalah-weiss",
+   "section": "jewish",
+   "kind": "ספר חדש",
+   "title": "אולי הקבלה נולדה כדי שיפסיקו להתפלל למלאכים",
+   "summary": "למי בדיוק מתפללים, אם האל של הפילוסופים רחוק ומופשט? במאה ה-13 היו יהודים שפנו למלאכים. לפי צחי וייס מהאוניברסיטה הפתוחה, תורת הספירות הייתה בין השאר תשובה לבעיה הזאת. הספירות קרובות לאדם, אבל הן חלק מאלוהים ולא מתווך נפרד. בספרו, שראה אור באנגלית בהוצאת סטנפורד, הוא מציע אפילו לוותר על המילה ״קבלה״ כשם לספרות המוקדמת.",
+   "why": "הסיפור המקובל מציב את הפילוסופים מול המיסטיקנים. וייס מתאר אנשים שהתמודדו עם אותה שאלה: איך אל נשגב משגיח על עולם קטן. צבי לשם, שסקר את הספר השבוע בכתב העת Tradition, מסכים שהמונח ״קבלה״ מעורפל. מי שמחפש היום תפילה אישית בלי לוותר על ההיגיון ימצא כאן שותפים ותיקים.",
+   "source": "Tradition · Stanford University Press",
+   "url": "https://traditiononline.org/review-rethinking-the-beginning-of-the-kabbalah/",
+   "sources": [
+    {
+     "name": "Tradition: הביקורת של צבי לשם",
+     "url": "https://traditiononline.org/review-rethinking-the-beginning-of-the-kabbalah/"
+    },
+    {
+     "name": "הוצאת סטנפורד: דף הספר",
+     "url": "https://www.sup.org/books/religious-studies/rethinking-beginning-kabbalah"
+    },
+    {
+     "name": "הפרק על פולחן המלאכים",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781503646872-005/html"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 2,
+    "cor": 2,
+    "att": 0,
+    "con": 1,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המאמר שקדם לספר",
+     "source": "האוניברסיטה הפתוחה",
+     "url": "https://cris.openu.ac.il/iw/publications/the-emergence-of-the-kabbalah-early-sefirotic-theosophy-as-a-resp/"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "flow",
+    "caption": "הבעיה והפתרון, לפי וייס",
+    "data": [
+     "אל מופשט ורחוק",
+     "אנשים פונים למלאכים",
+     "הספירות: קרובות, ועדיין אלוהים"
+    ],
+    "label": "המאה ה-13"
+   }
+  },
+  {
+   "id": "meetings-pay",
+   "section": "mgmt",
+   "kind": "ניהול",
+   "title": "הישיבות שאתם שונאים מנבאות העלאה בשכר",
+   "summary": "מי שיושב ביותר ישיבות רואה את השכר שלו עולה מהר יותר. כך עולה מסקר של כ-9,000 עובדים בנורווגיה, שהוצלב עם נתוני המעסיקים. מכל הפעילויות בעבודה שנבדקו, זמן בישיבות היה המנבא החזק ביותר לעליית שכר, גם כשמשווים בין עובדים באותו מקצוע. המחיר לא קטן: 4.7 שעות בשבוע בממוצע וכ-14% מהוצאות השכר. מי שעובד מהבית יושב ביותר ישיבות, לא בפחות.",
+   "why": "ההסבר של החוקרים: בישיבה לומדים, ופוגשים בכירים. לפני שמוחקים את היומן צריך לשאול איפה הצעירים ילמדו במקום. אבל זה מתאם ולא הוכחה: ייתכן שמזמינים לישיבות דווקא את מי שכבר סומן לקידום. המאמר עוד לא עבר ביקורת עמיתים, ונורווגיה היא לא תל אביב.",
+   "source": "NBER · CEPR",
+   "url": "https://www.nber.org/system/files/working_papers/w35706/w35706.pdf",
+   "sources": [
+    {
+     "name": "NBER: נייר העבודה",
+     "url": "https://www.nber.org/system/files/working_papers/w35706/w35706.pdf"
+    },
+    {
+     "name": "CEPR: החוקרים מסבירים",
+     "url": "https://cepr.org/voxeu/columns/why-we-spend-so-much-time-meetings"
+    },
+    {
+     "name": "AOL: ההסתייגויות",
+     "url": "https://www.aol.com/articles/sign-youre-getting-raise-tons-140232000.html"
+    }
+   ],
+   "score": {
+    "total": 17,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 1,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "״המנבא החזק ביותר״ להעלאה",
+     "source": "Entrepreneur",
+     "url": "https://www.entrepreneur.com/business-news/the-single-strongest-predictor-that-youre-getting-a-raise-research"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "stat",
+    "caption": "חלקן של הישיבות בהוצאות השכר",
+    "value": "14%",
+    "label": "כ-9,000 דולר לעובד בשנה, נורווגיה"
+   }
+  },
+  {
+   "id": "moche-priestess",
+   "section": "culture",
+   "kind": "ארכאולוגיה",
+   "spicy": true,
+   "title": "על הכדים של פרו, הלוחם הפך לכוהנת",
+   "summary": "אותה דמות כורעת באותו טקס קבורה, אבל בין כד לכד היא מחליפה מגדר. על הכדים המוקדמים של תרבות המוצ׳ה היא לוחם, עם כיסוי ראש של גברים. על המאוחרים היא אישה. שני ארכאולוגים השוו את כל 18 הכדים הידועים שמציגים את הטקס: שלושה בסגנון הדרומי המוקדם ו-15 בסגנון הצפוני המאוחר. לדעתם האמנים תיעדו שינוי אמיתי: בין 650 ל-850 לספירה קיבלו נשים סמכות גדולה יותר בטקסי המוות.",
+   "why": "למוצ׳ה לא היה כתב, ולכן איש לא השאיר לנו הכרזה על חילופי השלטון. השינוי נשמר רק בציור על כלי חרס. זו הזהרה יפה למי שמחפש כוח רק במסמכים רשמיים: לפעמים רואים אותו קודם בתפקיד שמישהו ממלא בטקס. ועדיין, 18 כדים הם מדגם קטן, והקפיצה מציור לחברה היא פרשנות.",
+   "source": "Latin American Antiquity · Phys.org · Archaeology Magazine",
+   "url": "https://phys.org/news/2026-12-ancient-moche-pottery-ritual-figure.html",
+   "sources": [
+    {
+     "name": "Phys.org: הלוחם שהפך לכוהנת",
+     "url": "https://phys.org/news/2026-12-ancient-moche-pottery-ritual-figure.html"
+    },
+    {
+     "name": "Latin American Antiquity: המאמר",
+     "url": "https://www.cambridge.org/core/journals/latin-american-antiquity/article/moche-burial-ceremony-revisited-new-iconographic-and-archaeological-perspectives-from-san-jose-de-moro-jequetepeque-valley-peru/7D3FAA3F70BA108A84695BC8BF150BB4"
+    },
+    {
+     "name": "Archaeology Magazine: סיכום",
+     "url": "https://archaeology.org/news/2026/12/30/why-a-mysterious-figure-on-moche-pottery-shifted-from-warrior-to-priestess/"
+    }
+   ],
+   "score": {
+    "total": 14,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 1,
+    "link": 1,
+    "fit": 2,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הכוח הנשי שעלה מהקברים",
+     "source": "Greek Reporter",
+     "url": "https://greekreporter.com/2026/11/29/ancient-moche-burial-rituals-reveal-rise-female-power-peru/"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "הדמות הכורעת על הכדים",
+    "a": {
+     "t": "מוקדם, בדרום",
+     "s": "לוחם · 3 כדים"
+    },
+    "op": "←",
+    "b": {
+     "t": "מאוחר, בצפון",
+     "s": "כוהנת · 15 כדים"
+    },
+    "label": "כל הכדים הידועים של הטקס"
+   }
+  },
+  {
+   "id": "transfer-debt",
+   "section": "sports",
+   "kind": "לפי הפייננשל טיימס",
+   "title": "הקבוצות באנגליה מוכרות לוול סטריט כסף שעוד לא קיבלו",
+   "summary": "קבוצה מוכרת חלוץ, הקונה משלמת בתשלומים, והמוכרת לא רוצה לחכות. אז היא מוכרת את החוב לקרן ומקבלת מזומן עכשיו. בעונת 2020/21 גייסו כך הקבוצות באנגליה 55 מיליון ליש״ט. ארבע עונות אחר כך זה כבר היה 779 מיליון. עכשיו, לפי הפייננשל טיימס, ענקית ההשקעות אפולו מחפשת קונה לתיק כזה בשווי כ-280 מיליון אירו, ופימקו בין המועמדות. אפולו גילתה שקשה להגדיל את העסק.",
+   "why": "חמישה מלווים מחזיקים כמעט 94% מהשוק הזה. הרגולטור האנגלי מזהיר: אם ייסוגו בבת אחת, יהיו קבוצות שיתקשו לשלם אפילו הוצאות שוטפות. כך נולדת תלות: המזומן מגיע היום, והחור בקופה נדחה לעונה הבאה. כשהקבוצה שלכם מוכרת כוכב, כדאי לשאול אם היא בכלל תראה את הכסף.",
+   "source": "Financial Times, לפי El Fondo · Investing.com · הרגולטור האנגלי",
+   "url": "https://www.el-fondo.com/en/news/apollo-talks-with-pimco-to-sell-300m-in-soccer-debt",
+   "sources": [
+    {
+     "name": "El Fondo: אפולו ופימקו",
+     "url": "https://www.el-fondo.com/en/news/apollo-talks-with-pimco-to-sell-300m-in-soccer-debt"
+    },
+    {
+     "name": "Investing.com: הדיווח של ה-FT",
+     "url": "https://de.investing.com/news/stock-market-news/apollo-verhandelt-laut-ft-uber-verkauf-von-fusballtransferforderungen-an-pimco-3822843"
+    },
+    {
+     "name": "Sports Business Review: נתוני הרגולטור",
+     "url": "https://sportsbusinessreview.substack.com/p/the-transfer-fee-thats-already-been"
+    },
+    {
+     "name": "Kyunghyang: וול סטריט נכנסת להעברות",
+     "url": "https://www.khan.co.kr/en/article/202612302040007/"
+    }
+   ],
+   "score": {
+    "total": 19,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 2,
+    "ft": 2,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "הרגולטור מזהיר ממשבר בכדורגל האנגלי",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/articles/ifr-report-warns-financial-crisis-173900487.html"
+    },
+    {
+     "note": "הפודקאסט הכלכלי השבועי",
+     "source": "כלכליסט",
+     "title": "מנועי הכסף",
+     "type": "podcast",
+     "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+    }
+   ],
+   "viz": {
+    "type": "bars",
+    "caption": "מימון על חשבון העברות עתידיות באנגליה",
+    "unit": " מיליון £",
+    "data": [
+     {
+      "l": "2020/21",
+      "v": 55
+     },
+     {
+      "l": "2024/25",
+      "v": 779
+     }
+    ],
+    "label": "הרגולטור העצמאי לכדורגל"
+   }
+  },
+  {
+   "id": "different-people",
+   "section": "psych",
+   "kind": "מחקר",
+   "title": "האנשים השונים מכם רוצים לדבר אתכם יותר משנדמה לכם",
+   "summary": "הם נרשמו מרצונם לתוכנית שמפגישה עמיתים שונים זה מזה. ובכל זאת, רגע לפני השיחה הניחו העובדים שהצד השני מעוניין פחות מהם. שישה ניסויים עם כמעט 4,000 משתתפים מצאו אותה טעות שוב ושוב: בין צעירים למבוגרים, בין גזעים ובין מקצועות. היא הופיעה אפילו כשההבדל היה טיפוס אישיות שהחוקרים המציאו. החוקרים קוראים לזה ״פסימיות השוני״.",
+   "why": "אנחנו נוטים להסביר ריחוק בשנאה או בחוסר עניין. המחקר מציע הסבר פשוט יותר: כל צד בטוח שהשני לא רוצה. במדינה שבה חילונים, דתיים, חרדים וערבים כמעט לא נפגשים, זו השערה ששווה לבדוק. היא לא פותרת מחלוקת אמיתית, והאפקט בחיים עשוי להיות קטן יותר מאשר בניסוי.",
+   "source": "Journal of Personality and Social Psychology · PsyPost",
+   "url": "https://www.psypost.org/new-psychology-research-indicates-dissimilarity-pessimism-is-widespread-and-prevents-people-from-connecting/",
+   "sources": [
+    {
+     "name": "PsyPost: סיכום המחקר",
+     "url": "https://www.psypost.org/new-psychology-research-indicates-dissimilarity-pessimism-is-widespread-and-prevents-people-from-connecting/"
+    },
+    {
+     "name": "JPSP: המאמר",
+     "url": "https://psycnet.apa.org/doiLanding?doi=10.1037%2Fpspa0000501"
+    }
+   ],
+   "score": {
+    "total": 18,
+    "rel": 3,
+    "cor": 2,
+    "att": 1,
+    "con": 2,
+    "link": 2,
+    "fit": 3,
+    "ft": 0,
+    "fas": 3
+   },
+   "more": [
+    {
+     "type": "article",
+     "title": "המאמר המלא",
+     "source": "ResearchGate",
+     "url": "https://www.researchgate.net/publication/417155744_People_Underestimate_How_Much_Dissimilar_Others_Want_to_Connect"
+    },
+    {
+     "source": "בית אבי חי",
+     "title": "מפלגת המחשבות",
+     "type": "podcast",
+     "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+    }
+   ],
+   "viz": {
+    "type": "contrast",
+    "caption": "לפני השיחה הראשונה",
+    "a": {
+     "t": "אני",
+     "s": "רוצה להכיר"
+    },
+    "op": "אבל",
+    "b": {
+     "t": "הם",
+     "s": "בטח לא מעוניינים"
+    },
+    "label": "שני הצדדים חושבים כך"
+   }
+  }
+ ],
+ "sectionLinks": {
+  "culture": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "geo": [
+   {
+    "source": "שולחן 4",
+    "title": "פודקאסט שולחן 4",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   },
+   {
+    "source": "הארץ",
+    "title": "חוץ לארץ עם חן ליברמן",
+    "type": "podcast",
+    "url": "https://podcastim.org.il/%D7%97%D7%95%D7%A5-%D7%9C%D7%90%D7%A8%D7%A5/"
+   }
+  ],
+  "ideas": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "israel": [
+   {
+    "source": "IDI",
+    "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+    "type": "podcast",
+    "url": "https://www.idi.org.il/podcasts/"
+   }
+  ],
+  "jewish": [
+   {
+    "source": "כאן",
+    "title": "מפלגת המחשבות בכאן 11",
+    "type": "podcast",
+    "url": "https://www.kan.org.il/content/kan/kan-11/p-783006/"
+   }
+  ],
+  "psych": [
+   {
+    "source": "בית אבי חי",
+    "title": "מפלגת המחשבות",
+    "type": "podcast",
+    "url": "https://www.bac.org.il/podcasts/?seriesID=9"
+   }
+  ],
+  "sports": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "energy": [
+   {
+    "type": "podcast",
+    "title": "פודקאסט שולחן 4",
+    "source": "שולחן 4",
+    "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+   }
+  ],
+  "economy": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ],
+  "mgmt": [
+   {
+    "note": "הפודקאסט הכלכלי השבועי",
+    "source": "כלכליסט",
+    "title": "מנועי הכסף",
+    "type": "podcast",
+    "url": "https://podcasts.apple.com/us/podcast/%D7%9E%D7%A0%D7%95%D7%A2%D7%99-%D7%94%D7%9B%D7%A1%D7%A3/id1340384819"
+   }
+  ]
+ },
+ "scoresAsOf": "01.01 06:52",
+ "scores": [
+  {
+   "league": "NBA",
+   "note": "ניצחון שביעי ברצף לסן אנטוניו · 42 נקודות לדונובן מיטשל, שיא העונה שלו · רק משחקים שתוצאתם אומתה",
+   "games": [
+    {
+     "home": "ניו אורלינס",
+     "away": "לוס אנג'לס לייקרס",
+     "hs": 111,
+     "as": 116,
+     "date": "01.01"
+    },
+    {
+     "home": "סקרמנטו",
+     "away": "ברוקלין",
+     "hs": 105,
+     "as": 129,
+     "date": "01.01"
+    },
+    {
+     "home": "מינסוטה",
+     "away": "דנבר",
+     "hs": 114,
+     "as": 123,
+     "date": "31.12"
+    },
+    {
+     "home": "קליבלנד",
+     "away": "לוס אנג'לס קליפרס",
+     "hs": 135,
+     "as": 123,
+     "date": "31.12"
+    },
+    {
+     "home": "שארלוט",
+     "away": "סן אנטוניו",
+     "hs": 93,
+     "as": 115,
+     "date": "31.12"
+    }
+   ]
+  }
+ ],
+ "watchToday": [
+  {
+   "time": "22:00",
+   "comp": "פרמייר ליג",
+   "match": "לידס – אברטון",
+   "channel": "ערוץ לא אומת",
+   "why": "לידס החמישית פותחת את מחזור 19"
+  },
+  {
+   "time": "00:00",
+   "comp": "NBA",
+   "match": "וושינגטון – סן אנטוניו",
+   "channel": "ערוץ לא אומת",
+   "why": "הספרס מחפשים ניצחון שמיני ברצף"
+  },
+  {
+   "time": "02:30",
+   "comp": "NBA",
+   "match": "דטרויט – אורלנדו",
+   "channel": "ערוץ לא אומת",
+   "why": "שתי קבוצות מהשש הראשונות במזרח"
+  }
+ ],
+ "tables": [
+  {
+   "league": "ליגת העל",
+   "headers": [
+    "מש׳",
+    "הפרש",
+    "נק׳"
+   ],
+   "show": 6,
+   "url": "https://sports.walla.co.il/leagueround/25777",
+   "note": "אחרי מחזור 16 · לטבריה הופחתו 9 נקודות · ההפרשים חושבו מהטבלה הקודמת ומתוצאות 30.12 · סדר הקבוצות בשוויון לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "מכבי תל אביב",
+     "vals": [
+      "16",
+      "+30",
+      "40"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "הפועל תל אביב",
+     "vals": [
+      "16",
+      "+16",
+      "31"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מכבי נתניה",
+     "vals": [
+      "16",
+      "+13",
+      "29"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "הפועל באר שבע",
+     "vals": [
+      "16",
+      "+5",
+      "29"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "מכבי חיפה",
+     "vals": [
+      "16",
+      "+4",
+      "28"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "בית\"ר ירושלים",
+     "vals": [
+      "16",
+      "+4",
+      "28"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "בני סכנין",
+     "vals": [
+      "16",
+      "-1",
+      "20"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "הפועל חיפה",
+     "vals": [
+      "16",
+      "-7",
+      "17"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "מכבי פתח תקווה",
+     "vals": [
+      "16",
+      "-8",
+      "16"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "הפועל ירושלים",
+     "vals": [
+      "16",
+      "-10",
+      "14"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "הפועל רמת גן",
+     "vals": [
+      "16",
+      "-14",
+      "14"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "עירוני קריית שמונה",
+     "vals": [
+      "16",
+      "-10",
+      "12"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "הפועל פתח תקווה",
+     "vals": [
+      "16",
+      "-16",
+      "12"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "עירוני טבריה",
+     "vals": [
+      "16",
+      "-6",
+      "9"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "פרמייר ליג",
+   "headers": [
+    "מש׳",
+    "נ-ת-ה",
+    "נק׳"
+   ],
+   "note": "אחרי מחזור 18 · חושבה מהטבלה הקודמת ומתוצאות 30.12 · סדר הקבוצות בשוויון לא אומת",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ארסנל",
+     "vals": [
+      "18",
+      "12-5-1",
+      "41"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "מנצ'סטר סיטי",
+     "vals": [
+      "18",
+      "10-5-3",
+      "35"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "ברייטון",
+     "vals": [
+      "18",
+      "10-4-4",
+      "34"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "ליברפול",
+     "vals": [
+      "18",
+      "9-6-3",
+      "33"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "לידס",
+     "vals": [
+      "18",
+      "8-6-4",
+      "30"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "ברנטפורד",
+     "vals": [
+      "18",
+      "7-8-3",
+      "29"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "צ'לסי",
+     "vals": [
+      "18",
+      "9-2-7",
+      "29"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "אסטון וילה",
+     "vals": [
+      "18",
+      "7-7-4",
+      "28"
+     ]
+    },
+    {
+     "pos": 9,
+     "team": "ניוקאסל",
+     "vals": [
+      "18",
+      "7-5-6",
+      "26"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "בורנמות'",
+     "vals": [
+      "18",
+      "7-5-6",
+      "26"
+     ]
+    },
+    {
+     "pos": 11,
+     "team": "האל סיטי",
+     "vals": [
+      "18",
+      "6-7-5",
+      "25"
+     ]
+    },
+    {
+     "pos": 12,
+     "team": "טוטנהאם",
+     "vals": [
+      "18",
+      "6-6-6",
+      "24"
+     ]
+    },
+    {
+     "pos": 13,
+     "team": "אברטון",
+     "vals": [
+      "18",
+      "4-7-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 14,
+     "team": "נוטינגהאם פורסט",
+     "vals": [
+      "18",
+      "4-7-7",
+      "19"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "מנצ'סטר יונייטד",
+     "vals": [
+      "18",
+      "—",
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "סנדרלנד",
+     "vals": [
+      "18",
+      "4-5-9",
+      "17"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "קובנטרי",
+     "vals": [
+      "18",
+      "5-1-12",
+      "16"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "פולהאם",
+     "vals": [
+      "18",
+      "2-7-9",
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "קריסטל פאלאס",
+     "vals": [
+      "18",
+      "3-4-11",
+      "13"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "איפסוויץ'",
+     "vals": [
+      "18",
+      "—",
+      "13"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "לה ליגה",
+   "headers": [
+    "נק׳"
+   ],
+   "note": "לפני מחזור 18 · טבלה חלקית: מקומות 9 ו-11–14 חסרים",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "ברצלונה",
+     "vals": [
+      "51"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "ריאל מדריד",
+     "vals": [
+      "43"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "אתלטיקו מדריד",
+     "vals": [
+      "38"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "בטיס",
+     "vals": [
+      "31"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "סביליה",
+     "vals": [
+      "29"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אתלטיק בילבאו",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ויאריאל",
+     "vals": [
+      "27"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "ריאל סוסיאדד",
+     "vals": [
+      "25"
+     ]
+    },
+    {
+     "pos": 10,
+     "team": "אספניול",
+     "vals": [
+      "21"
+     ]
+    },
+    {
+     "pos": 15,
+     "team": "ולנסיה",
+     "vals": [
+      "17"
+     ]
+    },
+    {
+     "pos": 16,
+     "team": "חטאפה",
+     "vals": [
+      "16"
+     ]
+    },
+    {
+     "pos": 17,
+     "team": "סלטה ויגו",
+     "vals": [
+      "14"
+     ]
+    },
+    {
+     "pos": 18,
+     "team": "לבאנטה",
+     "vals": [
+      "13"
+     ]
+    },
+    {
+     "pos": 19,
+     "team": "אלצ'ה",
+     "vals": [
+      "12"
+     ]
+    },
+    {
+     "pos": 20,
+     "team": "מאלגה",
+     "vals": [
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מזרח",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה מהטבלה הקודמת ומתוצאות שאומתו, עד 31.12 · טבלה חלקית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "בוסטון",
+     "vals": [
+      "25",
+      "8"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "פילדלפיה",
+     "vals": [
+      "22",
+      "12"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "מיאמי",
+     "vals": [
+      "20",
+      "13"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "דטרויט",
+     "vals": [
+      "20",
+      "13"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "אטלנטה",
+     "vals": [
+      "19",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אורלנדו",
+     "vals": [
+      "17",
+      "15"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "ניו יורק",
+     "vals": [
+      "16",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "קליבלנד",
+     "vals": [
+      "16",
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NBA · מערב",
+   "headers": [
+    "נ׳",
+    "ה׳"
+   ],
+   "note": "חושבה מהטבלה הקודמת ומתוצאות שאומתו, עד 1.1 · טבלה חלקית",
+   "rows": [
+    {
+     "pos": 1,
+     "team": "סן אנטוניו",
+     "vals": [
+      "30",
+      "6"
+     ]
+    },
+    {
+     "pos": 2,
+     "team": "לוס אנג'לס לייקרס",
+     "vals": [
+      "26",
+      "8"
+     ]
+    },
+    {
+     "pos": 3,
+     "team": "יוסטון",
+     "vals": [
+      "22",
+      "10"
+     ]
+    },
+    {
+     "pos": 4,
+     "team": "מינסוטה",
+     "vals": [
+      "22",
+      "13"
+     ]
+    },
+    {
+     "pos": 5,
+     "team": "דנבר",
+     "vals": [
+      "19",
+      "13"
+     ]
+    },
+    {
+     "pos": 6,
+     "team": "אוקלהומה סיטי",
+     "vals": [
+      "19",
+      "14"
+     ]
+    },
+    {
+     "pos": 7,
+     "team": "פיניקס",
+     "vals": [
+      "17",
+      "16"
+     ]
+    },
+    {
+     "pos": 8,
+     "team": "גולדן סטייט",
+     "vals": [
+      "16",
+      "17"
+     ]
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "type": "podcast",
+   "title": "פודקאסט שולחן 4",
+   "source": "שולחן 4",
+   "url": "https://podcasts.apple.com/il/podcast/%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%95%D7%9C%D7%97%D7%9F-4/id1823006955?l=he"
+  },
+  {
+   "type": "podcast",
+   "title": "הפודקאסטים של המכון הישראלי לדמוקרטיה",
+   "source": "IDI",
+   "url": "https://www.idi.org.il/podcasts/"
+  }
+ ]
+}
